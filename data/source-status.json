@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T20:26:47Z",
+  "checkedAt": "2026-11-30T08:07:40Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -252,22 +252,22 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-29T20:26:47Z",
+  "generatedAt": "2026-11-30T08:07:40Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-11-29T20:26:47Z",
+      "checkedAt": "2026-11-30T08:07:40Z",
       "coverageComplete": false,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": false,
       "freshnessValidated": false,
-      "lastSuccessfulUpdate": "2026-11-29T20:26:47Z",
+      "lastSuccessfulUpdate": "2026-11-30T08:07:40Z",
       "newestRecallDate": "2026-11-13",
       "qualityStatus": "degraded",
-      "recordCount": 2142,
+      "recordCount": 2108,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-11-29T20:26:47Z",
+          "checkedAt": "2026-11-30T08:07:40Z",
           "error": {
             "apiKeySupplied": false,
             "httpReason": "Not Found",
@@ -280,13 +280,13 @@
           "success": false
         },
         "enforcement": {
-          "checkedAt": "2026-11-29T20:26:47Z",
+          "checkedAt": "2026-11-30T08:07:40Z",
           "newestRecallDate": "2026-11-06",
-          "recordCount": 2741,
+          "recordCount": 2705,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-11-29T20:26:47Z",
+          "checkedAt": "2026-11-30T08:07:40Z",
           "error": {
             "message": "HTTP Error 404: Not Found",
             "type": "HTTPError"
@@ -298,7 +298,7 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-11-29T20:26:47Z",
+      "checkedAt": "2026-11-30T08:07:40Z",
       "coverageComplete": false,
       "coverageMethod": "primary-api",
       "current": false,
