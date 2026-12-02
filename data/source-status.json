@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T01:53:20Z",
+  "checkedAt": "2026-12-02T02:11:05Z",
   "fdaSample": [
     {
       "brandNames": [],
@@ -246,27 +246,27 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-01T01:53:20Z",
+  "generatedAt": "2026-12-02T02:11:05Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-01T01:53:20Z",
+      "checkedAt": "2026-12-02T02:11:05Z",
       "coverageComplete": false,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": false,
       "freshnessValidated": false,
-      "lastSuccessfulUpdate": "2026-12-01T01:53:20Z",
+      "lastSuccessfulUpdate": "2026-12-02T02:11:05Z",
       "newestRecallDate": "2026-11-13",
       "qualityStatus": "degraded",
-      "recordCount": 2122,
+      "recordCount": 2117,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-01T01:53:20Z",
+          "checkedAt": "2026-12-02T02:11:05Z",
           "error": {
             "apiKeySupplied": false,
-            "httpReason": "Unauthorized",
-            "httpStatus": 401,
-            "message": "Skip to main content Skip to FDA Search Skip to in this section menu --> An official website of the United States government U.S. Food and Drug Administration Search --> Search FDA Submit search <!-- end header .End container-fluid. T",
+            "httpReason": "Not Found",
+            "httpStatus": 404,
+            "message": "Not found",
             "paginationOffset": 0
           },
           "newestRecallDate": "2026-11-13",
@@ -274,15 +274,15 @@
           "success": false
         },
         "enforcement": {
-          "checkedAt": "2026-12-01T01:53:20Z",
+          "checkedAt": "2026-12-02T02:11:05Z",
           "newestRecallDate": "2026-11-13",
-          "recordCount": 2721,
+          "recordCount": 2716,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-01T01:53:20Z",
+          "checkedAt": "2026-12-02T02:11:05Z",
           "error": {
-            "message": "HTTP Error 401: Unauthorized",
+            "message": "HTTP Error 404: Not Found",
             "type": "HTTPError"
           },
           "newestRecallDate": "",
@@ -292,7 +292,7 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-01T01:53:20Z",
+      "checkedAt": "2026-12-02T02:11:05Z",
       "coverageComplete": false,
       "coverageMethod": "primary-api",
       "current": false,
@@ -305,7 +305,7 @@
     }
   },
   "warnings": [
-    "FDA refresh failed; retained 2108 last-known records",
+    "FDA refresh failed; retained 2122 last-known records",
     "USDA refresh failed; retained 1246 last-known records",
     "FDA coverage is degraded: unavailable source surface(s): annualAnnouncements, publicAlerts"
   ],
