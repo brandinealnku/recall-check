@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:51:23Z",
+  "generatedAt": "2026-12-04T20:44:24Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-04T07:51:23Z",
-    "lastSuccessfulUpdate": "2026-12-03T07:04:15Z",
+    "checkedAt": "2026-12-04T20:44:24Z",
+    "lastSuccessfulUpdate": "2026-12-04T07:51:23Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-04T07:51:23Z",
-        "lastSuccessfulUpdate": "2026-12-04T07:51:23Z",
+        "checkedAt": "2026-12-04T20:44:24Z",
+        "lastSuccessfulUpdate": "2026-12-04T20:44:24Z",
         "recordCount": 2108,
         "newestRecallDate": "2026-11-13",
         "current": false,
@@ -30,7 +30,7 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": false,
-            "checkedAt": "2026-12-04T07:51:23Z",
+            "checkedAt": "2026-12-04T20:44:24Z",
             "recordCount": 257,
             "newestRecallDate": "2026-11-13",
             "error": {
@@ -43,7 +43,7 @@
           },
           "publicAlerts": {
             "success": false,
-            "checkedAt": "2026-12-04T07:51:23Z",
+            "checkedAt": "2026-12-04T20:44:24Z",
             "recordCount": 0,
             "newestRecallDate": "",
             "error": {
@@ -53,7 +53,7 @@
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-04T07:51:23Z",
+            "checkedAt": "2026-12-04T20:44:24Z",
             "recordCount": 2705,
             "newestRecallDate": "2026-11-13"
           }
@@ -62,7 +62,7 @@
       },
       "USDA": {
         "success": false,
-        "checkedAt": "2026-12-04T07:51:23Z",
+        "checkedAt": "2026-12-04T20:44:24Z",
         "retrievedAt": "2026-11-27T21:10:47Z",
         "lastSuccessfulUpdate": "2026-11-27T21:10:47Z",
         "newestRecallDate": "2026-11-22",
@@ -83,7 +83,7 @@
     },
     "recordsWithIdentifierCandidates": 923,
     "warnings": [
-      "FDA refresh failed; retained 2111 last-known records",
+      "FDA refresh failed; retained 2108 last-known records",
       "USDA refresh failed; retained 1246 last-known records",
       "FDA coverage is degraded: unavailable source surface(s): annualAnnouncements, publicAlerts"
     ]
