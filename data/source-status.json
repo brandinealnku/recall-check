@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T07:04:15Z",
+  "checkedAt": "2026-12-04T07:51:23Z",
   "fdaSample": [
     {
       "brandNames": [],
@@ -246,22 +246,22 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-03T07:04:15Z",
+  "generatedAt": "2026-12-04T07:51:23Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-03T07:04:15Z",
+      "checkedAt": "2026-12-04T07:51:23Z",
       "coverageComplete": false,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": false,
       "freshnessValidated": false,
-      "lastSuccessfulUpdate": "2026-12-03T07:04:15Z",
+      "lastSuccessfulUpdate": "2026-12-04T07:51:23Z",
       "newestRecallDate": "2026-11-13",
       "qualityStatus": "degraded",
-      "recordCount": 2111,
+      "recordCount": 2108,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-03T07:04:15Z",
+          "checkedAt": "2026-12-04T07:51:23Z",
           "error": {
             "apiKeySupplied": false,
             "httpReason": "Not Found",
@@ -274,13 +274,13 @@
           "success": false
         },
         "enforcement": {
-          "checkedAt": "2026-12-03T07:04:15Z",
+          "checkedAt": "2026-12-04T07:51:23Z",
           "newestRecallDate": "2026-11-13",
-          "recordCount": 2708,
+          "recordCount": 2705,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-03T07:04:15Z",
+          "checkedAt": "2026-12-04T07:51:23Z",
           "error": {
             "message": "HTTP Error 404: Not Found",
             "type": "HTTPError"
@@ -292,7 +292,7 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-03T07:04:15Z",
+      "checkedAt": "2026-12-04T07:51:23Z",
       "coverageComplete": false,
       "coverageMethod": "primary-api",
       "current": false,
@@ -305,7 +305,7 @@
     }
   },
   "warnings": [
-    "FDA refresh failed; retained 2117 last-known records",
+    "FDA refresh failed; retained 2111 last-known records",
     "USDA refresh failed; retained 1246 last-known records",
     "FDA coverage is degraded: unavailable source surface(s): annualAnnouncements, publicAlerts"
   ],
