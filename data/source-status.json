@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T07:37:11Z",
+  "checkedAt": "2026-12-05T20:23:39Z",
   "fdaSample": [
     {
       "brandNames": [],
@@ -246,22 +246,22 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-05T07:37:11Z",
+  "generatedAt": "2026-12-05T20:23:39Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-05T07:37:11Z",
+      "checkedAt": "2026-12-05T20:23:39Z",
       "coverageComplete": false,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": false,
       "freshnessValidated": false,
-      "lastSuccessfulUpdate": "2026-12-05T07:37:11Z",
+      "lastSuccessfulUpdate": "2026-12-05T20:23:39Z",
       "newestRecallDate": "2026-11-13",
       "qualityStatus": "degraded",
       "recordCount": 2105,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-05T07:37:11Z",
+          "checkedAt": "2026-12-05T20:23:39Z",
           "error": {
             "apiKeySupplied": false,
             "httpReason": "Not Found",
@@ -274,13 +274,13 @@
           "success": false
         },
         "enforcement": {
-          "checkedAt": "2026-12-05T07:37:11Z",
+          "checkedAt": "2026-12-05T20:23:39Z",
           "newestRecallDate": "2026-11-13",
           "recordCount": 2702,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-05T07:37:11Z",
+          "checkedAt": "2026-12-05T20:23:39Z",
           "error": {
             "message": "HTTP Error 404: Not Found",
             "type": "HTTPError"
@@ -292,7 +292,7 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-05T07:37:11Z",
+      "checkedAt": "2026-12-05T20:23:39Z",
       "coverageComplete": false,
       "coverageMethod": "primary-api",
       "current": false,
@@ -305,7 +305,7 @@
     }
   },
   "warnings": [
-    "FDA refresh failed; retained 2108 last-known records",
+    "FDA refresh failed; retained 2105 last-known records",
     "USDA refresh failed; retained 1246 last-known records",
     "FDA coverage is degraded: unavailable source surface(s): annualAnnouncements, publicAlerts"
   ],
