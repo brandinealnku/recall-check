@@ -1,6 +1,17 @@
 {
-  "checkedAt": "2026-12-07T07:58:23Z",
+  "checkedAt": "2026-12-08T01:54:44Z",
   "fdaSample": [
+    {
+      "brandNames": [],
+      "date": "2026-11-16",
+      "id": "FDA-unknown",
+      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "product": "The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag tin. UPC 742676401100",
+      "reason": "May contain Cranberry Spice Hibiscus herbal tea instead of the tea blend labeled on the tin. This packaging error means the tea name and ingredient statement on the affected tins do not accurately describe the tea inside. The herbal tea that could be in the tin contains hibiscus, cinnamon, ginger, carob bits, apple bits, sweet blackberry leaves, cardamom seeds, natural flavors, chicory root, pepper, cloves, cranberry bits and star anise.",
+      "sourceSurfaces": [
+        "enforcement"
+      ]
+    },
     {
       "brandNames": [],
       "date": "2026-11-13",
@@ -8,6 +19,39 @@
       "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
       "product": "OsteoDenx dietary supplement capsules; \"Bio-replenishment for healthy bone formation & improved joint mobility. Sold in 30 capsule and 60 capsule blister packs. 30 count UPC: 8 57294 00722 8 60 count UPC: 8 57294 00734 1 30 count UPC (Amazon): 8 57294 00725 9 60 count UPC (Amazon): 8 57294 00724 2",
       "reason": "Dietary supplement contains undeclared Milk",
+      "sourceSurfaces": [
+        "enforcement"
+      ]
+    },
+    {
+      "brandNames": [],
+      "date": "2026-11-13",
+      "id": "FDA-H-0237-2027",
+      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "product": "Ethel's Baking Company Pecan Dandy Dessert Bars, 6oz., UPC 850054166005, 6 retail units per case, case labeled as Turtle Dandy",
+      "reason": "Undeclared soy lecithin",
+      "sourceSurfaces": [
+        "enforcement"
+      ]
+    },
+    {
+      "brandNames": [],
+      "date": "2026-11-13",
+      "id": "FDA-H-0260-2027",
+      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "product": "Priano Protein Carbonara Tortelloni, 9 oz. plastic unit GTIN 4069366427872",
+      "reason": "Product was exposed to temperatures that may allow growth of pathogens including Clostridium botulinum",
+      "sourceSurfaces": [
+        "enforcement"
+      ]
+    },
+    {
+      "brandNames": [],
+      "date": "2026-11-13",
+      "id": "FDA-H-0261-2027",
+      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "product": "Priano Protein Herb & Cheese Tortelloni, 9 oz. plastic unit GTIN 4069366428190",
+      "reason": "Product was exposed to temperatures that may allow growth of pathogens including Clostridium botulinum",
       "sourceSurfaces": [
         "enforcement"
       ]
@@ -130,10 +174,21 @@
     {
       "brandNames": [],
       "date": "2026-11-07",
-      "id": "FDA-unknown",
+      "id": "FDA-H-0240-2027",
+      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "product": "Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)",
+      "reason": "Undeclared allergen ingredients (milk, shellfish)",
+      "sourceSurfaces": [
+        "enforcement"
+      ]
+    },
+    {
+      "brandNames": [],
+      "date": "2026-11-07",
+      "id": "FDA-H-0241-2027",
       "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
       "product": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
-      "reason": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
+      "reason": "Undeclared allergen ingredients (milk, shellfish)",
       "sourceSurfaces": [
         "enforcement"
       ]
@@ -183,85 +238,24 @@
       "sourceSurfaces": [
         "enforcement"
       ]
-    },
-    {
-      "brandNames": [
-        "Once Upon a Farm"
-      ],
-      "date": "2026-11-02",
-      "id": "FDA-ANN-a18636a43077a0d7",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/once-upon-farm-recalls-all-lots-and-varieties-tractor-wheels-organic-toddler-soft-baked-bars-due",
-      "product": "Tractor Wheels Organic Toddler Soft-Baked Bars (all lots and varieties)",
-      "reason": "Potential choking hazard",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [],
-      "date": "2026-10-30",
-      "id": "FDA-H-0221-2027",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
-      "product": "Pineapple Caffeine / 2606161",
-      "reason": "Undeclared milk allergen",
-      "sourceSurfaces": [
-        "enforcement"
-      ]
-    },
-    {
-      "brandNames": [],
-      "date": "2026-10-30",
-      "id": "FDA-H-0220-2027",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
-      "product": "Island Punch Caffeine / 2512293 Island Punch Caffeine / 2607291 and 2607302",
-      "reason": "Undeclared milk allergen",
-      "sourceSurfaces": [
-        "enforcement"
-      ]
-    },
-    {
-      "brandNames": [
-        "365 Whole Foods Market"
-      ],
-      "date": "2026-10-30",
-      "id": "FDA-ANN-579251092c4a2eee",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/vitality-works-inc-recalls-365-whole-foods-market-ashwagandha-capsules-sold-nationwide-due-potential",
-      "product": "Standardized + Full Spectrum Blend Ashwagandha Capsules",
-      "reason": "Potential to be contaminated with Salmonella",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
-        "Wise Wife"
-      ],
-      "date": "2026-10-29",
-      "id": "FDA-ANN-7c81ff230a56da26",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/slr-food-distribution-inc-recalls-wise-wife-brand-ground-cinnamon-due-elevated-lead-levels",
-      "product": "Ground cinnamon",
-      "reason": "Potential to be contaminated with elevated levels of lead.",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
     }
   ],
-  "generatedAt": "2026-12-07T07:58:23Z",
+  "generatedAt": "2026-12-08T01:54:44Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-07T07:58:23Z",
+      "checkedAt": "2026-12-08T01:54:44Z",
       "coverageComplete": false,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": false,
       "freshnessValidated": false,
-      "lastSuccessfulUpdate": "2026-12-07T07:58:23Z",
-      "newestRecallDate": "2026-11-13",
+      "lastSuccessfulUpdate": "2026-12-08T01:54:44Z",
+      "newestRecallDate": "2026-11-16",
       "qualityStatus": "degraded",
-      "recordCount": 2088,
+      "recordCount": 2104,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-07T07:58:23Z",
+          "checkedAt": "2026-12-08T01:54:44Z",
           "error": {
             "apiKeySupplied": false,
             "httpReason": "Not Found",
@@ -274,13 +268,13 @@
           "success": false
         },
         "enforcement": {
-          "checkedAt": "2026-12-07T07:58:23Z",
-          "newestRecallDate": "2026-11-13",
-          "recordCount": 2681,
+          "checkedAt": "2026-12-08T01:54:44Z",
+          "newestRecallDate": "2026-11-16",
+          "recordCount": 2702,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-07T07:58:23Z",
+          "checkedAt": "2026-12-08T01:54:44Z",
           "error": {
             "message": "HTTP Error 404: Not Found",
             "type": "HTTPError"
@@ -292,7 +286,7 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-07T07:58:23Z",
+      "checkedAt": "2026-12-08T01:54:44Z",
       "coverageComplete": false,
       "coverageMethod": "primary-api",
       "current": false,
@@ -305,7 +299,7 @@
     }
   },
   "warnings": [
-    "FDA refresh failed; retained 2101 last-known records",
+    "FDA refresh failed; retained 2088 last-known records",
     "USDA refresh failed; retained 1246 last-known records",
     "FDA coverage is degraded: unavailable source surface(s): annualAnnouncements, publicAlerts"
   ],
