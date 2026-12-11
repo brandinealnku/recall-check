@@ -1,6 +1,97 @@
 {
-  "checkedAt": "2026-12-11T09:10:24Z",
+  "checkedAt": "2026-12-11T20:43:59Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Nuwati Herbals"
+      ],
+      "date": "2026-12-10",
+      "id": "FDA-PUBLIC-44809abc43d294e0",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+      "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+      "reason": "Potential to be contaminated with Salmonella",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Millville, Malt-O-Meal, Great Value, Mom\u2019s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,"
+      ],
+      "date": "2026-12-07",
+      "id": "FDA-PUBLIC-bf49e7ec1f56bdec",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+      "product": "Cereal",
+      "reason": "Due to a Potential Choking Hazard",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Rabbit Creek"
+      ],
+      "date": "2026-12-07",
+      "id": "FDA-PUBLIC-1b1ba71c81f3e19f",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+      "product": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
+      "reason": "Due to Undeclared Peanut",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Augason Farm"
+      ],
+      "date": "2026-12-05",
+      "id": "FDA-PUBLIC-0f9f182b76e4c328",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+      "product": "Dehydrated Vegetable Medley Blend, Net Wt. 32.5 oz (2lb. 0.5oz) 920 g",
+      "reason": "Undeclared wheat allergen",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Suspiros Cakes"
+      ],
+      "date": "2026-12-04",
+      "id": "FDA-PUBLIC-0c7e3411c540b4a6",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+      "product": "Multiple cake products",
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Raw Shrooms"
+      ],
+      "date": "2026-12-03",
+      "id": "FDA-PUBLIC-7d24f9c2e3ac07e6",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+      "product": "Rest Blend Gummies",
+      "reason": "Contain Amanita muscaria.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "KIND"
+      ],
+      "date": "2026-11-30",
+      "id": "FDA-PUBLIC-975d0222b4619808",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "product": "Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging",
+      "reason": "Potential Undeclared Peanut Allergen",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [],
       "date": "2026-11-16",
@@ -157,151 +248,55 @@
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
-    },
-    {
-      "brandNames": [
-        "Fresh to You"
-      ],
-      "date": "2026-11-08",
-      "id": "FDA-ANN-a58372f212b1f3f2",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
-      "product": "Sausage, Egg & Cheese Biscuit Sandwich",
-      "reason": "Potential to be contaminated with Listeria monocytogenes.",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [],
-      "date": "2026-11-07",
-      "id": "FDA-H-0240-2027",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
-      "product": "Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)",
-      "reason": "Undeclared allergen ingredients (milk, shellfish)",
-      "sourceSurfaces": [
-        "enforcement"
-      ]
-    },
-    {
-      "brandNames": [],
-      "date": "2026-11-07",
-      "id": "FDA-H-0241-2027",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
-      "product": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
-      "reason": "Undeclared allergen ingredients (milk, shellfish)",
-      "sourceSurfaces": [
-        "enforcement"
-      ]
-    },
-    {
-      "brandNames": [],
-      "date": "2026-11-06",
-      "id": "FDA-H-0229-2027",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
-      "product": "Fresh To You Sausage, Egg & Cheese Biscuit Sandwich, net weight. 4.6 oz (131g). Refrigerated breakfast sandwich sold to the general population, packaging is flexible clear film package. UPC 8 40549 30168 4. Manufactured By: RFR Renton, WA 98057.",
-      "reason": "Possible Listeria monocytogenes contamination.",
-      "sourceSurfaces": [
-        "enforcement"
-      ]
-    },
-    {
-      "brandNames": [],
-      "date": "2026-11-03",
-      "id": "FDA-H-0222-2027",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
-      "product": "Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box contains 10 smaller boxes of 6 candies each. Net weight: 300 g. UPC/Barcode: 5285002251390",
-      "reason": "Undeclared tadalafil",
-      "sourceSurfaces": [
-        "enforcement"
-      ]
-    },
-    {
-      "brandNames": [
-        "Brad\u2019s"
-      ],
-      "date": "2026-11-03",
-      "id": "FDA-ANN-bebf7514c3603765",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/snack-right-super-foods-inc-dba-brads-raw-chips-recalls-brads-crunchy-kale-veggie-chips-due",
-      "product": "Crunchy Kale and Veggie Chips Kale",
-      "reason": "Product may contain thallium.",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [],
-      "date": "2026-11-02",
-      "id": "FDA-H-0213-2027",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
-      "product": "Healthy Land; Salmon Milt; Prostar; Human Energy; Controls Prostate Enlargement, Help Easy Urinate, Improve Bladder & Urine Health, Improve Stamina, No Fatigue; 120 capsules/ 750mg UPC: 210591508049",
-      "reason": "Undeclared allergen ingredient (Milk)",
-      "sourceSurfaces": [
-        "enforcement"
-      ]
     }
   ],
-  "generatedAt": "2026-12-11T09:10:24Z",
+  "generatedAt": "2026-12-11T20:43:59Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-11T09:10:24Z",
-      "coverageComplete": false,
+      "checkedAt": "2026-12-11T20:43:59Z",
+      "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
-      "current": false,
-      "freshnessValidated": false,
-      "lastSuccessfulUpdate": "2026-12-11T09:10:24Z",
-      "newestRecallDate": "2026-11-16",
-      "qualityStatus": "degraded",
-      "recordCount": 2089,
+      "current": true,
+      "freshnessValidated": true,
+      "lastSuccessfulUpdate": "2026-12-11T20:43:59Z",
+      "newestRecallDate": "2026-12-10",
+      "qualityStatus": "current",
+      "recordCount": 2096,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-11T09:10:24Z",
-          "error": {
-            "apiKeySupplied": false,
-            "httpReason": "Not Found",
-            "httpStatus": 404,
-            "message": "Not found",
-            "paginationOffset": 0
-          },
+          "checkedAt": "2026-12-11T20:43:59Z",
           "newestRecallDate": "2026-11-13",
-          "recordCount": 257,
-          "success": false
+          "recordCount": 271,
+          "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-11T09:10:24Z",
+          "checkedAt": "2026-12-11T20:43:59Z",
           "newestRecallDate": "2026-11-16",
           "recordCount": 2685,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-11T09:10:24Z",
-          "error": {
-            "message": "HTTP Error 404: Not Found",
-            "type": "HTTPError"
-          },
-          "newestRecallDate": "",
-          "recordCount": 0,
-          "success": false
+          "checkedAt": "2026-12-11T20:43:59Z",
+          "newestRecallDate": "2026-12-10",
+          "recordCount": 7,
+          "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-11T09:10:24Z",
-      "coverageComplete": false,
+      "checkedAt": "2026-12-11T20:43:59Z",
+      "coverageComplete": true,
       "coverageMethod": "primary-api",
-      "current": false,
-      "freshnessValidated": false,
-      "lastSuccessfulUpdate": "2026-11-27T21:10:47Z",
-      "newestRecallDate": "2026-11-22",
-      "qualityStatus": "unavailable",
-      "recordCount": 1246,
-      "success": false
+      "current": true,
+      "freshnessValidated": true,
+      "lastSuccessfulUpdate": "2026-12-11T20:43:59Z",
+      "newestRecallDate": "2026-12-04",
+      "qualityStatus": "current",
+      "recordCount": 2037,
+      "success": true
     }
   },
-  "warnings": [
-    "FDA refresh failed; retained 2093 last-known records",
-    "USDA refresh failed; retained 1246 last-known records",
-    "FDA coverage is degraded: unavailable source surface(s): annualAnnouncements, publicAlerts"
-  ],
+  "warnings": [],
   "workflowVersion": "0.7.0"
 }
