@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T05:48:27Z",
+  "checkedAt": "2026-12-12T22:00:10Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -250,34 +250,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-12T05:48:27Z",
+  "generatedAt": "2026-12-12T22:00:10Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-12T05:48:27Z",
+      "checkedAt": "2026-12-12T22:00:10Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-12T05:48:27Z",
+      "lastSuccessfulUpdate": "2026-12-12T22:00:10Z",
       "newestRecallDate": "2026-12-11",
       "qualityStatus": "current",
       "recordCount": 2092,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-12T05:48:27Z",
+          "checkedAt": "2026-12-12T22:00:10Z",
           "newestRecallDate": "2026-11-13",
           "recordCount": 271,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-12T05:48:27Z",
+          "checkedAt": "2026-12-12T22:00:10Z",
           "newestRecallDate": "2026-11-16",
           "recordCount": 2679,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-12T05:48:27Z",
+          "checkedAt": "2026-12-12T22:00:10Z",
           "newestRecallDate": "2026-12-11",
           "recordCount": 8,
           "success": true
@@ -285,12 +285,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-12T05:48:27Z",
+      "checkedAt": "2026-12-12T22:00:10Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-12T05:48:27Z",
+      "lastSuccessfulUpdate": "2026-12-12T22:00:10Z",
       "newestRecallDate": "2026-12-04",
       "qualityStatus": "current",
       "recordCount": 2037,
