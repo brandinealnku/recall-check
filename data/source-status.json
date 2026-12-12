@@ -1,6 +1,45 @@
 {
-  "checkedAt": "2026-12-11T20:43:59Z",
+  "checkedAt": "2026-12-12T05:48:27Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Bakreu"
+      ],
+      "date": "2026-12-11",
+      "id": "FDA-PUBLIC-4c29736b74dc2f52",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+      "product": "Bakreu Dried Taranka with Caviar 1.13lb.",
+      "reason": "The product was found to be improperly eviscerated.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Bakreu"
+      ],
+      "date": "2026-12-11",
+      "id": "FDA-PUBLIC-81db774755d34aff",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+      "product": "Bakreu Dried Goby 250g",
+      "reason": "The product was found to be improperly eviscerated.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "San Francisco Herb Company"
+      ],
+      "date": "2026-12-11",
+      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "product": "Yellow Dock Root",
+      "reason": "Potential to be contaminated with Salmonella",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "Nuwati Herbals"
@@ -62,32 +101,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
       "product": "Multiple cake products",
       "reason": "Potential to be contaminated with Listeria monocytogenes",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Raw Shrooms"
-      ],
-      "date": "2026-12-03",
-      "id": "FDA-PUBLIC-7d24f9c2e3ac07e6",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
-      "product": "Rest Blend Gummies",
-      "reason": "Contain Amanita muscaria.",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "KIND"
-      ],
-      "date": "2026-11-30",
-      "id": "FDA-PUBLIC-975d0222b4619808",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-      "product": "Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging",
-      "reason": "Potential Undeclared Peanut Allergen",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -235,62 +248,49 @@
       "sourceSurfaces": [
         "enforcement"
       ]
-    },
-    {
-      "brandNames": [
-        "Eugia"
-      ],
-      "date": "2026-11-09",
-      "id": "FDA-ANN-e20cd0f67b3d615b",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/eugia-us-llc-fka-auro-medics-pharma-llc-issues-voluntary-nationwide-recall-vancomycin-hydrochloride",
-      "product": "Vancomycin Hydrochloride for Injection USP 1.25g/Vial-30mL (Single Dose Vial)",
-      "reason": "Presence of particulate matter identified as a glass particle inside the vial",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
     }
   ],
-  "generatedAt": "2026-12-11T20:43:59Z",
+  "generatedAt": "2026-12-12T05:48:27Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-11T20:43:59Z",
+      "checkedAt": "2026-12-12T05:48:27Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-11T20:43:59Z",
-      "newestRecallDate": "2026-12-10",
+      "lastSuccessfulUpdate": "2026-12-12T05:48:27Z",
+      "newestRecallDate": "2026-12-11",
       "qualityStatus": "current",
-      "recordCount": 2096,
+      "recordCount": 2092,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-11T20:43:59Z",
+          "checkedAt": "2026-12-12T05:48:27Z",
           "newestRecallDate": "2026-11-13",
           "recordCount": 271,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-11T20:43:59Z",
+          "checkedAt": "2026-12-12T05:48:27Z",
           "newestRecallDate": "2026-11-16",
-          "recordCount": 2685,
+          "recordCount": 2679,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-11T20:43:59Z",
-          "newestRecallDate": "2026-12-10",
-          "recordCount": 7,
+          "checkedAt": "2026-12-12T05:48:27Z",
+          "newestRecallDate": "2026-12-11",
+          "recordCount": 8,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-11T20:43:59Z",
+      "checkedAt": "2026-12-12T05:48:27Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-11T20:43:59Z",
+      "lastSuccessfulUpdate": "2026-12-12T05:48:27Z",
       "newestRecallDate": "2026-12-04",
       "qualityStatus": "current",
       "recordCount": 2037,
