@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:44:00Z",
+  "generatedAt": "2026-12-14T07:47:04Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-14T07:44:00Z",
-    "lastSuccessfulUpdate": "2026-12-14T07:44:00Z",
+    "checkedAt": "2026-12-14T07:47:04Z",
+    "lastSuccessfulUpdate": "2026-12-14T07:47:04Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-14T07:44:00Z",
-        "lastSuccessfulUpdate": "2026-12-14T07:44:00Z",
+        "checkedAt": "2026-12-14T07:47:04Z",
+        "lastSuccessfulUpdate": "2026-12-14T07:47:04Z",
         "recordCount": 2086,
         "newestRecallDate": "2026-12-11",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-14T07:44:00Z",
+            "checkedAt": "2026-12-14T07:47:04Z",
             "recordCount": 271,
             "newestRecallDate": "2026-11-13"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-14T07:44:00Z",
+            "checkedAt": "2026-12-14T07:47:04Z",
             "recordCount": 8,
             "newestRecallDate": "2026-12-11"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-14T07:44:00Z",
+            "checkedAt": "2026-12-14T07:47:04Z",
             "recordCount": 2673,
             "newestRecallDate": "2026-11-16"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-14T07:44:00Z",
-        "retrievedAt": "2026-12-14T07:44:00Z",
-        "lastSuccessfulUpdate": "2026-12-14T07:44:00Z",
+        "checkedAt": "2026-12-14T07:47:04Z",
+        "retrievedAt": "2026-12-14T07:47:04Z",
+        "lastSuccessfulUpdate": "2026-12-14T07:47:04Z",
         "newestRecallDate": "2026-12-04",
         "recordCount": 2037,
         "error": null,
@@ -71,6 +71,78 @@
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-11",
+        "ageDaysAtRefresh": 3,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Yellow Dock Root",
+      "recallingFirm": "Hanscomb & Marra, Inc.",
+      "productDescription": "Yellow Dock Root",
+      "brandNames": [
+        "San Francisco Herb Company"
+      ],
+      "productNames": [
+        "Yellow Dock Root"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Potential to be contaminated with Salmonella",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-11",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-11",
+        "brand": "San Francisco Herb Company",
+        "product": "Yellow Dock Root",
+        "productType": "Food & Beverages",
+        "reason": "Potential to be contaminated with Salmonella",
+        "company": "Hanscomb & Marra, Inc.",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
+      },
+      "searchText": "hanscomb & marra, inc. san francisco herb company yellow dock root potential to be contaminated with salmonella",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "id": "FDA-PUBLIC-4c29736b74dc2f52",
       "sourceRecordId": "PUBLIC-4c29736b74dc2f52",
@@ -213,78 +285,6 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-81db774755d34aff",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
-      "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-11",
-        "ageDaysAtRefresh": 3,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Yellow Dock Root",
-      "recallingFirm": "Hanscomb & Marra, Inc.",
-      "productDescription": "Yellow Dock Root",
-      "brandNames": [
-        "San Francisco Herb Company"
-      ],
-      "productNames": [
-        "Yellow Dock Root"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Potential to be contaminated with Salmonella",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-11",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-11",
-        "brand": "San Francisco Herb Company",
-        "product": "Yellow Dock Root",
-        "productType": "Food & Beverages",
-        "reason": "Potential to be contaminated with Salmonella",
-        "company": "Hanscomb & Marra, Inc.",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
-      },
-      "searchText": "hanscomb & marra, inc. san francisco herb company yellow dock root potential to be contaminated with salmonella",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
         }
       ],
       "sourceSurfaces": [

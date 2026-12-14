@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-14T07:44:00Z",
+  "checkedAt": "2026-12-14T07:47:04Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "San Francisco Herb Company"
+      ],
+      "date": "2026-12-11",
+      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "product": "Yellow Dock Root",
+      "reason": "Potential to be contaminated with Salmonella",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "Bakreu"
@@ -23,19 +36,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
       "product": "Bakreu Dried Goby 250g",
       "reason": "The product was found to be improperly eviscerated.",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "San Francisco Herb Company"
-      ],
-      "date": "2026-12-11",
-      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "product": "Yellow Dock Root",
-      "reason": "Potential to be contaminated with Salmonella",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -250,34 +250,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-14T07:44:00Z",
+  "generatedAt": "2026-12-14T07:47:04Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-14T07:44:00Z",
+      "checkedAt": "2026-12-14T07:47:04Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-14T07:44:00Z",
+      "lastSuccessfulUpdate": "2026-12-14T07:47:04Z",
       "newestRecallDate": "2026-12-11",
       "qualityStatus": "current",
       "recordCount": 2086,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-14T07:44:00Z",
+          "checkedAt": "2026-12-14T07:47:04Z",
           "newestRecallDate": "2026-11-13",
           "recordCount": 271,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-14T07:44:00Z",
+          "checkedAt": "2026-12-14T07:47:04Z",
           "newestRecallDate": "2026-11-16",
           "recordCount": 2673,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-14T07:44:00Z",
+          "checkedAt": "2026-12-14T07:47:04Z",
           "newestRecallDate": "2026-12-11",
           "recordCount": 8,
           "success": true
@@ -285,12 +285,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-14T07:44:00Z",
+      "checkedAt": "2026-12-14T07:47:04Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-14T07:44:00Z",
+      "lastSuccessfulUpdate": "2026-12-14T07:47:04Z",
       "newestRecallDate": "2026-12-04",
       "qualityStatus": "current",
       "recordCount": 2037,
