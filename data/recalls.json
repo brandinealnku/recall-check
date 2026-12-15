@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:57:41Z",
+  "generatedAt": "2026-12-15T10:00:09Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-15T04:57:41Z",
-    "lastSuccessfulUpdate": "2026-12-15T04:57:41Z",
+    "checkedAt": "2026-12-15T10:00:09Z",
+    "lastSuccessfulUpdate": "2026-12-15T10:00:09Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-15T04:57:41Z",
-        "lastSuccessfulUpdate": "2026-12-15T04:57:41Z",
+        "checkedAt": "2026-12-15T10:00:09Z",
+        "lastSuccessfulUpdate": "2026-12-15T10:00:09Z",
         "recordCount": 2086,
         "newestRecallDate": "2026-11-24",
         "current": false,
@@ -30,7 +30,7 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": false,
-            "checkedAt": "2026-12-15T04:57:41Z",
+            "checkedAt": "2026-12-15T10:00:09Z",
             "recordCount": 257,
             "newestRecallDate": "2026-11-13",
             "error": {
@@ -43,7 +43,7 @@
           },
           "publicAlerts": {
             "success": false,
-            "checkedAt": "2026-12-15T04:57:41Z",
+            "checkedAt": "2026-12-15T10:00:09Z",
             "recordCount": 0,
             "newestRecallDate": "",
             "error": {
@@ -53,7 +53,7 @@
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-15T04:57:41Z",
+            "checkedAt": "2026-12-15T10:00:09Z",
             "recordCount": 2681,
             "newestRecallDate": "2026-11-24"
           }
@@ -62,9 +62,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-15T04:57:41Z",
-        "retrievedAt": "2026-12-15T04:57:41Z",
-        "lastSuccessfulUpdate": "2026-12-15T04:57:41Z",
+        "checkedAt": "2026-12-15T10:00:09Z",
+        "retrievedAt": "2026-12-15T10:00:09Z",
+        "lastSuccessfulUpdate": "2026-12-15T10:00:09Z",
         "newestRecallDate": "2026-12-04",
         "recordCount": 2037,
         "error": null,
@@ -78,7 +78,7 @@
       "FDA": 2086,
       "USDA": 1248
     },
-    "recordsWithIdentifierCandidates": 928,
+    "recordsWithIdentifierCandidates": 935,
     "warnings": [
       "FDA refresh failed; retained 2086 last-known records",
       "FDA coverage is degraded: unavailable source surface(s): annualAnnouncements, publicAlerts"
