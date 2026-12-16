@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-16T05:53:41Z",
+  "checkedAt": "2026-12-16T17:07:02Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Amy\u2019s"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "reason": "May contain undeclared milk.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "Rize"
@@ -10,6 +23,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
       "product": "Chocolate Bars",
       "reason": "Contains undeclared milk",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "San Francisco Herb Company"
+      ],
+      "date": "2026-12-11",
+      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "product": "Yellow Dock Root",
+      "reason": "Potential to be contaminated with Salmonella",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -42,19 +68,6 @@
     },
     {
       "brandNames": [
-        "San Francisco Herb Company"
-      ],
-      "date": "2026-12-11",
-      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "product": "Yellow Dock Root",
-      "reason": "Potential to be contaminated with Salmonella",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "Nuwati Herbals"
       ],
       "date": "2026-12-10",
@@ -75,19 +88,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
       "product": "Cereal",
       "reason": "Due to a Potential Choking Hazard",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Rabbit Creek"
-      ],
-      "date": "2026-12-07",
-      "id": "FDA-PUBLIC-1b1ba71c81f3e19f",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
-      "product": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
-      "reason": "Due to Undeclared Peanut",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -244,47 +244,47 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-16T05:53:41Z",
+  "generatedAt": "2026-12-16T17:07:02Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-16T05:53:41Z",
+      "checkedAt": "2026-12-16T17:07:02Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-16T05:53:41Z",
-      "newestRecallDate": "2026-12-14",
+      "lastSuccessfulUpdate": "2026-12-16T17:07:02Z",
+      "newestRecallDate": "2026-12-16",
       "qualityStatus": "current",
       "recordCount": 2093,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-16T05:53:41Z",
+          "checkedAt": "2026-12-16T17:07:02Z",
           "newestRecallDate": "2026-11-13",
           "recordCount": 271,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-16T05:53:41Z",
+          "checkedAt": "2026-12-16T17:07:02Z",
           "newestRecallDate": "2026-11-24",
           "recordCount": 2681,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-16T05:53:41Z",
-          "newestRecallDate": "2026-12-14",
+          "checkedAt": "2026-12-16T17:07:02Z",
+          "newestRecallDate": "2026-12-16",
           "recordCount": 7,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-16T05:53:41Z",
+      "checkedAt": "2026-12-16T17:07:02Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-16T05:53:41Z",
+      "lastSuccessfulUpdate": "2026-12-16T17:07:02Z",
       "newestRecallDate": "2026-12-04",
       "qualityStatus": "current",
       "recordCount": 2037,

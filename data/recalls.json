@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:53:41Z",
+  "generatedAt": "2026-12-16T17:07:02Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,15 +14,15 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-16T05:53:41Z",
-    "lastSuccessfulUpdate": "2026-12-16T05:53:41Z",
+    "checkedAt": "2026-12-16T17:07:02Z",
+    "lastSuccessfulUpdate": "2026-12-16T17:07:02Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-16T05:53:41Z",
-        "lastSuccessfulUpdate": "2026-12-16T05:53:41Z",
+        "checkedAt": "2026-12-16T17:07:02Z",
+        "lastSuccessfulUpdate": "2026-12-16T17:07:02Z",
         "recordCount": 2093,
-        "newestRecallDate": "2026-12-14",
+        "newestRecallDate": "2026-12-16",
         "current": true,
         "qualityStatus": "current",
         "coverageComplete": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-16T05:53:41Z",
+            "checkedAt": "2026-12-16T17:07:02Z",
             "recordCount": 271,
             "newestRecallDate": "2026-11-13"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-16T05:53:41Z",
+            "checkedAt": "2026-12-16T17:07:02Z",
             "recordCount": 7,
-            "newestRecallDate": "2026-12-14"
+            "newestRecallDate": "2026-12-16"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-16T05:53:41Z",
+            "checkedAt": "2026-12-16T17:07:02Z",
             "recordCount": 2681,
             "newestRecallDate": "2026-11-24"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-16T05:53:41Z",
-        "retrievedAt": "2026-12-16T05:53:41Z",
-        "lastSuccessfulUpdate": "2026-12-16T05:53:41Z",
+        "checkedAt": "2026-12-16T17:07:02Z",
+        "retrievedAt": "2026-12-16T17:07:02Z",
+        "lastSuccessfulUpdate": "2026-12-16T17:07:02Z",
         "newestRecallDate": "2026-12-04",
         "recordCount": 2037,
         "error": null,
@@ -71,6 +71,78 @@
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-16",
+        "ageDaysAtRefresh": 0,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Breakfast Tofu Scramble Wrap",
+      "recallingFirm": "Amy\u2019s Kitchen",
+      "productDescription": "Breakfast Tofu Scramble Wrap",
+      "brandNames": [
+        "Amy\u2019s"
+      ],
+      "productNames": [
+        "Breakfast Tofu Scramble Wrap"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "May contain undeclared milk.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-16",
+        "brand": "Amy\u2019s",
+        "product": "Breakfast Tofu Scramble Wrap",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "May contain undeclared milk.",
+        "company": "Amy\u2019s Kitchen",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+      },
+      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "id": "FDA-PUBLIC-9af81483cc8a687e",
       "sourceRecordId": "PUBLIC-9af81483cc8a687e",
@@ -137,6 +209,78 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-9af81483cc8a687e",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-11",
+        "ageDaysAtRefresh": 5,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Yellow Dock Root",
+      "recallingFirm": "Hanscomb & Marra, Inc.",
+      "productDescription": "Yellow Dock Root",
+      "brandNames": [
+        "San Francisco Herb Company"
+      ],
+      "productNames": [
+        "Yellow Dock Root"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Potential to be contaminated with Salmonella",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-11",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-11",
+        "brand": "San Francisco Herb Company",
+        "product": "Yellow Dock Root",
+        "productType": "Food & Beverages",
+        "reason": "Potential to be contaminated with Salmonella",
+        "company": "Hanscomb & Marra, Inc.",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
+      },
+      "searchText": "hanscomb & marra, inc. san francisco herb company yellow dock root potential to be contaminated with salmonella",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
         }
       ],
       "sourceSurfaces": [
@@ -292,78 +436,6 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
-      "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-11",
-        "ageDaysAtRefresh": 5,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Yellow Dock Root",
-      "recallingFirm": "Hanscomb & Marra, Inc.",
-      "productDescription": "Yellow Dock Root",
-      "brandNames": [
-        "San Francisco Herb Company"
-      ],
-      "productNames": [
-        "Yellow Dock Root"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Potential to be contaminated with Salmonella",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-11",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-11",
-        "brand": "San Francisco Herb Company",
-        "product": "Yellow Dock Root",
-        "productType": "Food & Beverages",
-        "reason": "Potential to be contaminated with Salmonella",
-        "company": "Hanscomb & Marra, Inc.",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
-      },
-      "searchText": "hanscomb & marra, inc. san francisco herb company yellow dock root potential to be contaminated with salmonella",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-44809abc43d294e0",
       "sourceRecordId": "PUBLIC-44809abc43d294e0",
       "agency": "FDA",
@@ -421,7 +493,7 @@
         "date": "2026-12-10",
         "brand": "Nuwati Herbals",
         "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
-        "productType": "Food & Beverages",
+        "productType": "Food & Beverages, Foodborne Illness",
         "reason": "Potential to be contaminated with Salmonella",
         "company": "Nuwati Herbals",
         "terminated": "",
@@ -506,78 +578,6 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-bf49e7ec1f56bdec",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-1b1ba71c81f3e19f",
-      "sourceRecordId": "PUBLIC-1b1ba71c81f3e19f",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-07",
-        "ageDaysAtRefresh": 9,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
-      "recallingFirm": "Sunflower Food Company",
-      "productDescription": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
-      "brandNames": [
-        "Rabbit Creek"
-      ],
-      "productNames": [
-        "Rabbit Creek Premium Baking Butterscotch Cookie Mix"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Due to Undeclared Peanut",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-07",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-07",
-        "brand": "Rabbit Creek",
-        "product": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
-        "productType": "Food & Beverages",
-        "reason": "Due to Undeclared Peanut",
-        "company": "Sunflower Food Company",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut"
-      },
-      "searchText": "sunflower food company rabbit creek rabbit creek premium baking butterscotch cookie mix due to undeclared peanut",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-1b1ba71c81f3e19f",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut"
         }
       ],
       "sourceSurfaces": [
