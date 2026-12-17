@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T23:59:10Z",
+  "checkedAt": "2026-12-17T05:44:18Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -10,6 +10,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "product": "Breakfast Tofu Scramble Wrap",
       "reason": "May contain undeclared milk.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-93b4731ff8333f02",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "product": "Multiple types of bread loaves",
+      "reason": "Potential presence of aluminum metal fragments",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -29,26 +42,14 @@
     },
     {
       "brandNames": [
+        "Rize of Hope",
         "Rize"
       ],
-      "date": "2026-12-14",
-      "id": "FDA-PUBLIC-9af81483cc8a687e",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-16d4860de9248a9e",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
       "product": "Chocolate Bars",
-      "reason": "Contains undeclared milk",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Bakreu"
-      ],
-      "date": "2026-12-11",
-      "id": "FDA-PUBLIC-4c29736b74dc2f52",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-      "product": "Bakreu Dried Taranka with Caviar 1.13lb.",
-      "reason": "The product was found to be improperly eviscerated.",
+      "reason": "Undeclared milk, wheat, and soy allergens",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -62,6 +63,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
       "product": "Yellow Dock Root",
       "reason": "Potential to be contaminated with Salmonella",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Bakreu"
+      ],
+      "date": "2026-12-11",
+      "id": "FDA-PUBLIC-4c29736b74dc2f52",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+      "product": "Bakreu Dried Taranka with Caviar 1.13lb.",
+      "reason": "The product was found to be improperly eviscerated.",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -229,62 +243,49 @@
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
-    },
-    {
-      "brandNames": [
-        "Candy Power For Man"
-      ],
-      "date": "2026-11-12",
-      "id": "FDA-ANN-b085af29f0e70075",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/eros-apothecary-issues-recall-candy-power-man-organic-honey-due-undeclared-tadalafil",
-      "product": "Honey Dietary Supplement",
-      "reason": "Contain Undeclared Tadalafil",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
     }
   ],
-  "generatedAt": "2026-12-16T23:59:10Z",
+  "generatedAt": "2026-12-17T05:44:18Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-16T23:59:10Z",
+      "checkedAt": "2026-12-17T05:44:18Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-16T23:59:10Z",
+      "lastSuccessfulUpdate": "2026-12-17T05:44:18Z",
       "newestRecallDate": "2026-12-16",
       "qualityStatus": "current",
       "recordCount": 2093,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-16T23:59:10Z",
+          "checkedAt": "2026-12-17T05:44:18Z",
           "newestRecallDate": "2026-11-13",
           "recordCount": 271,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-16T23:59:10Z",
+          "checkedAt": "2026-12-17T05:44:18Z",
           "newestRecallDate": "2026-11-24",
-          "recordCount": 2681,
+          "recordCount": 2680,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-16T23:59:10Z",
+          "checkedAt": "2026-12-17T05:44:18Z",
           "newestRecallDate": "2026-12-16",
-          "recordCount": 7,
+          "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-16T23:59:10Z",
+      "checkedAt": "2026-12-17T05:44:18Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-16T23:59:10Z",
+      "lastSuccessfulUpdate": "2026-12-17T05:44:18Z",
       "newestRecallDate": "2026-12-04",
       "qualityStatus": "current",
       "recordCount": 2037,
