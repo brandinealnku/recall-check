@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:44:18Z",
+  "generatedAt": "2026-12-17T12:54:56Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,14 +14,14 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-17T05:44:18Z",
-    "lastSuccessfulUpdate": "2026-12-17T05:44:18Z",
+    "checkedAt": "2026-12-17T12:54:56Z",
+    "lastSuccessfulUpdate": "2026-12-17T12:54:56Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-17T05:44:18Z",
-        "lastSuccessfulUpdate": "2026-12-17T05:44:18Z",
-        "recordCount": 2093,
+        "checkedAt": "2026-12-17T12:54:56Z",
+        "lastSuccessfulUpdate": "2026-12-17T12:54:56Z",
+        "recordCount": 2092,
         "newestRecallDate": "2026-12-16",
         "current": true,
         "qualityStatus": "current",
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-17T05:44:18Z",
+            "checkedAt": "2026-12-17T12:54:56Z",
             "recordCount": 271,
             "newestRecallDate": "2026-11-13"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-17T05:44:18Z",
-            "recordCount": 9,
+            "checkedAt": "2026-12-17T12:54:56Z",
+            "recordCount": 8,
             "newestRecallDate": "2026-12-16"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-17T05:44:18Z",
+            "checkedAt": "2026-12-17T12:54:56Z",
             "recordCount": 2680,
             "newestRecallDate": "2026-11-24"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-17T05:44:18Z",
-        "retrievedAt": "2026-12-17T05:44:18Z",
-        "lastSuccessfulUpdate": "2026-12-17T05:44:18Z",
+        "checkedAt": "2026-12-17T12:54:56Z",
+        "retrievedAt": "2026-12-17T12:54:56Z",
+        "lastSuccessfulUpdate": "2026-12-17T12:54:56Z",
         "newestRecallDate": "2026-12-04",
         "recordCount": 2037,
         "error": null,
@@ -64,13 +64,85 @@
       }
     },
     "recordCountByAgency": {
-      "FDA": 2093,
+      "FDA": 2092,
       "USDA": 1248
     },
     "recordsWithIdentifierCandidates": 37,
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
+      "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-16",
+        "ageDaysAtRefresh": 1,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Organic Apricots with Pits",
+      "recallingFirm": "Delicious Food Distribution Inc.",
+      "productDescription": "Organic Apricots with Pits",
+      "brandNames": [
+        "Ayyub Natural"
+      ],
+      "productNames": [
+        "Organic Apricots with Pits"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared sulfites",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-16",
+        "brand": "Ayyub Natural",
+        "product": "Organic Apricots with Pits",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared sulfites",
+        "company": "Delicious Food Distribution Inc.",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+      },
+      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "id": "FDA-PUBLIC-e26253dc46cf631f",
       "sourceRecordId": "PUBLIC-e26253dc46cf631f",
@@ -209,78 +281,6 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-93b4731ff8333f02",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 1,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Organic Apricots with Pits",
-      "recallingFirm": "Delicious Food Distribution Inc.",
-      "productDescription": "Organic Apricots with Pits",
-      "brandNames": [
-        "Ayyub Natural"
-      ],
-      "productNames": [
-        "Organic Apricots with Pits"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Undeclared sulfites",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-16",
-        "brand": "Ayyub Natural",
-        "product": "Organic Apricots with Pits",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared sulfites",
-        "company": "Delicious Food Distribution Inc.",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
-      },
-      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
         }
       ],
       "sourceSurfaces": [
@@ -579,83 +579,6 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-81db774755d34aff",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-44809abc43d294e0",
-      "sourceRecordId": "PUBLIC-44809abc43d294e0",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-10",
-        "ageDaysAtRefresh": 7,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
-      "recallingFirm": "Nuwati Herbals",
-      "productDescription": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
-      "brandNames": [
-        "Nuwati Herbals"
-      ],
-      "productNames": [
-        "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [
-        "6oz",
-        "170g",
-        "3oz",
-        "85g"
-      ],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Potential to be contaminated with Salmonella",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-10",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "medium",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 4,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-10",
-        "brand": "Nuwati Herbals",
-        "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
-        "productType": "Food & Beverages, Foodborne Illness",
-        "reason": "Potential to be contaminated with Salmonella",
-        "company": "Nuwati Herbals",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk"
-      },
-      "searchText": "nuwati herbals nuwati herbals toxaway teas net wt. 6oz (170g) toxaway teas net wt. 3oz (85g) potential to be contaminated with salmonella",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-44809abc43d294e0",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk"
         }
       ],
       "sourceSurfaces": [
