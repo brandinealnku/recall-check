@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:08:36Z",
+  "generatedAt": "2026-12-17T21:59:23Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-17T21:08:36Z",
-    "lastSuccessfulUpdate": "2026-12-17T21:08:36Z",
+    "checkedAt": "2026-12-17T21:59:23Z",
+    "lastSuccessfulUpdate": "2026-12-17T21:59:23Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-17T21:08:36Z",
-        "lastSuccessfulUpdate": "2026-12-17T21:08:36Z",
+        "checkedAt": "2026-12-17T21:59:23Z",
+        "lastSuccessfulUpdate": "2026-12-17T21:59:23Z",
         "recordCount": 2122,
         "newestRecallDate": "2026-12-16",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-17T21:08:36Z",
+            "checkedAt": "2026-12-17T21:59:23Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-17T21:08:36Z",
-            "recordCount": 8,
+            "checkedAt": "2026-12-17T21:59:23Z",
+            "recordCount": 9,
             "newestRecallDate": "2026-12-16"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-17T21:08:36Z",
+            "checkedAt": "2026-12-17T21:59:23Z",
             "recordCount": 2680,
             "newestRecallDate": "2026-11-24"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-17T21:08:36Z",
-        "retrievedAt": "2026-12-17T21:08:36Z",
-        "lastSuccessfulUpdate": "2026-12-17T21:08:36Z",
+        "checkedAt": "2026-12-17T21:59:23Z",
+        "retrievedAt": "2026-12-17T21:59:23Z",
+        "lastSuccessfulUpdate": "2026-12-17T21:59:23Z",
         "newestRecallDate": "2026-12-04",
         "recordCount": 2037,
         "error": null,
@@ -71,6 +71,162 @@
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-16",
+        "ageDaysAtRefresh": 1,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Breakfast Tofu Scramble Wrap",
+      "recallingFirm": "Amy\u2019s Kitchen",
+      "productDescription": "Breakfast Tofu Scramble Wrap",
+      "brandNames": [
+        "Amy\u2019s"
+      ],
+      "productNames": [
+        "Breakfast Tofu Scramble Wrap"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "May contain undeclared milk.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-16",
+        "brand": "Amy\u2019s",
+        "product": "Breakfast Tofu Scramble Wrap",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "May contain undeclared milk.",
+        "company": "Amy\u2019s Kitchen",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+      },
+      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-f50dc882c4bb90cf",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
+      "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-16",
+        "ageDaysAtRefresh": 1,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Organic Apricots with Pits",
+      "recallingFirm": "Delicious Food Distribution Inc.",
+      "productDescription": "Organic Apricots with Pits",
+      "brandNames": [
+        "Ayyub Natural"
+      ],
+      "productNames": [
+        "Organic Apricots with Pits"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared sulfites",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-16",
+        "brand": "Ayyub Natural",
+        "product": "Organic Apricots with Pits",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared sulfites",
+        "company": "Delicious Food Distribution Inc.",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+      },
+      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
     {
       "id": "FDA-PUBLIC-93b4731ff8333f02",
       "sourceRecordId": "PUBLIC-93b4731ff8333f02",
@@ -239,162 +395,6 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
-      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 1,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Breakfast Tofu Scramble Wrap",
-      "recallingFirm": "Amy\u2019s Kitchen",
-      "productDescription": "Breakfast Tofu Scramble Wrap",
-      "brandNames": [
-        "Amy\u2019s"
-      ],
-      "productNames": [
-        "Breakfast Tofu Scramble Wrap"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "May contain undeclared milk.",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-16",
-        "brand": "Amy\u2019s",
-        "product": "Breakfast Tofu Scramble Wrap",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "May contain undeclared milk.",
-        "company": "Amy\u2019s Kitchen",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-      },
-      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        },
-        {
-          "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-f50dc882c4bb90cf",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 1,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Organic Apricots with Pits",
-      "recallingFirm": "Delicious Food Distribution Inc.",
-      "productDescription": "Organic Apricots with Pits",
-      "brandNames": [
-        "Ayyub Natural"
-      ],
-      "productNames": [
-        "Organic Apricots with Pits"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Undeclared sulfites",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-16",
-        "brand": "Ayyub Natural",
-        "product": "Organic Apricots with Pits",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared sulfites",
-        "company": "Delicious Food Distribution Inc.",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
-      },
-      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
-        },
-        {
-          "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
       "id": "FDA-ANN-965c3d0406d9c283",
       "sourceRecordId": "ANN-965c3d0406d9c283",
       "agency": "FDA",
@@ -460,6 +460,84 @@
         }
       ],
       "sourceSurfaces": [
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-11",
+        "ageDaysAtRefresh": 6,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Yellow Dock Root",
+      "recallingFirm": "Hanscomb & Marra, Inc.",
+      "productDescription": "Yellow Dock Root",
+      "brandNames": [
+        "San Francisco Herb Company"
+      ],
+      "productNames": [
+        "Yellow Dock Root"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Potential to be contaminated with Salmonella",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-11",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-11",
+        "brand": "San Francisco Herb Company",
+        "product": "Yellow Dock Root",
+        "productType": "Food & Beverages",
+        "reason": "Potential to be contaminated with Salmonella",
+        "company": "Hanscomb & Marra, Inc.",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
+      },
+      "searchText": "hanscomb & marra, inc. san francisco herb company yellow dock root potential to be contaminated with salmonella",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-b38e8fd81902d7d9",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts",
         "annualAnnouncements"
       ]
     },
@@ -624,86 +702,8 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
-      "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-11",
-        "ageDaysAtRefresh": 6,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Yellow Dock Root",
-      "recallingFirm": "Hanscomb & Marra, Inc.",
-      "productDescription": "Yellow Dock Root",
-      "brandNames": [
-        "San Francisco Herb Company"
-      ],
-      "productNames": [
-        "Yellow Dock Root"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Potential to be contaminated with Salmonella",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-11",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-11",
-        "brand": "San Francisco Herb Company",
-        "product": "Yellow Dock Root",
-        "productType": "Food & Beverages",
-        "reason": "Potential to be contaminated with Salmonella",
-        "company": "Hanscomb & Marra, Inc.",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
-      },
-      "searchText": "hanscomb & marra, inc. san francisco herb company yellow dock root potential to be contaminated with salmonella",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-29909b31e0c6c6ea",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
-        },
-        {
-          "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-b38e8fd81902d7d9",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "id": "FDA-ANN-56348bd67037b95f",
-      "sourceRecordId": "ANN-56348bd67037b95f",
+      "id": "FDA-PUBLIC-44809abc43d294e0",
+      "sourceRecordId": "PUBLIC-44809abc43d294e0",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -719,7 +719,7 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Nuwati Herbals \u2014 Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+      "title": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
       "recallingFirm": "Nuwati Herbals",
       "productDescription": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
       "brandNames": [
@@ -750,21 +750,29 @@
           "identifiers": 0,
           "lotCodes": 0,
           "dateCodes": 0,
-          "packageSizes": 8,
+          "packageSizes": 4,
           "brandNames": 0
         }
       },
       "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-10",
         "brand": "Nuwati Herbals",
-        "company": "Nuwati Herbals",
-        "date": "12/10/2026",
-        "productdescription": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
-        "producttype": "Food & Beverages, Foodborne Illness",
+        "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+        "productType": "Food & Beverages, Foodborne Illness",
         "reason": "Potential to be contaminated with Salmonella",
+        "company": "Nuwati Herbals",
+        "terminated": "",
+        "excerpt": "",
         "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk"
       },
-      "searchText": "nuwati herbals nuwati herbals toxaway teas net wt. 6oz (170g) toxaway teas net wt. 3oz (85g) potential to be contaminated with salmonella nuwati herbals \u2014 toxaway teas net wt. 6oz (170g) toxaway teas net wt. 3oz (85g)",
+      "searchText": "nuwati herbals nuwati herbals toxaway teas net wt. 6oz (170g) toxaway teas net wt. 3oz (85g) potential to be contaminated with salmonella",
       "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-44809abc43d294e0",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk"
+        },
         {
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-56348bd67037b95f",
@@ -772,6 +780,7 @@
         }
       ],
       "sourceSurfaces": [
+        "publicAlerts",
         "annualAnnouncements"
       ]
     },

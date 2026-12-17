@@ -1,6 +1,34 @@
 {
-  "checkedAt": "2026-12-17T21:08:36Z",
+  "checkedAt": "2026-12-17T21:59:23Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Amy\u2019s"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "reason": "May contain undeclared milk.",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
+        "Ayyub Natural"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "product": "Organic Apricots with Pits",
+      "reason": "Undeclared sulfites",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
     {
       "brandNames": [
         "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
@@ -32,34 +60,6 @@
     },
     {
       "brandNames": [
-        "Amy\u2019s"
-      ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "reason": "May contain undeclared milk.",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
-        "Ayyub Natural"
-      ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
-      "product": "Organic Apricots with Pits",
-      "reason": "Undeclared sulfites",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
         "B. Braun"
       ],
       "date": "2026-12-14",
@@ -68,6 +68,20 @@
       "product": "B3 Low Volume Bloodlines, with no chamber and either a 2.6mm or 4.8mm Pump Segment",
       "reason": "Affected devices may leak blood at bonded tubing joints along the pump segment, most commonly at the heparin line bonded joint.",
       "sourceSurfaces": [
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
+        "San Francisco Herb Company"
+      ],
+      "date": "2026-12-11",
+      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "product": "Yellow Dock Root",
+      "reason": "Potential to be contaminated with Salmonella",
+      "sourceSurfaces": [
+        "publicAlerts",
         "annualAnnouncements"
       ]
     },
@@ -101,28 +115,15 @@
     },
     {
       "brandNames": [
-        "San Francisco Herb Company"
-      ],
-      "date": "2026-12-11",
-      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "product": "Yellow Dock Root",
-      "reason": "Potential to be contaminated with Salmonella",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
         "Nuwati Herbals"
       ],
       "date": "2026-12-10",
-      "id": "FDA-ANN-56348bd67037b95f",
+      "id": "FDA-PUBLIC-44809abc43d294e0",
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
       "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
       "reason": "Potential to be contaminated with Salmonella",
       "sourceSurfaces": [
+        "publicAlerts",
         "annualAnnouncements"
       ]
     },
@@ -270,47 +271,47 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-17T21:08:36Z",
+  "generatedAt": "2026-12-17T21:59:23Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-17T21:08:36Z",
+      "checkedAt": "2026-12-17T21:59:23Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-17T21:08:36Z",
+      "lastSuccessfulUpdate": "2026-12-17T21:59:23Z",
       "newestRecallDate": "2026-12-16",
       "qualityStatus": "current",
       "recordCount": 2122,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-17T21:08:36Z",
+          "checkedAt": "2026-12-17T21:59:23Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-17T21:08:36Z",
+          "checkedAt": "2026-12-17T21:59:23Z",
           "newestRecallDate": "2026-11-24",
           "recordCount": 2680,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-17T21:08:36Z",
+          "checkedAt": "2026-12-17T21:59:23Z",
           "newestRecallDate": "2026-12-16",
-          "recordCount": 8,
+          "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-17T21:08:36Z",
+      "checkedAt": "2026-12-17T21:59:23Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-17T21:08:36Z",
+      "lastSuccessfulUpdate": "2026-12-17T21:59:23Z",
       "newestRecallDate": "2026-12-04",
       "qualityStatus": "current",
       "recordCount": 2037,
