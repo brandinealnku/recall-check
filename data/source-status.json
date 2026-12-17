@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T17:07:02Z",
+  "checkedAt": "2026-12-16T23:59:10Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -10,6 +10,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "product": "Breakfast Tofu Scramble Wrap",
       "reason": "May contain undeclared milk.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Ayyub Natural"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "product": "Organic Apricots with Pits",
+      "reason": "Undeclared sulfites",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -29,19 +42,6 @@
     },
     {
       "brandNames": [
-        "San Francisco Herb Company"
-      ],
-      "date": "2026-12-11",
-      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "product": "Yellow Dock Root",
-      "reason": "Potential to be contaminated with Salmonella",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "Bakreu"
       ],
       "date": "2026-12-11",
@@ -49,6 +49,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
       "product": "Bakreu Dried Taranka with Caviar 1.13lb.",
       "reason": "The product was found to be improperly eviscerated.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "San Francisco Herb Company"
+      ],
+      "date": "2026-12-11",
+      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "product": "Yellow Dock Root",
+      "reason": "Potential to be contaminated with Salmonella",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -75,19 +88,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
       "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
       "reason": "Potential to be contaminated with Salmonella",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Millville, Malt-O-Meal, Great Value, Mom\u2019s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,"
-      ],
-      "date": "2026-12-07",
-      "id": "FDA-PUBLIC-bf49e7ec1f56bdec",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
-      "product": "Cereal",
-      "reason": "Due to a Potential Choking Hazard",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -244,34 +244,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-16T17:07:02Z",
+  "generatedAt": "2026-12-16T23:59:10Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-16T17:07:02Z",
+      "checkedAt": "2026-12-16T23:59:10Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-16T17:07:02Z",
+      "lastSuccessfulUpdate": "2026-12-16T23:59:10Z",
       "newestRecallDate": "2026-12-16",
       "qualityStatus": "current",
       "recordCount": 2093,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-16T17:07:02Z",
+          "checkedAt": "2026-12-16T23:59:10Z",
           "newestRecallDate": "2026-11-13",
           "recordCount": 271,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-16T17:07:02Z",
+          "checkedAt": "2026-12-16T23:59:10Z",
           "newestRecallDate": "2026-11-24",
           "recordCount": 2681,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-16T17:07:02Z",
+          "checkedAt": "2026-12-16T23:59:10Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 7,
           "success": true
@@ -279,12 +279,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-16T17:07:02Z",
+      "checkedAt": "2026-12-16T23:59:10Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-16T17:07:02Z",
+      "lastSuccessfulUpdate": "2026-12-16T23:59:10Z",
       "newestRecallDate": "2026-12-04",
       "qualityStatus": "current",
       "recordCount": 2037,
