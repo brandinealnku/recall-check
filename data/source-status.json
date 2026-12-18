@@ -1,16 +1,15 @@
 {
-  "checkedAt": "2026-12-18T12:35:21Z",
+  "checkedAt": "2026-12-18T21:54:07Z",
   "fdaSample": [
     {
       "brandNames": [
-        "Rize of Hope",
-        "Rize"
+        "Amy\u2019s"
       ],
       "date": "2026-12-16",
-      "id": "FDA-PUBLIC-16d4860de9248a9e",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
-      "product": "Chocolate Bars",
-      "reason": "Undeclared milk, wheat, and soy allergens",
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "reason": "May contain undeclared milk.",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -32,20 +31,6 @@
     },
     {
       "brandNames": [
-        "Amy\u2019s"
-      ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "reason": "May contain undeclared milk.",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
         "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
       ],
       "date": "2026-12-16",
@@ -53,6 +38,21 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
       "product": "Multiple types of bread loaves",
       "reason": "Potential presence of aluminum metal fragments",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
+        "Rize of Hope",
+        "Rize"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-16d4860de9248a9e",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+      "product": "Chocolate Bars",
+      "reason": "Undeclared milk, wheat, and soy allergens",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -118,11 +118,12 @@
         "Nuwati Herbals"
       ],
       "date": "2026-12-10",
-      "id": "FDA-ANN-56348bd67037b95f",
+      "id": "FDA-PUBLIC-44809abc43d294e0",
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
       "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
       "reason": "Potential to be contaminated with Salmonella",
       "sourceSurfaces": [
+        "publicAlerts",
         "annualAnnouncements"
       ]
     },
@@ -270,47 +271,47 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-18T12:35:21Z",
+  "generatedAt": "2026-12-18T21:54:07Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-18T12:35:21Z",
+      "checkedAt": "2026-12-18T21:54:07Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-18T12:35:21Z",
+      "lastSuccessfulUpdate": "2026-12-18T21:54:07Z",
       "newestRecallDate": "2026-12-16",
       "qualityStatus": "current",
       "recordCount": 2120,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-18T12:35:21Z",
+          "checkedAt": "2026-12-18T21:54:07Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-18T12:35:21Z",
+          "checkedAt": "2026-12-18T21:54:07Z",
           "newestRecallDate": "2026-11-24",
           "recordCount": 2678,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-18T12:35:21Z",
+          "checkedAt": "2026-12-18T21:54:07Z",
           "newestRecallDate": "2026-12-16",
-          "recordCount": 8,
+          "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-18T12:35:21Z",
+      "checkedAt": "2026-12-18T21:54:07Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-18T12:35:21Z",
+      "lastSuccessfulUpdate": "2026-12-18T21:54:07Z",
       "newestRecallDate": "2026-12-04",
       "qualityStatus": "current",
       "recordCount": 2037,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:35:21Z",
+  "generatedAt": "2026-12-18T21:54:07Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-18T12:35:21Z",
-    "lastSuccessfulUpdate": "2026-12-18T12:35:21Z",
+    "checkedAt": "2026-12-18T21:54:07Z",
+    "lastSuccessfulUpdate": "2026-12-18T21:54:07Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-18T12:35:21Z",
-        "lastSuccessfulUpdate": "2026-12-18T12:35:21Z",
+        "checkedAt": "2026-12-18T21:54:07Z",
+        "lastSuccessfulUpdate": "2026-12-18T21:54:07Z",
         "recordCount": 2120,
         "newestRecallDate": "2026-12-16",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-18T12:35:21Z",
+            "checkedAt": "2026-12-18T21:54:07Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-18T12:35:21Z",
-            "recordCount": 8,
+            "checkedAt": "2026-12-18T21:54:07Z",
+            "recordCount": 9,
             "newestRecallDate": "2026-12-16"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-18T12:35:21Z",
+            "checkedAt": "2026-12-18T21:54:07Z",
             "recordCount": 2678,
             "newestRecallDate": "2026-11-24"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-18T12:35:21Z",
-        "retrievedAt": "2026-12-18T12:35:21Z",
-        "lastSuccessfulUpdate": "2026-12-18T12:35:21Z",
+        "checkedAt": "2026-12-18T21:54:07Z",
+        "retrievedAt": "2026-12-18T21:54:07Z",
+        "lastSuccessfulUpdate": "2026-12-18T21:54:07Z",
         "newestRecallDate": "2026-12-04",
         "recordCount": 2037,
         "error": null,
@@ -72,8 +72,8 @@
   },
   "recalls": [
     {
-      "id": "FDA-PUBLIC-16d4860de9248a9e",
-      "sourceRecordId": "PUBLIC-16d4860de9248a9e",
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -89,15 +89,14 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Chocolate Bars",
-      "recallingFirm": "South Prime Enterprises dba Rize of Hope",
-      "productDescription": "Chocolate Bars",
+      "title": "Breakfast Tofu Scramble Wrap",
+      "recallingFirm": "Amy\u2019s Kitchen",
+      "productDescription": "Breakfast Tofu Scramble Wrap",
       "brandNames": [
-        "Rize of Hope",
-        "Rize"
+        "Amy\u2019s"
       ],
       "productNames": [
-        "Chocolate Bars"
+        "Breakfast Tofu Scramble Wrap"
       ],
       "upcs": [],
       "gtins": [],
@@ -105,10 +104,10 @@
       "lotCodes": [],
       "dateCodes": [],
       "establishmentNumbers": [],
-      "reason": "Undeclared milk, wheat, and soy allergens",
+      "reason": "May contain undeclared milk.",
       "distribution": "See official notice",
       "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -123,36 +122,26 @@
       "sourceRecord": {
         "source": "FDA public recalls table",
         "date": "2026-12-16",
-        "brand": "Rize of Hope",
-        "product": "Chocolate Bars",
+        "brand": "Amy\u2019s",
+        "product": "Breakfast Tofu Scramble Wrap",
         "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared milk, wheat, and soy allergens",
-        "company": "South Prime Enterprises dba Rize of Hope",
+        "reason": "May contain undeclared milk.",
+        "company": "Amy\u2019s Kitchen",
         "terminated": "",
         "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
       },
-      "searchText": "south prime enterprises dba rize of hope rize of hope chocolate bars undeclared milk, wheat, and soy allergens",
+      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
       "sourceReferences": [
         {
           "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-16d4860de9248a9e",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
-        },
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-9af81483cc8a687e",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"
+          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
         },
         {
           "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-f16298c4b9e94799",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
-        },
-        {
-          "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-188d0f2451896ce7",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"
+          "sourceRecordId": "ANN-f50dc882c4bb90cf",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
         }
       ],
       "sourceSurfaces": [
@@ -239,84 +228,6 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
-      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 2,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Breakfast Tofu Scramble Wrap",
-      "recallingFirm": "Amy\u2019s Kitchen",
-      "productDescription": "Breakfast Tofu Scramble Wrap",
-      "brandNames": [
-        "Amy\u2019s"
-      ],
-      "productNames": [
-        "Breakfast Tofu Scramble Wrap"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "May contain undeclared milk.",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-16",
-        "brand": "Amy\u2019s",
-        "product": "Breakfast Tofu Scramble Wrap",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "May contain undeclared milk.",
-        "company": "Amy\u2019s Kitchen",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-      },
-      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        },
-        {
-          "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-f50dc882c4bb90cf",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-93b4731ff8333f02",
       "sourceRecordId": "PUBLIC-93b4731ff8333f02",
       "agency": "FDA",
@@ -387,6 +298,95 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-d3c66106fbb1df02",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-16d4860de9248a9e",
+      "sourceRecordId": "PUBLIC-16d4860de9248a9e",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-16",
+        "ageDaysAtRefresh": 2,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chocolate Bars",
+      "recallingFirm": "South Prime Enterprises dba Rize of Hope",
+      "productDescription": "Chocolate Bars",
+      "brandNames": [
+        "Rize of Hope",
+        "Rize"
+      ],
+      "productNames": [
+        "Chocolate Bars"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared milk, wheat, and soy allergens",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-16",
+        "brand": "Rize of Hope",
+        "product": "Chocolate Bars",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared milk, wheat, and soy allergens",
+        "company": "South Prime Enterprises dba Rize of Hope",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
+      },
+      "searchText": "south prime enterprises dba rize of hope rize of hope chocolate bars undeclared milk, wheat, and soy allergens",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-16d4860de9248a9e",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
+        },
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-9af81483cc8a687e",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-f16298c4b9e94799",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-188d0f2451896ce7",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"
         }
       ],
       "sourceSurfaces": [
@@ -702,8 +702,8 @@
       ]
     },
     {
-      "id": "FDA-ANN-56348bd67037b95f",
-      "sourceRecordId": "ANN-56348bd67037b95f",
+      "id": "FDA-PUBLIC-44809abc43d294e0",
+      "sourceRecordId": "PUBLIC-44809abc43d294e0",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -719,7 +719,7 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Nuwati Herbals \u2014 Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+      "title": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
       "recallingFirm": "Nuwati Herbals",
       "productDescription": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
       "brandNames": [
@@ -750,21 +750,29 @@
           "identifiers": 0,
           "lotCodes": 0,
           "dateCodes": 0,
-          "packageSizes": 8,
+          "packageSizes": 4,
           "brandNames": 0
         }
       },
       "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-10",
         "brand": "Nuwati Herbals",
-        "company": "Nuwati Herbals",
-        "date": "12/10/2026",
-        "productdescription": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
-        "producttype": "Food & Beverages, Foodborne Illness",
+        "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+        "productType": "Food & Beverages, Foodborne Illness",
         "reason": "Potential to be contaminated with Salmonella",
+        "company": "Nuwati Herbals",
+        "terminated": "",
+        "excerpt": "",
         "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk"
       },
-      "searchText": "nuwati herbals nuwati herbals toxaway teas net wt. 6oz (170g) toxaway teas net wt. 3oz (85g) potential to be contaminated with salmonella nuwati herbals \u2014 toxaway teas net wt. 6oz (170g) toxaway teas net wt. 3oz (85g)",
+      "searchText": "nuwati herbals nuwati herbals toxaway teas net wt. 6oz (170g) toxaway teas net wt. 3oz (85g) potential to be contaminated with salmonella",
       "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-44809abc43d294e0",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk"
+        },
         {
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-56348bd67037b95f",
@@ -772,6 +780,7 @@
         }
       ],
       "sourceSurfaces": [
+        "publicAlerts",
         "annualAnnouncements"
       ]
     },
