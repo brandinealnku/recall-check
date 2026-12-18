@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T21:59:23Z",
+  "checkedAt": "2026-12-18T05:12:44Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -31,20 +31,6 @@
     },
     {
       "brandNames": [
-        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
-      ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-93b4731ff8333f02",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-      "product": "Multiple types of bread loaves",
-      "reason": "Potential presence of aluminum metal fragments",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
         "Rize of Hope",
         "Rize"
       ],
@@ -53,6 +39,20 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
       "product": "Chocolate Bars",
       "reason": "Undeclared milk, wheat, and soy allergens",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
+        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-93b4731ff8333f02",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "product": "Multiple types of bread loaves",
+      "reason": "Potential presence of aluminum metal fragments",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -271,34 +271,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-17T21:59:23Z",
+  "generatedAt": "2026-12-18T05:12:44Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-17T21:59:23Z",
+      "checkedAt": "2026-12-18T05:12:44Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-17T21:59:23Z",
+      "lastSuccessfulUpdate": "2026-12-18T05:12:44Z",
       "newestRecallDate": "2026-12-16",
       "qualityStatus": "current",
-      "recordCount": 2122,
+      "recordCount": 2120,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-17T21:59:23Z",
+          "checkedAt": "2026-12-18T05:12:44Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-17T21:59:23Z",
+          "checkedAt": "2026-12-18T05:12:44Z",
           "newestRecallDate": "2026-11-24",
-          "recordCount": 2680,
+          "recordCount": 2678,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-17T21:59:23Z",
+          "checkedAt": "2026-12-18T05:12:44Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 9,
           "success": true
@@ -306,12 +306,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-17T21:59:23Z",
+      "checkedAt": "2026-12-18T05:12:44Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-17T21:59:23Z",
+      "lastSuccessfulUpdate": "2026-12-18T05:12:44Z",
       "newestRecallDate": "2026-12-04",
       "qualityStatus": "current",
       "recordCount": 2037,
