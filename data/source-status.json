@@ -1,6 +1,20 @@
 {
-  "checkedAt": "2026-12-18T21:54:07Z",
+  "checkedAt": "2026-12-19T05:01:21Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-93b4731ff8333f02",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "product": "Multiple types of bread loaves",
+      "reason": "Potential presence of aluminum metal fragments",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
     {
       "brandNames": [
         "Amy\u2019s"
@@ -24,20 +38,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
       "product": "Organic Apricots with Pits",
       "reason": "Undeclared sulfites",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
-        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
-      ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-93b4731ff8333f02",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-      "product": "Multiple types of bread loaves",
-      "reason": "Potential presence of aluminum metal fragments",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -73,20 +73,6 @@
     },
     {
       "brandNames": [
-        "San Francisco Herb Company"
-      ],
-      "date": "2026-12-11",
-      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
-      "product": "Yellow Dock Root",
-      "reason": "Potential to be contaminated with Salmonella",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
         "Bakreu"
       ],
       "date": "2026-12-11",
@@ -115,15 +101,28 @@
     },
     {
       "brandNames": [
+        "San Francisco Herb Company"
+      ],
+      "date": "2026-12-11",
+      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
+      "product": "Yellow Dock Root",
+      "reason": "Potential to be contaminated with Salmonella",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
         "Nuwati Herbals"
       ],
       "date": "2026-12-10",
-      "id": "FDA-PUBLIC-44809abc43d294e0",
+      "id": "FDA-ANN-56348bd67037b95f",
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
       "product": "Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
       "reason": "Potential to be contaminated with Salmonella",
       "sourceSurfaces": [
-        "publicAlerts",
         "annualAnnouncements"
       ]
     },
@@ -271,50 +270,50 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-18T21:54:07Z",
+  "generatedAt": "2026-12-19T05:01:21Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-18T21:54:07Z",
+      "checkedAt": "2026-12-19T05:01:21Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-18T21:54:07Z",
+      "lastSuccessfulUpdate": "2026-12-19T05:01:21Z",
       "newestRecallDate": "2026-12-16",
       "qualityStatus": "current",
-      "recordCount": 2120,
+      "recordCount": 2118,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-18T21:54:07Z",
+          "checkedAt": "2026-12-19T05:01:21Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-18T21:54:07Z",
+          "checkedAt": "2026-12-19T05:01:21Z",
           "newestRecallDate": "2026-11-24",
-          "recordCount": 2678,
+          "recordCount": 2675,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-18T21:54:07Z",
+          "checkedAt": "2026-12-19T05:01:21Z",
           "newestRecallDate": "2026-12-16",
-          "recordCount": 9,
+          "recordCount": 8,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-18T21:54:07Z",
+      "checkedAt": "2026-12-19T05:01:21Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-18T21:54:07Z",
-      "newestRecallDate": "2026-12-04",
+      "lastSuccessfulUpdate": "2026-12-19T05:01:21Z",
+      "newestRecallDate": "2026-12-18",
       "qualityStatus": "current",
-      "recordCount": 2037,
+      "recordCount": 2038,
       "success": true
     }
   },
