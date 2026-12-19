@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:57:45Z",
+  "generatedAt": "2026-12-19T21:12:24Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-19T16:57:45Z",
-    "lastSuccessfulUpdate": "2026-12-19T16:57:45Z",
+    "checkedAt": "2026-12-19T21:12:24Z",
+    "lastSuccessfulUpdate": "2026-12-19T21:12:24Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-19T16:57:45Z",
-        "lastSuccessfulUpdate": "2026-12-19T16:57:45Z",
+        "checkedAt": "2026-12-19T21:12:24Z",
+        "lastSuccessfulUpdate": "2026-12-19T21:12:24Z",
         "recordCount": 2119,
         "newestRecallDate": "2026-12-18",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-19T16:57:45Z",
+            "checkedAt": "2026-12-19T21:12:24Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-19T16:57:45Z",
+            "checkedAt": "2026-12-19T21:12:24Z",
             "recordCount": 9,
             "newestRecallDate": "2026-12-18"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-19T16:57:45Z",
+            "checkedAt": "2026-12-19T21:12:24Z",
             "recordCount": 2675,
             "newestRecallDate": "2026-11-24"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-19T16:57:45Z",
-        "retrievedAt": "2026-12-19T16:57:45Z",
-        "lastSuccessfulUpdate": "2026-12-19T16:57:45Z",
+        "checkedAt": "2026-12-19T21:12:24Z",
+        "retrievedAt": "2026-12-19T21:12:24Z",
+        "lastSuccessfulUpdate": "2026-12-19T21:12:24Z",
         "newestRecallDate": "2026-12-18",
         "recordCount": 2038,
         "error": null,
@@ -244,84 +244,6 @@
       ],
       "sourceSurfaces": [
         "publicAlerts"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
-      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 3,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Breakfast Tofu Scramble Wrap",
-      "recallingFirm": "Amy\u2019s Kitchen",
-      "productDescription": "Breakfast Tofu Scramble Wrap",
-      "brandNames": [
-        "Amy\u2019s"
-      ],
-      "productNames": [
-        "Breakfast Tofu Scramble Wrap"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "May contain undeclared milk.",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-16",
-        "brand": "Amy\u2019s",
-        "product": "Breakfast Tofu Scramble Wrap",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "May contain undeclared milk.",
-        "company": "Amy\u2019s Kitchen",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-      },
-      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        },
-        {
-          "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-f50dc882c4bb90cf",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
       ]
     },
     {
@@ -562,6 +484,84 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-16",
+        "ageDaysAtRefresh": 3,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Breakfast Tofu Scramble Wrap",
+      "recallingFirm": "Amy\u2019s Kitchen",
+      "productDescription": "Breakfast Tofu Scramble Wrap",
+      "brandNames": [
+        "Amy\u2019s"
+      ],
+      "productNames": [
+        "Breakfast Tofu Scramble Wrap"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "May contain undeclared milk.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-16",
+        "brand": "Amy\u2019s",
+        "product": "Breakfast Tofu Scramble Wrap",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "May contain undeclared milk.",
+        "company": "Amy\u2019s Kitchen",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+      },
+      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-f50dc882c4bb90cf",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
         }
       ],
       "sourceSurfaces": [
