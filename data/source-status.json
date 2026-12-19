@@ -1,18 +1,17 @@
 {
-  "checkedAt": "2026-12-19T11:56:05Z",
+  "checkedAt": "2026-12-19T16:57:45Z",
   "fdaSample": [
     {
       "brandNames": [
-        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
+        "GoMacro"
       ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-93b4731ff8333f02",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-      "product": "Multiple types of bread loaves",
-      "reason": "Potential presence of aluminum metal fragments",
+      "date": "2026-12-18",
+      "id": "FDA-PUBLIC-3e23b0148e11f363",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+      "product": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+      "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
       "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
+        "publicAlerts"
       ]
     },
     {
@@ -31,13 +30,13 @@
     },
     {
       "brandNames": [
-        "Ayyub Natural"
+        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
       ],
       "date": "2026-12-16",
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
-      "product": "Organic Apricots with Pits",
-      "reason": "Undeclared sulfites",
+      "id": "FDA-PUBLIC-93b4731ff8333f02",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "product": "Multiple types of bread loaves",
+      "reason": "Potential presence of aluminum metal fragments",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -53,6 +52,20 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
       "product": "Chocolate Bars",
       "reason": "Undeclared milk, wheat, and soy allergens",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
+        "Ayyub Natural"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "product": "Organic Apricots with Pits",
+      "reason": "Undeclared sulfites",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -255,62 +268,49 @@
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
-    },
-    {
-      "brandNames": [
-        "OC Raw"
-      ],
-      "date": "2026-11-27",
-      "id": "FDA-ANN-0ecf1a5dbf17058f",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
-      "product": "Freeze Dried Chicken Hearts",
-      "reason": "Potential to be contaminated with Salmonella",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
     }
   ],
-  "generatedAt": "2026-12-19T11:56:05Z",
+  "generatedAt": "2026-12-19T16:57:45Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-19T11:56:05Z",
+      "checkedAt": "2026-12-19T16:57:45Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-19T11:56:05Z",
-      "newestRecallDate": "2026-12-16",
+      "lastSuccessfulUpdate": "2026-12-19T16:57:45Z",
+      "newestRecallDate": "2026-12-18",
       "qualityStatus": "current",
-      "recordCount": 2118,
+      "recordCount": 2119,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-19T11:56:05Z",
+          "checkedAt": "2026-12-19T16:57:45Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-19T11:56:05Z",
+          "checkedAt": "2026-12-19T16:57:45Z",
           "newestRecallDate": "2026-11-24",
           "recordCount": 2675,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-19T11:56:05Z",
-          "newestRecallDate": "2026-12-16",
-          "recordCount": 8,
+          "checkedAt": "2026-12-19T16:57:45Z",
+          "newestRecallDate": "2026-12-18",
+          "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-19T11:56:05Z",
+      "checkedAt": "2026-12-19T16:57:45Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-19T11:56:05Z",
+      "lastSuccessfulUpdate": "2026-12-19T16:57:45Z",
       "newestRecallDate": "2026-12-18",
       "qualityStatus": "current",
       "recordCount": 2038,
