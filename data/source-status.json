@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-20T12:03:06Z",
+  "checkedAt": "2026-12-20T17:15:49Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "organicgirl"
+      ],
+      "date": "2026-12-19",
+      "id": "FDA-PUBLIC-2e4e89f791ea29e3",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+      "product": "Baby Spring Mix",
+      "reason": "Potential contamination with Listeria monocytogenes.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "GoMacro"
@@ -12,6 +25,33 @@
       "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
       "sourceSurfaces": [
         "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Raley's"
+      ],
+      "date": "2026-12-18",
+      "id": "FDA-PUBLIC-0f8358ddd91377a8",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+      "product": "Fruit Cocktail in peach and pear juice from concentrate",
+      "reason": "Elevated levels of lead detected in the product.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Amy\u2019s"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "reason": "May contain undeclared milk.",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
       ]
     },
     {
@@ -59,20 +99,6 @@
     },
     {
       "brandNames": [
-        "Amy\u2019s"
-      ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "reason": "May contain undeclared milk.",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
         "B. Braun"
       ],
       "date": "2026-12-14",
@@ -103,12 +129,11 @@
         "Bakreu"
       ],
       "date": "2026-12-11",
-      "id": "FDA-PUBLIC-4c29736b74dc2f52",
+      "id": "FDA-ANN-6602dce91bb9fb27",
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
       "product": "Bakreu Dried Taranka with Caviar 1.13lb.",
       "reason": "The product was found to be improperly eviscerated.",
       "sourceSurfaces": [
-        "publicAlerts",
         "annualAnnouncements"
       ]
     },
@@ -117,12 +142,11 @@
         "Bakreu"
       ],
       "date": "2026-12-11",
-      "id": "FDA-PUBLIC-81db774755d34aff",
+      "id": "FDA-ANN-60193d80dd23d855",
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
       "product": "Bakreu Dried Goby 250g",
       "reason": "The product was found to be improperly eviscerated.",
       "sourceSurfaces": [
-        "publicAlerts",
         "annualAnnouncements"
       ]
     },
@@ -242,75 +266,49 @@
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
-    },
-    {
-      "brandNames": [
-        "KIND"
-      ],
-      "date": "2026-11-30",
-      "id": "FDA-ANN-3d8207282d73a9a2",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
-      "product": "Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging",
-      "reason": "Potential Undeclared Peanut Allergen",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
-        "Advanced Nutritional Supplements LLC"
-      ],
-      "date": "2026-11-27",
-      "id": "FDA-ANN-ceb0ead986010366",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
-      "product": "PRE-FORMANCE BLACK Extreme Preworkout",
-      "reason": "Undeclared DMAA (1,4-dimethylamylamine)",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
     }
   ],
-  "generatedAt": "2026-12-20T12:03:06Z",
+  "generatedAt": "2026-12-20T17:15:49Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-20T12:03:06Z",
+      "checkedAt": "2026-12-20T17:15:49Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-20T12:03:06Z",
-      "newestRecallDate": "2026-12-18",
+      "lastSuccessfulUpdate": "2026-12-20T17:15:49Z",
+      "newestRecallDate": "2026-12-19",
       "qualityStatus": "current",
-      "recordCount": 2118,
+      "recordCount": 2120,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-20T12:03:06Z",
+          "checkedAt": "2026-12-20T17:15:49Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-20T12:03:06Z",
+          "checkedAt": "2026-12-20T17:15:49Z",
           "newestRecallDate": "2026-11-24",
           "recordCount": 2674,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-20T12:03:06Z",
-          "newestRecallDate": "2026-12-18",
+          "checkedAt": "2026-12-20T17:15:49Z",
+          "newestRecallDate": "2026-12-19",
           "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-20T12:03:06Z",
+      "checkedAt": "2026-12-20T17:15:49Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-20T12:03:06Z",
+      "lastSuccessfulUpdate": "2026-12-20T17:15:49Z",
       "newestRecallDate": "2026-12-18",
       "qualityStatus": "current",
       "recordCount": 2038,

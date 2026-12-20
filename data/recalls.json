@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:03:06Z",
+  "generatedAt": "2026-12-20T17:15:49Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,15 +14,15 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-20T12:03:06Z",
-    "lastSuccessfulUpdate": "2026-12-20T12:03:06Z",
+    "checkedAt": "2026-12-20T17:15:49Z",
+    "lastSuccessfulUpdate": "2026-12-20T17:15:49Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-20T12:03:06Z",
-        "lastSuccessfulUpdate": "2026-12-20T12:03:06Z",
-        "recordCount": 2118,
-        "newestRecallDate": "2026-12-18",
+        "checkedAt": "2026-12-20T17:15:49Z",
+        "lastSuccessfulUpdate": "2026-12-20T17:15:49Z",
+        "recordCount": 2120,
+        "newestRecallDate": "2026-12-19",
         "current": true,
         "qualityStatus": "current",
         "coverageComplete": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-20T12:03:06Z",
+            "checkedAt": "2026-12-20T17:15:49Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-20T12:03:06Z",
+            "checkedAt": "2026-12-20T17:15:49Z",
             "recordCount": 9,
-            "newestRecallDate": "2026-12-18"
+            "newestRecallDate": "2026-12-19"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-20T12:03:06Z",
+            "checkedAt": "2026-12-20T17:15:49Z",
             "recordCount": 2674,
             "newestRecallDate": "2026-11-24"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-20T12:03:06Z",
-        "retrievedAt": "2026-12-20T12:03:06Z",
-        "lastSuccessfulUpdate": "2026-12-20T12:03:06Z",
+        "checkedAt": "2026-12-20T17:15:49Z",
+        "retrievedAt": "2026-12-20T17:15:49Z",
+        "lastSuccessfulUpdate": "2026-12-20T17:15:49Z",
         "newestRecallDate": "2026-12-18",
         "recordCount": 2038,
         "error": null,
@@ -64,13 +64,85 @@
       }
     },
     "recordCountByAgency": {
-      "FDA": 2118,
+      "FDA": 2120,
       "USDA": 1249
     },
     "recordsWithIdentifierCandidates": 37,
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-2e4e89f791ea29e3",
+      "sourceRecordId": "PUBLIC-2e4e89f791ea29e3",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-19",
+        "ageDaysAtRefresh": 1,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Baby Spring Mix",
+      "recallingFirm": "Organicgirl",
+      "productDescription": "Baby Spring Mix",
+      "brandNames": [
+        "organicgirl"
+      ],
+      "productNames": [
+        "Baby Spring Mix"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Potential contamination with Listeria monocytogenes.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-19",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-19",
+        "brand": "organicgirl",
+        "product": "Baby Spring Mix",
+        "productType": "Food & Beverages",
+        "reason": "Potential contamination with Listeria monocytogenes.",
+        "company": "Organicgirl",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+      },
+      "searchText": "organicgirl organicgirl baby spring mix potential contamination with listeria monocytogenes.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-2e4e89f791ea29e3",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "id": "USDA-PHA-12182026-001",
       "sourceRecordId": "PHA-12182026-001",
@@ -244,6 +316,156 @@
       ],
       "sourceSurfaces": [
         "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-0f8358ddd91377a8",
+      "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-18",
+        "ageDaysAtRefresh": 2,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Fruit Cocktail in peach and pear juice from concentrate",
+      "recallingFirm": "Raley's",
+      "productDescription": "Fruit Cocktail in peach and pear juice from concentrate",
+      "brandNames": [
+        "Raley's"
+      ],
+      "productNames": [
+        "Fruit Cocktail in peach and pear juice from concentrate"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Elevated levels of lead detected in the product.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-18",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-18",
+        "brand": "Raley's",
+        "product": "Fruit Cocktail in peach and pear juice from concentrate",
+        "productType": "Food & Beverages",
+        "reason": "Elevated levels of lead detected in the product.",
+        "company": "Raley's",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
+      },
+      "searchText": "raley's raley's fruit cocktail in peach and pear juice from concentrate elevated levels of lead detected in the product.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-16",
+        "ageDaysAtRefresh": 4,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Breakfast Tofu Scramble Wrap",
+      "recallingFirm": "Amy\u2019s Kitchen",
+      "productDescription": "Breakfast Tofu Scramble Wrap",
+      "brandNames": [
+        "Amy\u2019s"
+      ],
+      "productNames": [
+        "Breakfast Tofu Scramble Wrap"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "May contain undeclared milk.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-16",
+        "brand": "Amy\u2019s",
+        "product": "Breakfast Tofu Scramble Wrap",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "May contain undeclared milk.",
+        "company": "Amy\u2019s Kitchen",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+      },
+      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-f50dc882c4bb90cf",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
       ]
     },
     {
@@ -492,84 +714,6 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
-      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 4,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Breakfast Tofu Scramble Wrap",
-      "recallingFirm": "Amy\u2019s Kitchen",
-      "productDescription": "Breakfast Tofu Scramble Wrap",
-      "brandNames": [
-        "Amy\u2019s"
-      ],
-      "productNames": [
-        "Breakfast Tofu Scramble Wrap"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "May contain undeclared milk.",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-16",
-        "brand": "Amy\u2019s",
-        "product": "Breakfast Tofu Scramble Wrap",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "May contain undeclared milk.",
-        "company": "Amy\u2019s Kitchen",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-      },
-      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        },
-        {
-          "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-f50dc882c4bb90cf",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
       "id": "FDA-ANN-965c3d0406d9c283",
       "sourceRecordId": "ANN-965c3d0406d9c283",
       "agency": "FDA",
@@ -717,8 +861,8 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-4c29736b74dc2f52",
-      "sourceRecordId": "PUBLIC-4c29736b74dc2f52",
+      "id": "FDA-ANN-6602dce91bb9fb27",
+      "sourceRecordId": "ANN-6602dce91bb9fb27",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -734,7 +878,7 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Bakreu Dried Taranka with Caviar 1.13lb.",
+      "title": "Zenith Foods LLC \u2014 Bakreu Dried Taranka with Caviar 1.13lb.",
       "recallingFirm": "Zenith Foods LLC",
       "productDescription": "Bakreu Dried Taranka with Caviar 1.13lb.",
       "brandNames": [
@@ -762,29 +906,21 @@
           "identifiers": 0,
           "lotCodes": 0,
           "dateCodes": 0,
-          "packageSizes": 1,
+          "packageSizes": 2,
           "brandNames": 0
         }
       },
       "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-11",
         "brand": "Bakreu",
-        "product": "Bakreu Dried Taranka with Caviar 1.13lb.",
-        "productType": "Food & Beverages, Foodborne Illness",
-        "reason": "The product was found to be improperly eviscerated.",
         "company": "Zenith Foods LLC",
-        "terminated": "",
-        "excerpt": "",
+        "date": "12/11/2026",
+        "productdescription": "Bakreu Dried Taranka with Caviar 1.13lb.",
+        "producttype": "Food & Beverages, Foodborne Illness",
+        "reason": "The product was found to be improperly eviscerated.",
         "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar"
       },
-      "searchText": "zenith foods llc bakreu bakreu dried taranka with caviar 1.13lb. the product was found to be improperly eviscerated.",
+      "searchText": "zenith foods llc bakreu bakreu dried taranka with caviar 1.13lb. the product was found to be improperly eviscerated. zenith foods llc \u2014 bakreu dried taranka with caviar 1.13lb.",
       "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-4c29736b74dc2f52",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar"
-        },
         {
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-6602dce91bb9fb27",
@@ -792,13 +928,12 @@
         }
       ],
       "sourceSurfaces": [
-        "publicAlerts",
         "annualAnnouncements"
       ]
     },
     {
-      "id": "FDA-PUBLIC-81db774755d34aff",
-      "sourceRecordId": "PUBLIC-81db774755d34aff",
+      "id": "FDA-ANN-60193d80dd23d855",
+      "sourceRecordId": "ANN-60193d80dd23d855",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -814,7 +949,7 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Bakreu Dried Goby 250g",
+      "title": "Zenith Foods LLC \u2014 Bakreu Dried Goby 250g",
       "recallingFirm": "Zenith Foods LLC",
       "productDescription": "Bakreu Dried Goby 250g",
       "brandNames": [
@@ -842,29 +977,21 @@
           "identifiers": 0,
           "lotCodes": 0,
           "dateCodes": 0,
-          "packageSizes": 1,
+          "packageSizes": 2,
           "brandNames": 0
         }
       },
       "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-11",
         "brand": "Bakreu",
-        "product": "Bakreu Dried Goby 250g",
-        "productType": "Food & Beverages, Foodborne Illness",
-        "reason": "The product was found to be improperly eviscerated.",
         "company": "Zenith Foods LLC",
-        "terminated": "",
-        "excerpt": "",
+        "date": "12/11/2026",
+        "productdescription": "Bakreu Dried Goby 250g",
+        "producttype": "Food & Beverages, Foodborne Illness",
+        "reason": "The product was found to be improperly eviscerated.",
         "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby"
       },
-      "searchText": "zenith foods llc bakreu bakreu dried goby 250g the product was found to be improperly eviscerated.",
+      "searchText": "zenith foods llc bakreu bakreu dried goby 250g the product was found to be improperly eviscerated. zenith foods llc \u2014 bakreu dried goby 250g",
       "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-81db774755d34aff",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby"
-        },
         {
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-60193d80dd23d855",
@@ -872,7 +999,6 @@
         }
       ],
       "sourceSurfaces": [
-        "publicAlerts",
         "annualAnnouncements"
       ]
     },
