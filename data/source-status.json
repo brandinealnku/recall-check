@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T05:27:41Z",
+  "checkedAt": "2026-12-21T14:57:03Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -42,20 +42,6 @@
     },
     {
       "brandNames": [
-        "Ayyub Natural"
-      ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
-      "product": "Organic Apricots with Pits",
-      "reason": "Undeclared sulfites",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
         "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
       ],
       "date": "2026-12-16",
@@ -63,6 +49,34 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
       "product": "Multiple types of bread loaves",
       "reason": "Potential presence of aluminum metal fragments",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
+        "Amy\u2019s"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "product": "Breakfast Tofu Scramble Wrap",
+      "reason": "May contain undeclared milk.",
+      "sourceSurfaces": [
+        "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
+        "Ayyub Natural"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "product": "Organic Apricots with Pits",
+      "reason": "Undeclared sulfites",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -78,20 +92,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
       "product": "Chocolate Bars",
       "reason": "Undeclared milk, wheat, and soy allergens",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
-        "Amy\u2019s"
-      ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "product": "Breakfast Tofu Scramble Wrap",
-      "reason": "May contain undeclared milk.",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -268,34 +268,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-21T05:27:41Z",
+  "generatedAt": "2026-12-21T14:57:03Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-21T05:27:41Z",
+      "checkedAt": "2026-12-21T14:57:03Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-21T05:27:41Z",
+      "lastSuccessfulUpdate": "2026-12-21T14:57:03Z",
       "newestRecallDate": "2026-12-19",
       "qualityStatus": "current",
       "recordCount": 2118,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-21T05:27:41Z",
+          "checkedAt": "2026-12-21T14:57:03Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-21T05:27:41Z",
+          "checkedAt": "2026-12-21T14:57:03Z",
           "newestRecallDate": "2026-11-24",
           "recordCount": 2670,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-21T05:27:41Z",
+          "checkedAt": "2026-12-21T14:57:03Z",
           "newestRecallDate": "2026-12-19",
           "recordCount": 9,
           "success": true
@@ -303,12 +303,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-21T05:27:41Z",
+      "checkedAt": "2026-12-21T14:57:03Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-21T05:27:41Z",
+      "lastSuccessfulUpdate": "2026-12-21T14:57:03Z",
       "newestRecallDate": "2026-12-18",
       "qualityStatus": "current",
       "recordCount": 2038,
