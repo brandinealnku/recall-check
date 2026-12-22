@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-21T15:00:55Z",
+  "checkedAt": "2026-12-22T00:28:01Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Klein\u2019s"
+      ],
+      "date": "2026-12-21",
+      "id": "FDA-PUBLIC-feec40bb3c07a887",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
+      "product": "Chocolate Lentils",
+      "reason": "Contains undeclared milk",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "organicgirl"
@@ -115,12 +128,11 @@
         "San Francisco Herb Company"
       ],
       "date": "2026-12-11",
-      "id": "FDA-PUBLIC-29909b31e0c6c6ea",
+      "id": "FDA-ANN-b38e8fd81902d7d9",
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
       "product": "Yellow Dock Root",
       "reason": "Potential to be contaminated with Salmonella",
       "sourceSurfaces": [
-        "publicAlerts",
         "annualAnnouncements"
       ]
     },
@@ -253,62 +265,49 @@
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
-    },
-    {
-      "brandNames": [
-        "Tzed"
-      ],
-      "date": "2026-12-01",
-      "id": "FDA-ANN-b1bedd7cf9b8d96e",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11-injection",
-      "product": "Tiletamine and zolazepam for injection, 100mg/mL, 5 mL vials",
-      "reason": "Due to a Potential Presence of Particulate Matter",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
     }
   ],
-  "generatedAt": "2026-12-21T15:00:55Z",
+  "generatedAt": "2026-12-22T00:28:01Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-21T15:00:55Z",
+      "checkedAt": "2026-12-22T00:28:01Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-21T15:00:55Z",
-      "newestRecallDate": "2026-12-19",
+      "lastSuccessfulUpdate": "2026-12-22T00:28:01Z",
+      "newestRecallDate": "2026-12-21",
       "qualityStatus": "current",
-      "recordCount": 2118,
+      "recordCount": 2141,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-21T15:00:55Z",
+          "checkedAt": "2026-12-22T00:28:01Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-21T15:00:55Z",
-          "newestRecallDate": "2026-11-24",
-          "recordCount": 2670,
+          "checkedAt": "2026-12-22T00:28:01Z",
+          "newestRecallDate": "2026-11-27",
+          "recordCount": 2706,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-21T15:00:55Z",
-          "newestRecallDate": "2026-12-19",
-          "recordCount": 9,
+          "checkedAt": "2026-12-22T00:28:01Z",
+          "newestRecallDate": "2026-12-21",
+          "recordCount": 8,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-21T15:00:55Z",
+      "checkedAt": "2026-12-22T00:28:01Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-21T15:00:55Z",
+      "lastSuccessfulUpdate": "2026-12-22T00:28:01Z",
       "newestRecallDate": "2026-12-18",
       "qualityStatus": "current",
       "recordCount": 2038,
