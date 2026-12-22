@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:28:01Z",
+  "generatedAt": "2026-12-22T11:24:24Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-22T00:28:01Z",
-    "lastSuccessfulUpdate": "2026-12-22T00:28:01Z",
+    "checkedAt": "2026-12-22T11:24:24Z",
+    "lastSuccessfulUpdate": "2026-12-22T11:24:24Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-22T00:28:01Z",
-        "lastSuccessfulUpdate": "2026-12-22T00:28:01Z",
+        "checkedAt": "2026-12-22T11:24:24Z",
+        "lastSuccessfulUpdate": "2026-12-22T11:24:24Z",
         "recordCount": 2141,
         "newestRecallDate": "2026-12-21",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-22T00:28:01Z",
+            "checkedAt": "2026-12-22T11:24:24Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-22T00:28:01Z",
+            "checkedAt": "2026-12-22T11:24:24Z",
             "recordCount": 8,
             "newestRecallDate": "2026-12-21"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-22T00:28:01Z",
+            "checkedAt": "2026-12-22T11:24:24Z",
             "recordCount": 2706,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-22T00:28:01Z",
-        "retrievedAt": "2026-12-22T00:28:01Z",
-        "lastSuccessfulUpdate": "2026-12-22T00:28:01Z",
+        "checkedAt": "2026-12-22T11:24:24Z",
+        "retrievedAt": "2026-12-22T11:24:24Z",
+        "lastSuccessfulUpdate": "2026-12-22T11:24:24Z",
         "newestRecallDate": "2026-12-18",
         "recordCount": 2038,
         "error": null,
@@ -463,8 +463,8 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-93b4731ff8333f02",
-      "sourceRecordId": "PUBLIC-93b4731ff8333f02",
+      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
+      "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -480,14 +480,14 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Multiple types of bread loaves",
-      "recallingFirm": "Flowers Foods, Inc.",
-      "productDescription": "Multiple types of bread loaves",
+      "title": "Organic Apricots with Pits",
+      "recallingFirm": "Delicious Food Distribution Inc.",
+      "productDescription": "Organic Apricots with Pits",
       "brandNames": [
-        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
+        "Ayyub Natural"
       ],
       "productNames": [
-        "Multiple types of bread loaves"
+        "Organic Apricots with Pits"
       ],
       "upcs": [],
       "gtins": [],
@@ -495,10 +495,10 @@
       "lotCodes": [],
       "dateCodes": [],
       "establishmentNumbers": [],
-      "reason": "Potential presence of aluminum metal fragments",
+      "reason": "Undeclared sulfites",
       "distribution": "See official notice",
       "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -513,26 +513,26 @@
       "sourceRecord": {
         "source": "FDA public recalls table",
         "date": "2026-12-16",
-        "brand": "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own",
-        "product": "Multiple types of bread loaves",
-        "productType": "Food & Beverages, Contaminants",
-        "reason": "Potential presence of aluminum metal fragments",
-        "company": "Flowers Foods, Inc.",
+        "brand": "Ayyub Natural",
+        "product": "Organic Apricots with Pits",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared sulfites",
+        "company": "Delicious Food Distribution Inc.",
         "terminated": "",
         "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
       },
-      "searchText": "flowers foods, inc. country kitchen, dave\u2019s killer bread, great value, hannaford, harris teeter, l\u2019oven fresh, nature\u2019s own multiple types of bread loaves potential presence of aluminum metal fragments",
+      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites",
       "sourceReferences": [
         {
           "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-93b4731ff8333f02",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+          "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
         },
         {
           "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-d3c66106fbb1df02",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
         }
       ],
       "sourceSurfaces": [
@@ -619,8 +619,8 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
+      "id": "FDA-PUBLIC-93b4731ff8333f02",
+      "sourceRecordId": "PUBLIC-93b4731ff8333f02",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -636,14 +636,14 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Organic Apricots with Pits",
-      "recallingFirm": "Delicious Food Distribution Inc.",
-      "productDescription": "Organic Apricots with Pits",
+      "title": "Multiple types of bread loaves",
+      "recallingFirm": "Flowers Foods, Inc.",
+      "productDescription": "Multiple types of bread loaves",
       "brandNames": [
-        "Ayyub Natural"
+        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
       ],
       "productNames": [
-        "Organic Apricots with Pits"
+        "Multiple types of bread loaves"
       ],
       "upcs": [],
       "gtins": [],
@@ -651,10 +651,10 @@
       "lotCodes": [],
       "dateCodes": [],
       "establishmentNumbers": [],
-      "reason": "Undeclared sulfites",
+      "reason": "Potential presence of aluminum metal fragments",
       "distribution": "See official notice",
       "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -669,26 +669,26 @@
       "sourceRecord": {
         "source": "FDA public recalls table",
         "date": "2026-12-16",
-        "brand": "Ayyub Natural",
-        "product": "Organic Apricots with Pits",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared sulfites",
-        "company": "Delicious Food Distribution Inc.",
+        "brand": "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own",
+        "product": "Multiple types of bread loaves",
+        "productType": "Food & Beverages, Contaminants",
+        "reason": "Potential presence of aluminum metal fragments",
+        "company": "Flowers Foods, Inc.",
         "terminated": "",
         "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
       },
-      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites",
+      "searchText": "flowers foods, inc. country kitchen, dave\u2019s killer bread, great value, hannaford, harris teeter, l\u2019oven fresh, nature\u2019s own multiple types of bread loaves potential presence of aluminum metal fragments",
       "sourceReferences": [
         {
           "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+          "sourceRecordId": "PUBLIC-93b4731ff8333f02",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
         },
         {
           "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+          "sourceRecordId": "ANN-d3c66106fbb1df02",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
         }
       ],
       "sourceSurfaces": [
