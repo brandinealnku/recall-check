@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:53:44Z",
+  "generatedAt": "2026-12-22T22:59:10Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,15 +14,15 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-22T13:53:44Z",
-    "lastSuccessfulUpdate": "2026-12-22T13:53:44Z",
+    "checkedAt": "2026-12-22T22:59:10Z",
+    "lastSuccessfulUpdate": "2026-12-22T22:59:10Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-22T13:53:44Z",
-        "lastSuccessfulUpdate": "2026-12-22T13:53:44Z",
-        "recordCount": 2141,
-        "newestRecallDate": "2026-12-21",
+        "checkedAt": "2026-12-22T22:59:10Z",
+        "lastSuccessfulUpdate": "2026-12-22T22:59:10Z",
+        "recordCount": 2143,
+        "newestRecallDate": "2026-12-22",
         "current": true,
         "qualityStatus": "current",
         "coverageComplete": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-22T13:53:44Z",
+            "checkedAt": "2026-12-22T22:59:10Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-22T13:53:44Z",
-            "recordCount": 8,
-            "newestRecallDate": "2026-12-21"
+            "checkedAt": "2026-12-22T22:59:10Z",
+            "recordCount": 9,
+            "newestRecallDate": "2026-12-22"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-22T13:53:44Z",
+            "checkedAt": "2026-12-22T22:59:10Z",
             "recordCount": 2706,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-22T13:53:44Z",
-        "retrievedAt": "2026-12-22T13:53:44Z",
-        "lastSuccessfulUpdate": "2026-12-22T13:53:44Z",
+        "checkedAt": "2026-12-22T22:59:10Z",
+        "retrievedAt": "2026-12-22T22:59:10Z",
+        "lastSuccessfulUpdate": "2026-12-22T22:59:10Z",
         "newestRecallDate": "2026-12-18",
         "recordCount": 2038,
         "error": null,
@@ -64,13 +64,157 @@
       }
     },
     "recordCountByAgency": {
-      "FDA": 2141,
+      "FDA": 2143,
       "USDA": 1249
     },
     "recordsWithIdentifierCandidates": 37,
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-520cf649834486a8",
+      "sourceRecordId": "PUBLIC-520cf649834486a8",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-22",
+        "ageDaysAtRefresh": 0,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "recallingFirm": "California Snax",
+      "productDescription": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "brandNames": [
+        "California Snax"
+      ],
+      "productNames": [
+        "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared sesame allergen",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-22",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-22",
+        "brand": "California Snax",
+        "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared sesame allergen",
+        "company": "California Snax",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
+      },
+      "searchText": "california snax california snax organic hummus, organic kalamata olive hummus, organic cilantro jalapeno hummus undeclared sesame allergen",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-520cf649834486a8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-028039efae3792ad",
+      "sourceRecordId": "PUBLIC-028039efae3792ad",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-22",
+        "ageDaysAtRefresh": 0,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Little Gems Salad Kit, Champagne",
+      "recallingFirm": "Church Brothers Farms",
+      "productDescription": "Little Gems Salad Kit, Champagne",
+      "brandNames": [
+        "Church Brothers Farms"
+      ],
+      "productNames": [
+        "Little Gems Salad Kit, Champagne"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared Allergen \u2013eggs",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-22",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-22",
+        "brand": "Church Brothers Farms",
+        "product": "Little Gems Salad Kit, Champagne",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared Allergen \u2013eggs",
+        "company": "Church Brothers Farms",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+      },
+      "searchText": "church brothers farms church brothers farms little gems salad kit, champagne undeclared allergen \u2013eggs",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-028039efae3792ad",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "id": "FDA-PUBLIC-feec40bb3c07a887",
       "sourceRecordId": "PUBLIC-feec40bb3c07a887",
@@ -697,8 +841,8 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-16d4860de9248a9e",
-      "sourceRecordId": "PUBLIC-16d4860de9248a9e",
+      "id": "FDA-ANN-f16298c4b9e94799",
+      "sourceRecordId": "ANN-f16298c4b9e94799",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -714,7 +858,7 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Chocolate Bars",
+      "title": "South Prime Enterprises dba Rize of Hope \u2014 Chocolate Bars",
       "recallingFirm": "South Prime Enterprises dba Rize of Hope",
       "productDescription": "Chocolate Bars",
       "brandNames": [
@@ -746,24 +890,16 @@
         }
       },
       "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-16",
         "brand": "Rize of Hope",
-        "product": "Chocolate Bars",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared milk, wheat, and soy allergens",
         "company": "South Prime Enterprises dba Rize of Hope",
-        "terminated": "",
-        "excerpt": "",
+        "date": "12/16/2026",
+        "productdescription": "Chocolate Bars",
+        "producttype": "Food & Beverages, Allergens",
+        "reason": "Undeclared milk, wheat, and soy allergens",
         "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
       },
-      "searchText": "south prime enterprises dba rize of hope rize of hope chocolate bars undeclared milk, wheat, and soy allergens",
+      "searchText": "south prime enterprises dba rize of hope rize of hope chocolate bars undeclared milk, wheat, and soy allergens south prime enterprises dba rize of hope \u2014 chocolate bars",
       "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-16d4860de9248a9e",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
-        },
         {
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-f16298c4b9e94799",
@@ -776,7 +912,6 @@
         }
       ],
       "sourceSurfaces": [
-        "publicAlerts",
         "annualAnnouncements"
       ]
     },
