@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:38:42Z",
+  "generatedAt": "2026-12-23T22:51:53Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,15 +14,15 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-23T13:38:42Z",
-    "lastSuccessfulUpdate": "2026-12-23T13:38:42Z",
+    "checkedAt": "2026-12-23T22:51:53Z",
+    "lastSuccessfulUpdate": "2026-12-23T22:51:53Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-23T13:38:42Z",
-        "lastSuccessfulUpdate": "2026-12-23T13:38:42Z",
-        "recordCount": 2143,
-        "newestRecallDate": "2026-12-22",
+        "checkedAt": "2026-12-23T22:51:53Z",
+        "lastSuccessfulUpdate": "2026-12-23T22:51:53Z",
+        "recordCount": 2145,
+        "newestRecallDate": "2026-12-23",
         "current": true,
         "qualityStatus": "current",
         "coverageComplete": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-23T13:38:42Z",
+            "checkedAt": "2026-12-23T22:51:53Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-23T13:38:42Z",
+            "checkedAt": "2026-12-23T22:51:53Z",
             "recordCount": 9,
-            "newestRecallDate": "2026-12-22"
+            "newestRecallDate": "2026-12-23"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-23T13:38:42Z",
+            "checkedAt": "2026-12-23T22:51:53Z",
             "recordCount": 2706,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-23T13:38:42Z",
-        "retrievedAt": "2026-12-23T13:38:42Z",
-        "lastSuccessfulUpdate": "2026-12-23T13:38:42Z",
+        "checkedAt": "2026-12-23T22:51:53Z",
+        "retrievedAt": "2026-12-23T22:51:53Z",
+        "lastSuccessfulUpdate": "2026-12-23T22:51:53Z",
         "newestRecallDate": "2026-12-22",
         "recordCount": 2039,
         "error": null,
@@ -64,13 +64,157 @@
       }
     },
     "recordCountByAgency": {
-      "FDA": 2143,
+      "FDA": 2145,
       "USDA": 1250
     },
     "recordsWithIdentifierCandidates": 37,
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-22db4d20258acd10",
+      "sourceRecordId": "PUBLIC-22db4d20258acd10",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-23",
+        "ageDaysAtRefresh": 0,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chocolate Hazelnut Filled Croissants",
+      "recallingFirm": "Cub Foods",
+      "productDescription": "Chocolate Hazelnut Filled Croissants",
+      "brandNames": [
+        "Cub"
+      ],
+      "productNames": [
+        "Chocolate Hazelnut Filled Croissants"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared hazelnut",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-23",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-23",
+        "brand": "Cub",
+        "product": "Chocolate Hazelnut Filled Croissants",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared hazelnut",
+        "company": "Cub Foods",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
+      },
+      "searchText": "cub foods cub chocolate hazelnut filled croissants undeclared hazelnut",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-22db4d20258acd10",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-2058241342bb9bf3",
+      "sourceRecordId": "PUBLIC-2058241342bb9bf3",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-23",
+        "ageDaysAtRefresh": 0,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chicken Eats frozen raw cat food",
+      "recallingFirm": "Like A Lion LLC dba RAWR",
+      "productDescription": "Chicken Eats frozen raw cat food",
+      "brandNames": [
+        "RAWR"
+      ],
+      "productNames": [
+        "Chicken Eats frozen raw cat food"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Salmonella contamination",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-23",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-23",
+        "brand": "RAWR",
+        "product": "Chicken Eats frozen raw cat food",
+        "productType": "Food & Beverages, Foodborne Illness",
+        "reason": "Salmonella contamination",
+        "company": "Like A Lion LLC dba RAWR",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk"
+      },
+      "searchText": "like a lion llc dba rawr rawr chicken eats frozen raw cat food salmonella contamination",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-2058241342bb9bf3",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "id": "USDA-PHA-12222026-01",
       "sourceRecordId": "PHA-12222026-01",
@@ -701,162 +845,6 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 7,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Organic Apricots with Pits",
-      "recallingFirm": "Delicious Food Distribution Inc.",
-      "productDescription": "Organic Apricots with Pits",
-      "brandNames": [
-        "Ayyub Natural"
-      ],
-      "productNames": [
-        "Organic Apricots with Pits"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Undeclared sulfites",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-16",
-        "brand": "Ayyub Natural",
-        "product": "Organic Apricots with Pits",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared sulfites",
-        "company": "Delicious Food Distribution Inc.",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
-      },
-      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
-        },
-        {
-          "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
-      "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 7,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Breakfast Tofu Scramble Wrap",
-      "recallingFirm": "Amy\u2019s Kitchen",
-      "productDescription": "Breakfast Tofu Scramble Wrap",
-      "brandNames": [
-        "Amy\u2019s"
-      ],
-      "productNames": [
-        "Breakfast Tofu Scramble Wrap"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "May contain undeclared milk.",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-16",
-        "brand": "Amy\u2019s",
-        "product": "Breakfast Tofu Scramble Wrap",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "May contain undeclared milk.",
-        "company": "Amy\u2019s Kitchen",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-      },
-      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk.",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-e26253dc46cf631f",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        },
-        {
-          "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-f50dc882c4bb90cf",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-93b4731ff8333f02",
       "sourceRecordId": "PUBLIC-93b4731ff8333f02",
       "agency": "FDA",
@@ -931,6 +919,144 @@
       ],
       "sourceSurfaces": [
         "publicAlerts",
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "id": "FDA-ANN-f50dc882c4bb90cf",
+      "sourceRecordId": "ANN-f50dc882c4bb90cf",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-16",
+        "ageDaysAtRefresh": 7,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Amy\u2019s Kitchen \u2014 Breakfast Tofu Scramble Wrap",
+      "recallingFirm": "Amy\u2019s Kitchen",
+      "productDescription": "Breakfast Tofu Scramble Wrap",
+      "brandNames": [
+        "Amy\u2019s"
+      ],
+      "productNames": [
+        "Breakfast Tofu Scramble Wrap"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "May contain undeclared milk.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "brand": "Amy\u2019s",
+        "company": "Amy\u2019s Kitchen",
+        "date": "12/16/2026",
+        "productdescription": "Breakfast Tofu Scramble Wrap",
+        "producttype": "Food & Beverages, Allergens",
+        "reason": "May contain undeclared milk.",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+      },
+      "searchText": "amy\u2019s kitchen amy\u2019s breakfast tofu scramble wrap may contain undeclared milk. amy\u2019s kitchen \u2014 breakfast tofu scramble wrap",
+      "sourceReferences": [
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-f50dc882c4bb90cf",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk"
+        }
+      ],
+      "sourceSurfaces": [
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "id": "FDA-ANN-4fd7cf2b5b8ac8f6",
+      "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-16",
+        "ageDaysAtRefresh": 7,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Delicious Food Distribution Inc. \u2014 Organic Apricots with Pits",
+      "recallingFirm": "Delicious Food Distribution Inc.",
+      "productDescription": "Organic Apricots with Pits",
+      "brandNames": [
+        "Ayyub Natural"
+      ],
+      "productNames": [
+        "Organic Apricots with Pits"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared sulfites",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "brand": "Ayyub Natural",
+        "company": "Delicious Food Distribution Inc.",
+        "date": "12/16/2026",
+        "productdescription": "Organic Apricots with Pits",
+        "producttype": "Food & Beverages, Allergens",
+        "reason": "Undeclared sulfites",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+      },
+      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites delicious food distribution inc. \u2014 organic apricots with pits",
+      "sourceReferences": [
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+        }
+      ],
+      "sourceSurfaces": [
         "annualAnnouncements"
       ]
     },

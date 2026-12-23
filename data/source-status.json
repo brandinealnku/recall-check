@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-23T13:38:42Z",
+  "checkedAt": "2026-12-23T22:51:53Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Cub"
+      ],
+      "date": "2026-12-23",
+      "id": "FDA-PUBLIC-22db4d20258acd10",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "product": "Chocolate Hazelnut Filled Croissants",
+      "reason": "Undeclared hazelnut",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "RAWR"
+      ],
+      "date": "2026-12-23",
+      "id": "FDA-PUBLIC-2058241342bb9bf3",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+      "product": "Chicken Eats frozen raw cat food",
+      "reason": "Salmonella contamination",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "California Snax"
@@ -81,13 +107,13 @@
     },
     {
       "brandNames": [
-        "Ayyub Natural"
+        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
       ],
       "date": "2026-12-16",
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
-      "product": "Organic Apricots with Pits",
-      "reason": "Undeclared sulfites",
+      "id": "FDA-PUBLIC-93b4731ff8333f02",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "product": "Multiple types of bread loaves",
+      "reason": "Potential presence of aluminum metal fragments",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -98,26 +124,24 @@
         "Amy\u2019s"
       ],
       "date": "2026-12-16",
-      "id": "FDA-PUBLIC-e26253dc46cf631f",
+      "id": "FDA-ANN-f50dc882c4bb90cf",
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
       "product": "Breakfast Tofu Scramble Wrap",
       "reason": "May contain undeclared milk.",
       "sourceSurfaces": [
-        "publicAlerts",
         "annualAnnouncements"
       ]
     },
     {
       "brandNames": [
-        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
+        "Ayyub Natural"
       ],
       "date": "2026-12-16",
-      "id": "FDA-PUBLIC-93b4731ff8333f02",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-      "product": "Multiple types of bread loaves",
-      "reason": "Potential presence of aluminum metal fragments",
+      "id": "FDA-ANN-4fd7cf2b5b8ac8f6",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "product": "Organic Apricots with Pits",
+      "reason": "Undeclared sulfites",
       "sourceSurfaces": [
-        "publicAlerts",
         "annualAnnouncements"
       ]
     },
@@ -238,75 +262,49 @@
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
-    },
-    {
-      "brandNames": [
-        "Rabbit Creek"
-      ],
-      "date": "2026-12-07",
-      "id": "FDA-ANN-00d12206546c6ba9",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
-      "product": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
-      "reason": "Due to Undeclared Peanut",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
-        "Augason Farm"
-      ],
-      "date": "2026-12-05",
-      "id": "FDA-ANN-dc61fda9330003c5",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
-      "product": "Dehydrated Vegetable Medley Blend, Net Wt. 32.5 oz (2lb. 0.5oz) 920 g",
-      "reason": "Undeclared wheat allergen",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
     }
   ],
-  "generatedAt": "2026-12-23T13:38:42Z",
+  "generatedAt": "2026-12-23T22:51:53Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-23T13:38:42Z",
+      "checkedAt": "2026-12-23T22:51:53Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-23T13:38:42Z",
-      "newestRecallDate": "2026-12-22",
+      "lastSuccessfulUpdate": "2026-12-23T22:51:53Z",
+      "newestRecallDate": "2026-12-23",
       "qualityStatus": "current",
-      "recordCount": 2143,
+      "recordCount": 2145,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-23T13:38:42Z",
+          "checkedAt": "2026-12-23T22:51:53Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-23T13:38:42Z",
+          "checkedAt": "2026-12-23T22:51:53Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2706,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-23T13:38:42Z",
-          "newestRecallDate": "2026-12-22",
+          "checkedAt": "2026-12-23T22:51:53Z",
+          "newestRecallDate": "2026-12-23",
           "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-23T13:38:42Z",
+      "checkedAt": "2026-12-23T22:51:53Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-23T13:38:42Z",
+      "lastSuccessfulUpdate": "2026-12-23T22:51:53Z",
       "newestRecallDate": "2026-12-22",
       "qualityStatus": "current",
       "recordCount": 2039,
