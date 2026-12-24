@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:57:20Z",
+  "generatedAt": "2026-12-24T13:44:18Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-24T05:57:20Z",
-    "lastSuccessfulUpdate": "2026-12-24T05:57:20Z",
+    "checkedAt": "2026-12-24T13:44:18Z",
+    "lastSuccessfulUpdate": "2026-12-24T13:44:18Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-24T05:57:20Z",
-        "lastSuccessfulUpdate": "2026-12-24T05:57:20Z",
+        "checkedAt": "2026-12-24T13:44:18Z",
+        "lastSuccessfulUpdate": "2026-12-24T13:44:18Z",
         "recordCount": 2145,
         "newestRecallDate": "2026-12-23",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-24T05:57:20Z",
+            "checkedAt": "2026-12-24T13:44:18Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-24T05:57:20Z",
+            "checkedAt": "2026-12-24T13:44:18Z",
             "recordCount": 9,
             "newestRecallDate": "2026-12-23"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-24T05:57:20Z",
+            "checkedAt": "2026-12-24T13:44:18Z",
             "recordCount": 2706,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-24T05:57:20Z",
-        "retrievedAt": "2026-12-24T05:57:20Z",
-        "lastSuccessfulUpdate": "2026-12-24T05:57:20Z",
+        "checkedAt": "2026-12-24T13:44:18Z",
+        "retrievedAt": "2026-12-24T13:44:18Z",
+        "lastSuccessfulUpdate": "2026-12-24T13:44:18Z",
         "newestRecallDate": "2026-12-22",
         "recordCount": 2039,
         "error": null,
@@ -701,78 +701,6 @@
       "searchText": "fsis issues public health alert for ready-to-eat meatloaf products due to misbranding and undeclared allergens ['16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of\\xa011/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027.'] washington, dec. 18, 2026 \u2013 &nbsp;the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for ready-to-eat (rte)&nbsp;meatloaf products due to misbranding and an undeclared allergen. the product was manufactured with an ingredient that contains soy, a known allergen, which is not declared on the product label.&nbsp;a recall was not requested because the products are no longer available for purchase. the rte meatloaf products&nbsp;were produced on various dates between oct. 6, 2026, and dec. 14, 2026. the following products are subject to the public health alert [ view labels ]:&nbsp; 16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of&nbsp;11/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027. the products bear establishment number \u201cest. 46046\u201d inside the usda mark of inspection. these items were shipped to retail locations in arkansas, arizona, colorado, kansas, louisiana, new mexico, oklahoma, and texas.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; the problem was discovered during in-plant verification activities.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products.&nbsp;anyone concerned about a reaction should contact a healthcare provider.&nbsp;&nbsp; fsis is concerned that some product may be in consumers\u2019 refrigerators or freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. consumers and members of the media with questions about the public health alert can contact santosh kumar chenna, director of quality at: 719-286-7062 ext:105&nbsp;or&nbsp; schenna@rothfoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['roth premium foods, llc']"
     },
     {
-      "id": "FDA-PUBLIC-3e23b0148e11f363",
-      "sourceRecordId": "PUBLIC-3e23b0148e11f363",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-18",
-        "ageDaysAtRefresh": 6,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Cherries + Berries MacroBar & Breakfast Variety Pack",
-      "recallingFirm": "GoMacro",
-      "productDescription": "Cherries + Berries MacroBar & Breakfast Variety Pack",
-      "brandNames": [
-        "GoMacro"
-      ],
-      "productNames": [
-        "Cherries + Berries MacroBar & Breakfast Variety Pack"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-18",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-18",
-        "brand": "GoMacro",
-        "product": "Cherries + Berries MacroBar & Breakfast Variety Pack",
-        "productType": "Food & Beverages",
-        "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
-        "company": "GoMacro",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
-      },
-      "searchText": "gomacro gomacro cherries + berries macrobar & breakfast variety pack may contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-3e23b0148e11f363",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-0f8358ddd91377a8",
       "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
       "agency": "FDA",
@@ -845,8 +773,80 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
+      "id": "FDA-PUBLIC-3e23b0148e11f363",
+      "sourceRecordId": "PUBLIC-3e23b0148e11f363",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-18",
+        "ageDaysAtRefresh": 6,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+      "recallingFirm": "GoMacro",
+      "productDescription": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+      "brandNames": [
+        "GoMacro"
+      ],
+      "productNames": [
+        "Cherries + Berries MacroBar & Breakfast Variety Pack"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-18",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-18",
+        "brand": "GoMacro",
+        "product": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+        "productType": "Food & Beverages",
+        "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+        "company": "GoMacro",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
+      },
+      "searchText": "gomacro gomacro cherries + berries macrobar & breakfast variety pack may contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-3e23b0148e11f363",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-93b4731ff8333f02",
+      "sourceRecordId": "PUBLIC-93b4731ff8333f02",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -862,14 +862,14 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Organic Apricots with Pits",
-      "recallingFirm": "Delicious Food Distribution Inc.",
-      "productDescription": "Organic Apricots with Pits",
+      "title": "Multiple types of bread loaves",
+      "recallingFirm": "Flowers Foods, Inc.",
+      "productDescription": "Multiple types of bread loaves",
       "brandNames": [
-        "Ayyub Natural"
+        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
       ],
       "productNames": [
-        "Organic Apricots with Pits"
+        "Multiple types of bread loaves"
       ],
       "upcs": [],
       "gtins": [],
@@ -877,10 +877,10 @@
       "lotCodes": [],
       "dateCodes": [],
       "establishmentNumbers": [],
-      "reason": "Undeclared sulfites",
+      "reason": "Potential presence of aluminum metal fragments",
       "distribution": "See official notice",
       "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -895,26 +895,26 @@
       "sourceRecord": {
         "source": "FDA public recalls table",
         "date": "2026-12-16",
-        "brand": "Ayyub Natural",
-        "product": "Organic Apricots with Pits",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared sulfites",
-        "company": "Delicious Food Distribution Inc.",
+        "brand": "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own",
+        "product": "Multiple types of bread loaves",
+        "productType": "Food & Beverages, Contaminants",
+        "reason": "Potential presence of aluminum metal fragments",
+        "company": "Flowers Foods, Inc.",
         "terminated": "",
         "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
       },
-      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites",
+      "searchText": "flowers foods, inc. country kitchen, dave\u2019s killer bread, great value, hannaford, harris teeter, l\u2019oven fresh, nature\u2019s own multiple types of bread loaves potential presence of aluminum metal fragments",
       "sourceReferences": [
         {
           "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+          "sourceRecordId": "PUBLIC-93b4731ff8333f02",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
         },
         {
           "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+          "sourceRecordId": "ANN-d3c66106fbb1df02",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
         }
       ],
       "sourceSurfaces": [
@@ -992,8 +992,8 @@
       ]
     },
     {
-      "id": "FDA-ANN-d3c66106fbb1df02",
-      "sourceRecordId": "ANN-d3c66106fbb1df02",
+      "id": "FDA-ANN-4fd7cf2b5b8ac8f6",
+      "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -1009,14 +1009,14 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Flowers Foods, Inc. \u2014 Multiple types of bread loaves",
-      "recallingFirm": "Flowers Foods, Inc.",
-      "productDescription": "Multiple types of bread loaves",
+      "title": "Delicious Food Distribution Inc. \u2014 Organic Apricots with Pits",
+      "recallingFirm": "Delicious Food Distribution Inc.",
+      "productDescription": "Organic Apricots with Pits",
       "brandNames": [
-        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
+        "Ayyub Natural"
       ],
       "productNames": [
-        "Multiple types of bread loaves"
+        "Organic Apricots with Pits"
       ],
       "upcs": [],
       "gtins": [],
@@ -1024,10 +1024,10 @@
       "lotCodes": [],
       "dateCodes": [],
       "establishmentNumbers": [],
-      "reason": "Potential presence of aluminum metal fragments",
+      "reason": "Undeclared sulfites",
       "distribution": "See official notice",
       "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -1040,20 +1040,20 @@
         }
       },
       "sourceRecord": {
-        "brand": "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own",
-        "company": "Flowers Foods, Inc.",
+        "brand": "Ayyub Natural",
+        "company": "Delicious Food Distribution Inc.",
         "date": "12/16/2026",
-        "productdescription": "Multiple types of bread loaves",
-        "producttype": "Food & Beverages, Contaminants",
-        "reason": "Potential presence of aluminum metal fragments",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+        "productdescription": "Organic Apricots with Pits",
+        "producttype": "Food & Beverages, Allergens",
+        "reason": "Undeclared sulfites",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
       },
-      "searchText": "flowers foods, inc. country kitchen, dave\u2019s killer bread, great value, hannaford, harris teeter, l\u2019oven fresh, nature\u2019s own multiple types of bread loaves potential presence of aluminum metal fragments flowers foods, inc. \u2014 multiple types of bread loaves",
+      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites delicious food distribution inc. \u2014 organic apricots with pits",
       "sourceReferences": [
         {
           "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-d3c66106fbb1df02",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
         }
       ],
       "sourceSurfaces": [
