@@ -1,19 +1,6 @@
 {
-  "checkedAt": "2026-12-24T13:44:18Z",
+  "checkedAt": "2026-12-24T22:45:51Z",
   "fdaSample": [
-    {
-      "brandNames": [
-        "Cub"
-      ],
-      "date": "2026-12-23",
-      "id": "FDA-PUBLIC-22db4d20258acd10",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
-      "product": "Chocolate Hazelnut Filled Croissants",
-      "reason": "Undeclared hazelnut",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
     {
       "brandNames": [
         "RAWR"
@@ -29,13 +16,13 @@
     },
     {
       "brandNames": [
-        "California Snax"
+        "Cub"
       ],
-      "date": "2026-12-22",
-      "id": "FDA-PUBLIC-520cf649834486a8",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-      "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-      "reason": "Undeclared sesame allergen",
+      "date": "2026-12-23",
+      "id": "FDA-PUBLIC-22db4d20258acd10",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "product": "Chocolate Hazelnut Filled Croissants",
+      "reason": "Undeclared hazelnut",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -49,6 +36,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
       "product": "Little Gems Salad Kit, Champagne",
       "reason": "Undeclared Allergen \u2013eggs",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "California Snax"
+      ],
+      "date": "2026-12-22",
+      "id": "FDA-PUBLIC-520cf649834486a8",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+      "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "reason": "Undeclared sesame allergen",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -81,19 +81,6 @@
     },
     {
       "brandNames": [
-        "Raley's"
-      ],
-      "date": "2026-12-18",
-      "id": "FDA-PUBLIC-0f8358ddd91377a8",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
-      "product": "Fruit Cocktail in peach and pear juice from concentrate",
-      "reason": "Elevated levels of lead detected in the product.",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "GoMacro"
       ],
       "date": "2026-12-18",
@@ -107,13 +94,26 @@
     },
     {
       "brandNames": [
-        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
+        "Raley's"
+      ],
+      "date": "2026-12-18",
+      "id": "FDA-PUBLIC-0f8358ddd91377a8",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+      "product": "Fruit Cocktail in peach and pear juice from concentrate",
+      "reason": "Elevated levels of lead detected in the product.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Ayyub Natural"
       ],
       "date": "2026-12-16",
-      "id": "FDA-PUBLIC-93b4731ff8333f02",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-      "product": "Multiple types of bread loaves",
-      "reason": "Potential presence of aluminum metal fragments",
+      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "product": "Organic Apricots with Pits",
+      "reason": "Undeclared sulfites",
       "sourceSurfaces": [
         "publicAlerts",
         "annualAnnouncements"
@@ -134,13 +134,13 @@
     },
     {
       "brandNames": [
-        "Ayyub Natural"
+        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
       ],
       "date": "2026-12-16",
-      "id": "FDA-ANN-4fd7cf2b5b8ac8f6",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
-      "product": "Organic Apricots with Pits",
-      "reason": "Undeclared sulfites",
+      "id": "FDA-ANN-d3c66106fbb1df02",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "product": "Multiple types of bread loaves",
+      "reason": "Potential presence of aluminum metal fragments",
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
@@ -264,34 +264,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-24T13:44:18Z",
+  "generatedAt": "2026-12-24T22:45:51Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-24T13:44:18Z",
+      "checkedAt": "2026-12-24T22:45:51Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-24T13:44:18Z",
+      "lastSuccessfulUpdate": "2026-12-24T22:45:51Z",
       "newestRecallDate": "2026-12-23",
       "qualityStatus": "current",
       "recordCount": 2145,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-24T13:44:18Z",
+          "checkedAt": "2026-12-24T22:45:51Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-24T13:44:18Z",
+          "checkedAt": "2026-12-24T22:45:51Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2706,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-24T13:44:18Z",
+          "checkedAt": "2026-12-24T22:45:51Z",
           "newestRecallDate": "2026-12-23",
           "recordCount": 9,
           "success": true
@@ -299,12 +299,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-24T13:44:18Z",
+      "checkedAt": "2026-12-24T22:45:51Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-24T13:44:18Z",
+      "lastSuccessfulUpdate": "2026-12-24T22:45:51Z",
       "newestRecallDate": "2026-12-22",
       "qualityStatus": "current",
       "recordCount": 2039,

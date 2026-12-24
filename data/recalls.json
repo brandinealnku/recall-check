@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:44:18Z",
+  "generatedAt": "2026-12-24T22:45:51Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-24T13:44:18Z",
-    "lastSuccessfulUpdate": "2026-12-24T13:44:18Z",
+    "checkedAt": "2026-12-24T22:45:51Z",
+    "lastSuccessfulUpdate": "2026-12-24T22:45:51Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-24T13:44:18Z",
-        "lastSuccessfulUpdate": "2026-12-24T13:44:18Z",
+        "checkedAt": "2026-12-24T22:45:51Z",
+        "lastSuccessfulUpdate": "2026-12-24T22:45:51Z",
         "recordCount": 2145,
         "newestRecallDate": "2026-12-23",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-24T13:44:18Z",
+            "checkedAt": "2026-12-24T22:45:51Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-24T13:44:18Z",
+            "checkedAt": "2026-12-24T22:45:51Z",
             "recordCount": 9,
             "newestRecallDate": "2026-12-23"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-24T13:44:18Z",
+            "checkedAt": "2026-12-24T22:45:51Z",
             "recordCount": 2706,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-24T13:44:18Z",
-        "retrievedAt": "2026-12-24T13:44:18Z",
-        "lastSuccessfulUpdate": "2026-12-24T13:44:18Z",
+        "checkedAt": "2026-12-24T22:45:51Z",
+        "retrievedAt": "2026-12-24T22:45:51Z",
+        "lastSuccessfulUpdate": "2026-12-24T22:45:51Z",
         "newestRecallDate": "2026-12-22",
         "recordCount": 2039,
         "error": null,
@@ -71,78 +71,6 @@
     "warnings": []
   },
   "recalls": [
-    {
-      "id": "FDA-PUBLIC-22db4d20258acd10",
-      "sourceRecordId": "PUBLIC-22db4d20258acd10",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-23",
-        "ageDaysAtRefresh": 1,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Chocolate Hazelnut Filled Croissants",
-      "recallingFirm": "Cub Foods",
-      "productDescription": "Chocolate Hazelnut Filled Croissants",
-      "brandNames": [
-        "Cub"
-      ],
-      "productNames": [
-        "Chocolate Hazelnut Filled Croissants"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Undeclared hazelnut",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-23",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-23",
-        "brand": "Cub",
-        "product": "Chocolate Hazelnut Filled Croissants",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared hazelnut",
-        "company": "Cub Foods",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
-      },
-      "searchText": "cub foods cub chocolate hazelnut filled croissants undeclared hazelnut",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-22db4d20258acd10",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
     {
       "id": "FDA-PUBLIC-2058241342bb9bf3",
       "sourceRecordId": "PUBLIC-2058241342bb9bf3",
@@ -209,6 +137,78 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-2058241342bb9bf3",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-22db4d20258acd10",
+      "sourceRecordId": "PUBLIC-22db4d20258acd10",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-23",
+        "ageDaysAtRefresh": 1,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chocolate Hazelnut Filled Croissants",
+      "recallingFirm": "Cub Foods",
+      "productDescription": "Chocolate Hazelnut Filled Croissants",
+      "brandNames": [
+        "Cub"
+      ],
+      "productNames": [
+        "Chocolate Hazelnut Filled Croissants"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared hazelnut",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-23",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-23",
+        "brand": "Cub",
+        "product": "Chocolate Hazelnut Filled Croissants",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared hazelnut",
+        "company": "Cub Foods",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
+      },
+      "searchText": "cub foods cub chocolate hazelnut filled croissants undeclared hazelnut",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-22db4d20258acd10",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
         }
       ],
       "sourceSurfaces": [
@@ -310,78 +310,6 @@
       "searchText": "fsis issues public health alert for bean, rice &amp; cheese burrito product that may contain turkey breakfast burrito filling and an undeclared allergen ['\u2022 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a.'] washington, dec. 22, 2026 \u2013 the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for a bean, rice &amp; cheese burrito product due to misbranding and an undeclared allergen. the product labeled as \u201cbean, rice &amp; cheese burritos\u201d may actually contain a turkey and spinach breakfast burrito that contains egg, a known allergen, which is not declared on the product label. &nbsp;fsis is issuing this public health alert to ensure that consumers with allergies to egg products are aware that this product should not be consumed.&nbsp;a recall was not requested because the products are no longer available for purchase. the impacted products were produced on aug. 24, 2026. the following product is subject to the public health alert [ view labels ]: 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a. these items were shipped to retail locations nationwide. the problem was discovered after a consumer identified a turkey &amp; spinach breakfast burrito in a package labeled as \"trader joe\u2019s&nbsp;bean, rice &amp; cheese burritos\". the consumer reported the issue to the company, and the company notified fsis.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products. anyone concerned about a reaction should contact a health care provider.&nbsp; fsis is concerned that some products may be in consumers\u2019 freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. media and consumers with questions regarding the public health alert can contact ron borchard, vice president &amp; chief sales officer, cedarlane foods, at 925-872-2286 or rborchard@cedarlanefoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['\\n company contact\\n \\n cedarlane foods\\n ron borchard\\n 925-872-2286\\n rborchard@cedarlanefoods.com\\n \\n\\n']"
     },
     {
-      "id": "FDA-PUBLIC-520cf649834486a8",
-      "sourceRecordId": "PUBLIC-520cf649834486a8",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-22",
-        "ageDaysAtRefresh": 2,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-      "recallingFirm": "California Snax",
-      "productDescription": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-      "brandNames": [
-        "California Snax"
-      ],
-      "productNames": [
-        "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Undeclared sesame allergen",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-22",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-22",
-        "brand": "California Snax",
-        "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared sesame allergen",
-        "company": "California Snax",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
-      },
-      "searchText": "california snax california snax organic hummus, organic kalamata olive hummus, organic cilantro jalapeno hummus undeclared sesame allergen",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-520cf649834486a8",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-028039efae3792ad",
       "sourceRecordId": "PUBLIC-028039efae3792ad",
       "agency": "FDA",
@@ -447,6 +375,78 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-028039efae3792ad",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-520cf649834486a8",
+      "sourceRecordId": "PUBLIC-520cf649834486a8",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-22",
+        "ageDaysAtRefresh": 2,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "recallingFirm": "California Snax",
+      "productDescription": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "brandNames": [
+        "California Snax"
+      ],
+      "productNames": [
+        "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared sesame allergen",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-22",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-22",
+        "brand": "California Snax",
+        "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared sesame allergen",
+        "company": "California Snax",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
+      },
+      "searchText": "california snax california snax organic hummus, organic kalamata olive hummus, organic cilantro jalapeno hummus undeclared sesame allergen",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-520cf649834486a8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
         }
       ],
       "sourceSurfaces": [
@@ -701,78 +701,6 @@
       "searchText": "fsis issues public health alert for ready-to-eat meatloaf products due to misbranding and undeclared allergens ['16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of\\xa011/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027.'] washington, dec. 18, 2026 \u2013 &nbsp;the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for ready-to-eat (rte)&nbsp;meatloaf products due to misbranding and an undeclared allergen. the product was manufactured with an ingredient that contains soy, a known allergen, which is not declared on the product label.&nbsp;a recall was not requested because the products are no longer available for purchase. the rte meatloaf products&nbsp;were produced on various dates between oct. 6, 2026, and dec. 14, 2026. the following products are subject to the public health alert [ view labels ]:&nbsp; 16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of&nbsp;11/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027. the products bear establishment number \u201cest. 46046\u201d inside the usda mark of inspection. these items were shipped to retail locations in arkansas, arizona, colorado, kansas, louisiana, new mexico, oklahoma, and texas.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; the problem was discovered during in-plant verification activities.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products.&nbsp;anyone concerned about a reaction should contact a healthcare provider.&nbsp;&nbsp; fsis is concerned that some product may be in consumers\u2019 refrigerators or freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. consumers and members of the media with questions about the public health alert can contact santosh kumar chenna, director of quality at: 719-286-7062 ext:105&nbsp;or&nbsp; schenna@rothfoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['roth premium foods, llc']"
     },
     {
-      "id": "FDA-PUBLIC-0f8358ddd91377a8",
-      "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-18",
-        "ageDaysAtRefresh": 6,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Fruit Cocktail in peach and pear juice from concentrate",
-      "recallingFirm": "Raley's",
-      "productDescription": "Fruit Cocktail in peach and pear juice from concentrate",
-      "brandNames": [
-        "Raley's"
-      ],
-      "productNames": [
-        "Fruit Cocktail in peach and pear juice from concentrate"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Elevated levels of lead detected in the product.",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-18",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-18",
-        "brand": "Raley's",
-        "product": "Fruit Cocktail in peach and pear juice from concentrate",
-        "productType": "Food & Beverages",
-        "reason": "Elevated levels of lead detected in the product.",
-        "company": "Raley's",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
-      },
-      "searchText": "raley's raley's fruit cocktail in peach and pear juice from concentrate elevated levels of lead detected in the product.",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-3e23b0148e11f363",
       "sourceRecordId": "PUBLIC-3e23b0148e11f363",
       "agency": "FDA",
@@ -845,8 +773,80 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-93b4731ff8333f02",
-      "sourceRecordId": "PUBLIC-93b4731ff8333f02",
+      "id": "FDA-PUBLIC-0f8358ddd91377a8",
+      "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-18",
+        "ageDaysAtRefresh": 6,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Fruit Cocktail in peach and pear juice from concentrate",
+      "recallingFirm": "Raley's",
+      "productDescription": "Fruit Cocktail in peach and pear juice from concentrate",
+      "brandNames": [
+        "Raley's"
+      ],
+      "productNames": [
+        "Fruit Cocktail in peach and pear juice from concentrate"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Elevated levels of lead detected in the product.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-18",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-18",
+        "brand": "Raley's",
+        "product": "Fruit Cocktail in peach and pear juice from concentrate",
+        "productType": "Food & Beverages",
+        "reason": "Elevated levels of lead detected in the product.",
+        "company": "Raley's",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
+      },
+      "searchText": "raley's raley's fruit cocktail in peach and pear juice from concentrate elevated levels of lead detected in the product.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
+      "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -862,14 +862,14 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Multiple types of bread loaves",
-      "recallingFirm": "Flowers Foods, Inc.",
-      "productDescription": "Multiple types of bread loaves",
+      "title": "Organic Apricots with Pits",
+      "recallingFirm": "Delicious Food Distribution Inc.",
+      "productDescription": "Organic Apricots with Pits",
       "brandNames": [
-        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
+        "Ayyub Natural"
       ],
       "productNames": [
-        "Multiple types of bread loaves"
+        "Organic Apricots with Pits"
       ],
       "upcs": [],
       "gtins": [],
@@ -877,10 +877,10 @@
       "lotCodes": [],
       "dateCodes": [],
       "establishmentNumbers": [],
-      "reason": "Potential presence of aluminum metal fragments",
+      "reason": "Undeclared sulfites",
       "distribution": "See official notice",
       "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -895,26 +895,26 @@
       "sourceRecord": {
         "source": "FDA public recalls table",
         "date": "2026-12-16",
-        "brand": "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own",
-        "product": "Multiple types of bread loaves",
-        "productType": "Food & Beverages, Contaminants",
-        "reason": "Potential presence of aluminum metal fragments",
-        "company": "Flowers Foods, Inc.",
+        "brand": "Ayyub Natural",
+        "product": "Organic Apricots with Pits",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared sulfites",
+        "company": "Delicious Food Distribution Inc.",
         "terminated": "",
         "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
       },
-      "searchText": "flowers foods, inc. country kitchen, dave\u2019s killer bread, great value, hannaford, harris teeter, l\u2019oven fresh, nature\u2019s own multiple types of bread loaves potential presence of aluminum metal fragments",
+      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites",
       "sourceReferences": [
         {
           "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-93b4731ff8333f02",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+          "sourceRecordId": "PUBLIC-53c398fa2afa6ce9",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
         },
         {
           "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-d3c66106fbb1df02",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
         }
       ],
       "sourceSurfaces": [
@@ -992,8 +992,8 @@
       ]
     },
     {
-      "id": "FDA-ANN-4fd7cf2b5b8ac8f6",
-      "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
+      "id": "FDA-ANN-d3c66106fbb1df02",
+      "sourceRecordId": "ANN-d3c66106fbb1df02",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -1009,14 +1009,14 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Delicious Food Distribution Inc. \u2014 Organic Apricots with Pits",
-      "recallingFirm": "Delicious Food Distribution Inc.",
-      "productDescription": "Organic Apricots with Pits",
+      "title": "Flowers Foods, Inc. \u2014 Multiple types of bread loaves",
+      "recallingFirm": "Flowers Foods, Inc.",
+      "productDescription": "Multiple types of bread loaves",
       "brandNames": [
-        "Ayyub Natural"
+        "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own"
       ],
       "productNames": [
-        "Organic Apricots with Pits"
+        "Multiple types of bread loaves"
       ],
       "upcs": [],
       "gtins": [],
@@ -1024,10 +1024,10 @@
       "lotCodes": [],
       "dateCodes": [],
       "establishmentNumbers": [],
-      "reason": "Undeclared sulfites",
+      "reason": "Potential presence of aluminum metal fragments",
       "distribution": "See official notice",
       "recallDate": "2026-12-16",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -1040,20 +1040,20 @@
         }
       },
       "sourceRecord": {
-        "brand": "Ayyub Natural",
-        "company": "Delicious Food Distribution Inc.",
+        "brand": "Country Kitchen, Dave\u2019s Killer Bread, Great Value, Hannaford, Harris Teeter, L\u2019Oven Fresh, Nature\u2019s Own",
+        "company": "Flowers Foods, Inc.",
         "date": "12/16/2026",
-        "productdescription": "Organic Apricots with Pits",
-        "producttype": "Food & Beverages, Allergens",
-        "reason": "Undeclared sulfites",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+        "productdescription": "Multiple types of bread loaves",
+        "producttype": "Food & Beverages, Contaminants",
+        "reason": "Potential presence of aluminum metal fragments",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
       },
-      "searchText": "delicious food distribution inc. ayyub natural organic apricots with pits undeclared sulfites delicious food distribution inc. \u2014 organic apricots with pits",
+      "searchText": "flowers foods, inc. country kitchen, dave\u2019s killer bread, great value, hannaford, harris teeter, l\u2019oven fresh, nature\u2019s own multiple types of bread loaves potential presence of aluminum metal fragments flowers foods, inc. \u2014 multiple types of bread loaves",
       "sourceReferences": [
         {
           "surface": "annualAnnouncements",
-          "sourceRecordId": "ANN-4fd7cf2b5b8ac8f6",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+          "sourceRecordId": "ANN-d3c66106fbb1df02",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
         }
       ],
       "sourceSurfaces": [
