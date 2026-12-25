@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-24T22:48:23Z",
+  "checkedAt": "2026-12-25T05:52:53Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Ballerina Farm"
+      ],
+      "date": "2026-12-24",
+      "id": "FDA-PUBLIC-8fe10012fbc6aa66",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+      "product": "Chunky Pear and Apple Sauce & Tomato relish",
+      "reason": "Potential for Clostridium botulinum contamination",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "RAWR"
@@ -29,19 +42,6 @@
     },
     {
       "brandNames": [
-        "Church Brothers Farms"
-      ],
-      "date": "2026-12-22",
-      "id": "FDA-PUBLIC-028039efae3792ad",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-      "product": "Little Gems Salad Kit, Champagne",
-      "reason": "Undeclared Allergen \u2013eggs",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "California Snax"
       ],
       "date": "2026-12-22",
@@ -49,6 +49,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
       "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
       "reason": "Undeclared sesame allergen",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Church Brothers Farms"
+      ],
+      "date": "2026-12-22",
+      "id": "FDA-PUBLIC-028039efae3792ad",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "product": "Little Gems Salad Kit, Champagne",
+      "reason": "Undeclared Allergen \u2013eggs",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -107,20 +120,6 @@
     },
     {
       "brandNames": [
-        "Ayyub Natural"
-      ],
-      "date": "2026-12-16",
-      "id": "FDA-PUBLIC-53c398fa2afa6ce9",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
-      "product": "Organic Apricots with Pits",
-      "reason": "Undeclared sulfites",
-      "sourceSurfaces": [
-        "publicAlerts",
-        "annualAnnouncements"
-      ]
-    },
-    {
-      "brandNames": [
         "Amy\u2019s"
       ],
       "date": "2026-12-16",
@@ -141,6 +140,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
       "product": "Multiple types of bread loaves",
       "reason": "Potential presence of aluminum metal fragments",
+      "sourceSurfaces": [
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
+        "Ayyub Natural"
+      ],
+      "date": "2026-12-16",
+      "id": "FDA-ANN-4fd7cf2b5b8ac8f6",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits",
+      "product": "Organic Apricots with Pits",
+      "reason": "Undeclared sulfites",
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
@@ -249,62 +261,49 @@
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
-    },
-    {
-      "brandNames": [
-        "Millville, Malt-O-Meal, Great Value, Mom\u2019s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,"
-      ],
-      "date": "2026-12-07",
-      "id": "FDA-ANN-955bfc841922d780",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
-      "product": "Cereal",
-      "reason": "Due to a Potential Choking Hazard",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
     }
   ],
-  "generatedAt": "2026-12-24T22:48:23Z",
+  "generatedAt": "2026-12-25T05:52:53Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-24T22:48:23Z",
+      "checkedAt": "2026-12-25T05:52:53Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-24T22:48:23Z",
-      "newestRecallDate": "2026-12-23",
+      "lastSuccessfulUpdate": "2026-12-25T05:52:53Z",
+      "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
-      "recordCount": 2145,
+      "recordCount": 2146,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-24T22:48:23Z",
+          "checkedAt": "2026-12-25T05:52:53Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-24T22:48:23Z",
+          "checkedAt": "2026-12-25T05:52:53Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2706,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-24T22:48:23Z",
-          "newestRecallDate": "2026-12-23",
+          "checkedAt": "2026-12-25T05:52:53Z",
+          "newestRecallDate": "2026-12-24",
           "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-24T22:48:23Z",
+      "checkedAt": "2026-12-25T05:52:53Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-24T22:48:23Z",
+      "lastSuccessfulUpdate": "2026-12-25T05:52:53Z",
       "newestRecallDate": "2026-12-22",
       "qualityStatus": "current",
       "recordCount": 2039,
