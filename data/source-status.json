@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T05:52:53Z",
+  "checkedAt": "2026-12-25T13:37:27Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -42,19 +42,6 @@
     },
     {
       "brandNames": [
-        "California Snax"
-      ],
-      "date": "2026-12-22",
-      "id": "FDA-PUBLIC-520cf649834486a8",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-      "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-      "reason": "Undeclared sesame allergen",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "Church Brothers Farms"
       ],
       "date": "2026-12-22",
@@ -62,6 +49,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
       "product": "Little Gems Salad Kit, Champagne",
       "reason": "Undeclared Allergen \u2013eggs",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "California Snax"
+      ],
+      "date": "2026-12-22",
+      "id": "FDA-PUBLIC-520cf649834486a8",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+      "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "reason": "Undeclared sesame allergen",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -94,19 +94,6 @@
     },
     {
       "brandNames": [
-        "Raley's"
-      ],
-      "date": "2026-12-18",
-      "id": "FDA-PUBLIC-0f8358ddd91377a8",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
-      "product": "Fruit Cocktail in peach and pear juice from concentrate",
-      "reason": "Elevated levels of lead detected in the product.",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "GoMacro"
       ],
       "date": "2026-12-18",
@@ -114,6 +101,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
       "product": "Cherries + Berries MacroBar & Breakfast Variety Pack",
       "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Raley's"
+      ],
+      "date": "2026-12-18",
+      "id": "FDA-PUBLIC-0f8358ddd91377a8",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+      "product": "Fruit Cocktail in peach and pear juice from concentrate",
+      "reason": "Elevated levels of lead detected in the product.",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -263,34 +263,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-25T05:52:53Z",
+  "generatedAt": "2026-12-25T13:37:27Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-25T05:52:53Z",
+      "checkedAt": "2026-12-25T13:37:27Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-25T05:52:53Z",
+      "lastSuccessfulUpdate": "2026-12-25T13:37:27Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2146,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-25T05:52:53Z",
+          "checkedAt": "2026-12-25T13:37:27Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-25T05:52:53Z",
+          "checkedAt": "2026-12-25T13:37:27Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2706,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-25T05:52:53Z",
+          "checkedAt": "2026-12-25T13:37:27Z",
           "newestRecallDate": "2026-12-24",
           "recordCount": 9,
           "success": true
@@ -298,15 +298,15 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-25T05:52:53Z",
+      "checkedAt": "2026-12-25T13:37:27Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-25T05:52:53Z",
-      "newestRecallDate": "2026-12-22",
+      "lastSuccessfulUpdate": "2026-12-25T13:37:27Z",
+      "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
-      "recordCount": 2039,
+      "recordCount": 2040,
       "success": true
     }
   },

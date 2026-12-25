@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:52:53Z",
+  "generatedAt": "2026-12-25T13:37:27Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-25T05:52:53Z",
-    "lastSuccessfulUpdate": "2026-12-25T05:52:53Z",
+    "checkedAt": "2026-12-25T13:37:27Z",
+    "lastSuccessfulUpdate": "2026-12-25T13:37:27Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-25T05:52:53Z",
-        "lastSuccessfulUpdate": "2026-12-25T05:52:53Z",
+        "checkedAt": "2026-12-25T13:37:27Z",
+        "lastSuccessfulUpdate": "2026-12-25T13:37:27Z",
         "recordCount": 2146,
         "newestRecallDate": "2026-12-24",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-25T05:52:53Z",
+            "checkedAt": "2026-12-25T13:37:27Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-25T05:52:53Z",
+            "checkedAt": "2026-12-25T13:37:27Z",
             "recordCount": 9,
             "newestRecallDate": "2026-12-24"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-25T05:52:53Z",
+            "checkedAt": "2026-12-25T13:37:27Z",
             "recordCount": 2706,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,11 +51,11 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-25T05:52:53Z",
-        "retrievedAt": "2026-12-25T05:52:53Z",
-        "lastSuccessfulUpdate": "2026-12-25T05:52:53Z",
-        "newestRecallDate": "2026-12-22",
-        "recordCount": 2039,
+        "checkedAt": "2026-12-25T13:37:27Z",
+        "retrievedAt": "2026-12-25T13:37:27Z",
+        "lastSuccessfulUpdate": "2026-12-25T13:37:27Z",
+        "newestRecallDate": "2026-12-24",
+        "recordCount": 2040,
         "error": null,
         "current": true,
         "qualityStatus": "current",
@@ -65,12 +65,116 @@
     },
     "recordCountByAgency": {
       "FDA": 2146,
-      "USDA": 1250
+      "USDA": 1251
     },
     "recordsWithIdentifierCandidates": 37,
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "USDA-030-2026",
+      "sourceRecordId": "030-2026",
+      "agency": "USDA",
+      "type": "recall",
+      "status": "active",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "Active Recall",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-24",
+        "ageDaysAtRefresh": 1,
+        "isRecent": true
+      },
+      "classification": "Class I",
+      "title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product Due To Possible Foreign Matter Contamination",
+      "recallingFirm": "['Woodridge 31 Copacking Company LLC']",
+      "productDescription": "['\u2022 31-oz. cardboard box packages containing \u201cCHICAGO\u2019s Home Run Inn PREMIUM PIZZERIA SAUSAGE &amp; UNCURED PEPPERONI CLASSIC PIZZA\u201d with UPC \u201c0-31205-05100-9,\u201d lot code \u201c1ABB,\u201d best by date \u201cMAY 05 2027,\u201d and all time stamps printed on the side of the packagi']",
+      "brandNames": [],
+      "productNames": [
+        "['\u2022 31-oz. cardboard box packages containing \u201cCHICAGO\u2019s Home Run Inn PREMIUM PIZZERIA SAUSAGE &amp",
+        "UNCURED PEPPERONI CLASSIC PIZZA\u201d with UPC \u201c0-31205-05100-9,\u201d lot code \u201c1ABB,\u201d best by date \u201cMAY 05 2027,\u201d and all time stamps printed on the side of the packag"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [
+        "103 pounds"
+      ],
+      "lotCodes": [],
+      "dateCodes": [
+        "best by date"
+      ],
+      "establishmentNumbers": [
+        "EST. 18498"
+      ],
+      "reason": "Product Contamination",
+      "distribution": "Colorado, Illinois, Minnesota, North Carolina, South Carolina",
+      "recallDate": "2026-12-24",
+      "officialUrl": "https://www.fsis.usda.gov/recalls",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "medium",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 2,
+          "packageSizes": 1,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "field_title": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza Recalls Frozen Sausage and Pepperoni Pizza Product  Due To Possible Foreign Matter Contamination",
+        "field_recall_number_export": "030-2026",
+        "field_recall_url": "http://www.fsis.usda.gov/recalls-alerts/woodridge-31-copacking-company-llc-home-run-inn-pizza-recalls-frozen-sausage-and",
+        "field_active_notice": "True",
+        "field_states": [
+          "Colorado",
+          "Illinois",
+          "Minnesota",
+          "North Carolina",
+          "South Carolina"
+        ],
+        "field_archive_recall": "False",
+        "field_closed_year": "",
+        "field_company_media_contact": [
+          "\n  Company Contact\n  \n    Home Run Inn Pizza Quality Team\n    \n              compliance@homeruninn.com\n      \n\n"
+        ],
+        "field_distro_list": [],
+        "field_en_press_release": [],
+        "field_establishment": [
+          "Woodridge 31 Copacking Company LLC"
+        ],
+        "field_labels": [
+          "Recall-030-2026_product-labels.pdf"
+        ],
+        "field_media_contact": "Meredith Carothers",
+        "field_risk_level": "High - Class I",
+        "field_last_modified_date": "2026-12-24",
+        "field_press_release": [],
+        "field_processing": [
+          "Heat Treated - Not Fully Cooked - Not Shelf Stable"
+        ],
+        "field_product_items": [
+          "\u2022 31-oz. cardboard box packages containing \u201cCHICAGO\u2019s Home Run Inn PREMIUM PIZZERIA SAUSAGE &amp; UNCURED PEPPERONI CLASSIC PIZZA\u201d with UPC \u201c0-31205-05100-9,\u201d lot code \u201c1ABB,\u201d best by date \u201cMAY 05 2027,\u201d and all time stamps printed on the side of the packagi"
+        ],
+        "field_qty_recovered": "",
+        "field_recall_classification": "Class I",
+        "field_recall_date": "2026-12-24",
+        "field_recall_number": "030-2026",
+        "field_recall_reason": [
+          "Product Contamination"
+        ],
+        "field_recall_type": "Active Recall",
+        "field_related_to_outbreak": "False",
+        "field_summary": "<p><strong>WASHINGTON, Dec. 24, 2026 \u2013</strong> Woodridge 31 Copacking Company LLC, doing business as Home Run Inn Pizza, a Woodridge, Ill., establishment, is recalling approximately 55,103 pounds of a&nbsp;frozen, not ready-to-eat (NRTE) sausage and pepperoni pizza product that may be contaminated with foreign material, specifically orange plastic, the U.S. Department of Agriculture\u2019s Food Safety and Inspection Service (FSIS) announced today.&nbsp;</p>\n<p>The frozen NRTE sausage and pepperoni pizza&nbsp;item was produced on October 7, 2026.&nbsp;The following product is subject to recall [<a href=\"/sites/default/files/food_label_pdf/2026-12/Recall-030-2026_product-labels.pdf\">view labels</a>]:</p>\n<ul>\n<li>31-oz. cardboard box packages containing \u201cCHICAGO\u2019s Home Run Inn PREMIUM PIZZERIA SAUSAGE &amp; UNCURED PEPPERONI CLASSIC PIZZA\u201d with UPC \u201c0-31205-05100-9,\u201d lot code \u201c1ABB,\u201d best by date \u201cMAY 05 2027,\u201d and all time stamps printed on the side of the packaging.</li>\n</ul>\n<p>The product subject to recall bears establishment number \u201cEST. 18498-A\u201d inside the USDA mark of inspection on the front of the box. This item was shipped to retail locations in Colorado, Illinois, Minnesota, North Carolina, and South Carolina.</p>\n<p>The problem was discovered when the establishment notified FSIS that they received three consumer complaints reporting orange plastic embedded in the pizza product.</p>\n<p>There have been no confirmed reports of injury due to consumption of these products.&nbsp;Anyone concerned about an injury should contact a healthcare provider.&nbsp;&nbsp;</p>\n<p>FSIS is concerned that some product may be in consumers\u2019 freezers.&nbsp;Consumers who have purchased these products are urged not to consume them. These products should be thrown away or returned to the place of purchase.</p>\n<p>FSIS routinely conducts recall effectiveness checks to verify recalling firms notify their<strong>&nbsp;</strong>customers of the recall and that steps are taken to make certain that the product is no longer available to consumers. When available, the retail distribution list(s) will be posted on the FSIS website at&nbsp;<a href=\"http://www.fsis.usda.gov/recalls\">www.fsis.usda.gov/recalls</a>.</p>\n<p>Consumers with questions about the recall can contact the Home Run Inn Pizza Quality Team at&nbsp;<a href=\"mailto:compliance@homeruninn.com\">compliance@homeruninn.com</a>. Members of the media with questions about the recall can contact the Home Run Inn Pizza Sales and Marketing Team at&nbsp;<a href=\"mailto:info@homeruninn.com\">info@homeruninn.com</a>.&nbsp;</p>\n<p>Consumers with food safety questions can call the toll-free USDA Meat and Poultry Hotline at 888-MPHotline (888-674-6854) or send a question via email to&nbsp;<a href=\"mailto:MPHotline@usda.gov\">MPHotline@usda.gov</a>.&nbsp;For consumers that need to report a problem with a meat, poultry, or egg product, the online Electronic Consumer Complaint Monitoring System can be accessed 24 hours a day at&nbsp;<a href=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffoodcomplaint.fsis.usda.gov%2FeCCF%2F&amp;data=05%7C01%7CMelissa.Cordell%40usda.gov%7C2ffd2d584176447889ea08dbb48bd749%7Ced5b36e701ee4ebc867ee03cfa0d4697%7C1%7C0%7C638302284933732023%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=Jx%2BVgXbvTA0YVfEYBwKrSu9MQne%2BUQZ3bT04yRxlrAI%3D&amp;reserved=0\">https://foodcomplaint.fsis.usda.gov/eCCF/</a>.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>\n",
+        "field_year": "2026",
+        "langcode": "English",
+        "field_has_spanish": "False"
+      },
+      "searchText": "woodridge 31 copacking company llc, home run inn pizza recalls frozen sausage and pepperoni pizza product due to possible foreign matter contamination ['\u2022 31-oz. cardboard box packages containing \u201cchicago\u2019s home run inn premium pizzeria sausage &amp; uncured pepperoni classic pizza\u201d with upc \u201c0-31205-05100-9,\u201d lot code \u201c1abb,\u201d best by date \u201cmay 05 2027,\u201d and all time stamps printed on the side of the packagi'] washington, dec. 24, 2026 \u2013 woodridge 31 copacking company llc, doing business as home run inn pizza, a woodridge, ill., establishment, is recalling approximately 55,103 pounds of a&nbsp;frozen, not ready-to-eat (nrte) sausage and pepperoni pizza product that may be contaminated with foreign material, specifically orange plastic, the u.s. department of agriculture\u2019s food safety and inspection service (fsis) announced today.&nbsp; the frozen nrte sausage and pepperoni pizza&nbsp;item was produced on october 7, 2026.&nbsp;the following product is subject to recall [ view labels ]: 31-oz. cardboard box packages containing \u201cchicago\u2019s home run inn premium pizzeria sausage &amp; uncured pepperoni classic pizza\u201d with upc \u201c0-31205-05100-9,\u201d lot code \u201c1abb,\u201d best by date \u201cmay 05 2027,\u201d and all time stamps printed on the side of the packaging. the product subject to recall bears establishment number \u201cest. 18498-a\u201d inside the usda mark of inspection on the front of the box. this item was shipped to retail locations in colorado, illinois, minnesota, north carolina, and south carolina. the problem was discovered when the establishment notified fsis that they received three consumer complaints reporting orange plastic embedded in the pizza product. there have been no confirmed reports of injury due to consumption of these products.&nbsp;anyone concerned about an injury should contact a healthcare provider.&nbsp;&nbsp; fsis is concerned that some product may be in consumers\u2019 freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. fsis routinely conducts recall effectiveness checks to verify recalling firms notify their &nbsp; customers of the recall and that steps are taken to make certain that the product is no longer available to consumers. when available, the retail distribution list(s) will be posted on the fsis website at&nbsp; www.fsis.usda.gov/recalls . consumers with questions about the recall can contact the home run inn pizza quality team at&nbsp; compliance@homeruninn.com . members of the media with questions about the recall can contact the home run inn pizza sales and marketing team at&nbsp; info@homeruninn.com .&nbsp; consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ .&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ['woodridge 31 copacking company llc']"
+    },
     {
       "id": "FDA-PUBLIC-8fe10012fbc6aa66",
       "sourceRecordId": "PUBLIC-8fe10012fbc6aa66",
@@ -382,78 +486,6 @@
       "searchText": "fsis issues public health alert for bean, rice &amp; cheese burrito product that may contain turkey breakfast burrito filling and an undeclared allergen ['\u2022 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a.'] washington, dec. 22, 2026 \u2013 the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for a bean, rice &amp; cheese burrito product due to misbranding and an undeclared allergen. the product labeled as \u201cbean, rice &amp; cheese burritos\u201d may actually contain a turkey and spinach breakfast burrito that contains egg, a known allergen, which is not declared on the product label. &nbsp;fsis is issuing this public health alert to ensure that consumers with allergies to egg products are aware that this product should not be consumed.&nbsp;a recall was not requested because the products are no longer available for purchase. the impacted products were produced on aug. 24, 2026. the following product is subject to the public health alert [ view labels ]: 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a. these items were shipped to retail locations nationwide. the problem was discovered after a consumer identified a turkey &amp; spinach breakfast burrito in a package labeled as \"trader joe\u2019s&nbsp;bean, rice &amp; cheese burritos\". the consumer reported the issue to the company, and the company notified fsis.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products. anyone concerned about a reaction should contact a health care provider.&nbsp; fsis is concerned that some products may be in consumers\u2019 freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. media and consumers with questions regarding the public health alert can contact ron borchard, vice president &amp; chief sales officer, cedarlane foods, at 925-872-2286 or rborchard@cedarlanefoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['\\n company contact\\n \\n cedarlane foods\\n ron borchard\\n 925-872-2286\\n rborchard@cedarlanefoods.com\\n \\n\\n']"
     },
     {
-      "id": "FDA-PUBLIC-520cf649834486a8",
-      "sourceRecordId": "PUBLIC-520cf649834486a8",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-22",
-        "ageDaysAtRefresh": 3,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-      "recallingFirm": "California Snax",
-      "productDescription": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-      "brandNames": [
-        "California Snax"
-      ],
-      "productNames": [
-        "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Undeclared sesame allergen",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-22",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-22",
-        "brand": "California Snax",
-        "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared sesame allergen",
-        "company": "California Snax",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
-      },
-      "searchText": "california snax california snax organic hummus, organic kalamata olive hummus, organic cilantro jalapeno hummus undeclared sesame allergen",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-520cf649834486a8",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-028039efae3792ad",
       "sourceRecordId": "PUBLIC-028039efae3792ad",
       "agency": "FDA",
@@ -519,6 +551,78 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-028039efae3792ad",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-520cf649834486a8",
+      "sourceRecordId": "PUBLIC-520cf649834486a8",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-22",
+        "ageDaysAtRefresh": 3,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "recallingFirm": "California Snax",
+      "productDescription": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "brandNames": [
+        "California Snax"
+      ],
+      "productNames": [
+        "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared sesame allergen",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-22",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-22",
+        "brand": "California Snax",
+        "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared sesame allergen",
+        "company": "California Snax",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
+      },
+      "searchText": "california snax california snax organic hummus, organic kalamata olive hummus, organic cilantro jalapeno hummus undeclared sesame allergen",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-520cf649834486a8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
         }
       ],
       "sourceSurfaces": [
@@ -773,78 +877,6 @@
       "searchText": "fsis issues public health alert for ready-to-eat meatloaf products due to misbranding and undeclared allergens ['16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of\\xa011/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027.'] washington, dec. 18, 2026 \u2013 &nbsp;the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for ready-to-eat (rte)&nbsp;meatloaf products due to misbranding and an undeclared allergen. the product was manufactured with an ingredient that contains soy, a known allergen, which is not declared on the product label.&nbsp;a recall was not requested because the products are no longer available for purchase. the rte meatloaf products&nbsp;were produced on various dates between oct. 6, 2026, and dec. 14, 2026. the following products are subject to the public health alert [ view labels ]:&nbsp; 16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of&nbsp;11/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027. the products bear establishment number \u201cest. 46046\u201d inside the usda mark of inspection. these items were shipped to retail locations in arkansas, arizona, colorado, kansas, louisiana, new mexico, oklahoma, and texas.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; the problem was discovered during in-plant verification activities.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products.&nbsp;anyone concerned about a reaction should contact a healthcare provider.&nbsp;&nbsp; fsis is concerned that some product may be in consumers\u2019 refrigerators or freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. consumers and members of the media with questions about the public health alert can contact santosh kumar chenna, director of quality at: 719-286-7062 ext:105&nbsp;or&nbsp; schenna@rothfoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['roth premium foods, llc']"
     },
     {
-      "id": "FDA-PUBLIC-0f8358ddd91377a8",
-      "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-18",
-        "ageDaysAtRefresh": 7,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Fruit Cocktail in peach and pear juice from concentrate",
-      "recallingFirm": "Raley's",
-      "productDescription": "Fruit Cocktail in peach and pear juice from concentrate",
-      "brandNames": [
-        "Raley's"
-      ],
-      "productNames": [
-        "Fruit Cocktail in peach and pear juice from concentrate"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Elevated levels of lead detected in the product.",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-18",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-18",
-        "brand": "Raley's",
-        "product": "Fruit Cocktail in peach and pear juice from concentrate",
-        "productType": "Food & Beverages",
-        "reason": "Elevated levels of lead detected in the product.",
-        "company": "Raley's",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
-      },
-      "searchText": "raley's raley's fruit cocktail in peach and pear juice from concentrate elevated levels of lead detected in the product.",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-3e23b0148e11f363",
       "sourceRecordId": "PUBLIC-3e23b0148e11f363",
       "agency": "FDA",
@@ -910,6 +942,78 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-3e23b0148e11f363",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-0f8358ddd91377a8",
+      "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-18",
+        "ageDaysAtRefresh": 7,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Fruit Cocktail in peach and pear juice from concentrate",
+      "recallingFirm": "Raley's",
+      "productDescription": "Fruit Cocktail in peach and pear juice from concentrate",
+      "brandNames": [
+        "Raley's"
+      ],
+      "productNames": [
+        "Fruit Cocktail in peach and pear juice from concentrate"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Elevated levels of lead detected in the product.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-18",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-18",
+        "brand": "Raley's",
+        "product": "Fruit Cocktail in peach and pear juice from concentrate",
+        "productType": "Food & Beverages",
+        "reason": "Elevated levels of lead detected in the product.",
+        "company": "Raley's",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
+      },
+      "searchText": "raley's raley's fruit cocktail in peach and pear juice from concentrate elevated levels of lead detected in the product.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
         }
       ],
       "sourceSurfaces": [
