@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-26T12:54:12Z",
+  "checkedAt": "2026-12-26T21:43:52Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Abbott"
+      ],
+      "date": "2026-12-26",
+      "id": "FDA-PUBLIC-571de354e895ef16",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+      "product": "Select therapeutic nutrition products in 8-fluid-ounce cartons",
+      "reason": "Due to the potential of spoilage",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "Ballerina Farm"
@@ -42,19 +55,6 @@
     },
     {
       "brandNames": [
-        "California Snax"
-      ],
-      "date": "2026-12-22",
-      "id": "FDA-PUBLIC-520cf649834486a8",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-      "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-      "reason": "Undeclared sesame allergen",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "Church Brothers Farms"
       ],
       "date": "2026-12-22",
@@ -62,6 +62,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
       "product": "Little Gems Salad Kit, Champagne",
       "reason": "Undeclared Allergen \u2013eggs",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "California Snax"
+      ],
+      "date": "2026-12-22",
+      "id": "FDA-PUBLIC-520cf649834486a8",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+      "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "reason": "Undeclared sesame allergen",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -88,19 +101,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
       "product": "Baby Spring Mix",
       "reason": "Potential contamination with Listeria monocytogenes.",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Raley's"
-      ],
-      "date": "2026-12-18",
-      "id": "FDA-PUBLIC-0f8358ddd91377a8",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
-      "product": "Fruit Cocktail in peach and pear juice from concentrate",
-      "reason": "Elevated levels of lead detected in the product.",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -263,47 +263,47 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-26T12:54:12Z",
+  "generatedAt": "2026-12-26T21:43:52Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-26T12:54:12Z",
+      "checkedAt": "2026-12-26T21:43:52Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-26T12:54:12Z",
-      "newestRecallDate": "2026-12-24",
+      "lastSuccessfulUpdate": "2026-12-26T21:43:52Z",
+      "newestRecallDate": "2026-12-26",
       "qualityStatus": "current",
       "recordCount": 2146,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-26T12:54:12Z",
+          "checkedAt": "2026-12-26T21:43:52Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-26T12:54:12Z",
+          "checkedAt": "2026-12-26T21:43:52Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2706,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-26T12:54:12Z",
-          "newestRecallDate": "2026-12-24",
+          "checkedAt": "2026-12-26T21:43:52Z",
+          "newestRecallDate": "2026-12-26",
           "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-26T12:54:12Z",
+      "checkedAt": "2026-12-26T21:43:52Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-26T12:54:12Z",
+      "lastSuccessfulUpdate": "2026-12-26T21:43:52Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,
