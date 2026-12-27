@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T05:36:30Z",
+  "checkedAt": "2026-12-27T13:05:24Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -29,19 +29,6 @@
     },
     {
       "brandNames": [
-        "RAWR"
-      ],
-      "date": "2026-12-23",
-      "id": "FDA-PUBLIC-2058241342bb9bf3",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
-      "product": "Chicken Eats frozen raw cat food",
-      "reason": "Salmonella contamination",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "Cub"
       ],
       "date": "2026-12-23",
@@ -55,13 +42,13 @@
     },
     {
       "brandNames": [
-        "Church Brothers Farms"
+        "RAWR"
       ],
-      "date": "2026-12-22",
-      "id": "FDA-PUBLIC-028039efae3792ad",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-      "product": "Little Gems Salad Kit, Champagne",
-      "reason": "Undeclared Allergen \u2013eggs",
+      "date": "2026-12-23",
+      "id": "FDA-PUBLIC-2058241342bb9bf3",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+      "product": "Chicken Eats frozen raw cat food",
+      "reason": "Salmonella contamination",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -75,6 +62,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
       "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
       "reason": "Undeclared sesame allergen",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Church Brothers Farms"
+      ],
+      "date": "2026-12-22",
+      "id": "FDA-PUBLIC-028039efae3792ad",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "product": "Little Gems Salad Kit, Champagne",
+      "reason": "Undeclared Allergen \u2013eggs",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -263,34 +263,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-27T05:36:30Z",
+  "generatedAt": "2026-12-27T13:05:24Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-27T05:36:30Z",
+      "checkedAt": "2026-12-27T13:05:24Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-27T05:36:30Z",
+      "lastSuccessfulUpdate": "2026-12-27T13:05:24Z",
       "newestRecallDate": "2026-12-26",
       "qualityStatus": "current",
       "recordCount": 2146,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-27T05:36:30Z",
+          "checkedAt": "2026-12-27T13:05:24Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-27T05:36:30Z",
+          "checkedAt": "2026-12-27T13:05:24Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2706,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-27T05:36:30Z",
+          "checkedAt": "2026-12-27T13:05:24Z",
           "newestRecallDate": "2026-12-26",
           "recordCount": 9,
           "success": true
@@ -298,12 +298,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-27T05:36:30Z",
+      "checkedAt": "2026-12-27T13:05:24Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-27T05:36:30Z",
+      "lastSuccessfulUpdate": "2026-12-27T13:05:24Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,
