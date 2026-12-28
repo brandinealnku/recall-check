@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:24:21Z",
+  "generatedAt": "2026-12-28T16:35:44Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-28T16:24:21Z",
-    "lastSuccessfulUpdate": "2026-12-28T16:24:21Z",
+    "checkedAt": "2026-12-28T16:35:44Z",
+    "lastSuccessfulUpdate": "2026-12-28T16:35:44Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-28T16:24:21Z",
-        "lastSuccessfulUpdate": "2026-12-28T16:24:21Z",
+        "checkedAt": "2026-12-28T16:35:44Z",
+        "lastSuccessfulUpdate": "2026-12-28T16:35:44Z",
         "recordCount": 2144,
         "newestRecallDate": "2026-12-26",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-28T16:24:21Z",
+            "checkedAt": "2026-12-28T16:35:44Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-28T16:24:21Z",
+            "checkedAt": "2026-12-28T16:35:44Z",
             "recordCount": 9,
             "newestRecallDate": "2026-12-26"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-28T16:24:21Z",
+            "checkedAt": "2026-12-28T16:35:44Z",
             "recordCount": 2704,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-28T16:24:21Z",
-        "retrievedAt": "2026-12-28T16:24:21Z",
-        "lastSuccessfulUpdate": "2026-12-28T16:24:21Z",
+        "checkedAt": "2026-12-28T16:35:44Z",
+        "retrievedAt": "2026-12-28T16:35:44Z",
+        "lastSuccessfulUpdate": "2026-12-28T16:35:44Z",
         "newestRecallDate": "2026-12-24",
         "recordCount": 2040,
         "error": null,
@@ -320,78 +320,6 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-22db4d20258acd10",
-      "sourceRecordId": "PUBLIC-22db4d20258acd10",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-23",
-        "ageDaysAtRefresh": 5,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Chocolate Hazelnut Filled Croissants",
-      "recallingFirm": "Cub Foods",
-      "productDescription": "Chocolate Hazelnut Filled Croissants",
-      "brandNames": [
-        "Cub"
-      ],
-      "productNames": [
-        "Chocolate Hazelnut Filled Croissants"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Undeclared hazelnut",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-23",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-23",
-        "brand": "Cub",
-        "product": "Chocolate Hazelnut Filled Croissants",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared hazelnut",
-        "company": "Cub Foods",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
-      },
-      "searchText": "cub foods cub chocolate hazelnut filled croissants undeclared hazelnut",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-22db4d20258acd10",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-2058241342bb9bf3",
       "sourceRecordId": "PUBLIC-2058241342bb9bf3",
       "agency": "FDA",
@@ -457,6 +385,78 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-2058241342bb9bf3",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-22db4d20258acd10",
+      "sourceRecordId": "PUBLIC-22db4d20258acd10",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-23",
+        "ageDaysAtRefresh": 5,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chocolate Hazelnut Filled Croissants",
+      "recallingFirm": "Cub Foods",
+      "productDescription": "Chocolate Hazelnut Filled Croissants",
+      "brandNames": [
+        "Cub"
+      ],
+      "productNames": [
+        "Chocolate Hazelnut Filled Croissants"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared hazelnut",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-23",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-23",
+        "brand": "Cub",
+        "product": "Chocolate Hazelnut Filled Croissants",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared hazelnut",
+        "company": "Cub Foods",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
+      },
+      "searchText": "cub foods cub chocolate hazelnut filled croissants undeclared hazelnut",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-22db4d20258acd10",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
         }
       ],
       "sourceSurfaces": [
@@ -558,78 +558,6 @@
       "searchText": "fsis issues public health alert for bean, rice &amp; cheese burrito product that may contain turkey breakfast burrito filling and an undeclared allergen ['\u2022 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a.'] washington, dec. 22, 2026 \u2013 the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for a bean, rice &amp; cheese burrito product due to misbranding and an undeclared allergen. the product labeled as \u201cbean, rice &amp; cheese burritos\u201d may actually contain a turkey and spinach breakfast burrito that contains egg, a known allergen, which is not declared on the product label. &nbsp;fsis is issuing this public health alert to ensure that consumers with allergies to egg products are aware that this product should not be consumed.&nbsp;a recall was not requested because the products are no longer available for purchase. the impacted products were produced on aug. 24, 2026. the following product is subject to the public health alert [ view labels ]: 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a. these items were shipped to retail locations nationwide. the problem was discovered after a consumer identified a turkey &amp; spinach breakfast burrito in a package labeled as \"trader joe\u2019s&nbsp;bean, rice &amp; cheese burritos\". the consumer reported the issue to the company, and the company notified fsis.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products. anyone concerned about a reaction should contact a health care provider.&nbsp; fsis is concerned that some products may be in consumers\u2019 freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. media and consumers with questions regarding the public health alert can contact ron borchard, vice president &amp; chief sales officer, cedarlane foods, at 925-872-2286 or rborchard@cedarlanefoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['\\n company contact\\n \\n cedarlane foods\\n ron borchard\\n 925-872-2286\\n rborchard@cedarlanefoods.com\\n \\n\\n']"
     },
     {
-      "id": "FDA-PUBLIC-028039efae3792ad",
-      "sourceRecordId": "PUBLIC-028039efae3792ad",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-22",
-        "ageDaysAtRefresh": 6,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Little Gems Salad Kit, Champagne",
-      "recallingFirm": "Church Brothers Farms",
-      "productDescription": "Little Gems Salad Kit, Champagne",
-      "brandNames": [
-        "Church Brothers Farms"
-      ],
-      "productNames": [
-        "Little Gems Salad Kit, Champagne"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Undeclared Allergen \u2013eggs",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-22",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-22",
-        "brand": "Church Brothers Farms",
-        "product": "Little Gems Salad Kit, Champagne",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared Allergen \u2013eggs",
-        "company": "Church Brothers Farms",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
-      },
-      "searchText": "church brothers farms church brothers farms little gems salad kit, champagne undeclared allergen \u2013eggs",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-028039efae3792ad",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-520cf649834486a8",
       "sourceRecordId": "PUBLIC-520cf649834486a8",
       "agency": "FDA",
@@ -695,6 +623,78 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-520cf649834486a8",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-028039efae3792ad",
+      "sourceRecordId": "PUBLIC-028039efae3792ad",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-22",
+        "ageDaysAtRefresh": 6,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Little Gems Salad Kit, Champagne",
+      "recallingFirm": "Church Brothers Farms",
+      "productDescription": "Little Gems Salad Kit, Champagne",
+      "brandNames": [
+        "Church Brothers Farms"
+      ],
+      "productNames": [
+        "Little Gems Salad Kit, Champagne"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared Allergen \u2013eggs",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-22",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-22",
+        "brand": "Church Brothers Farms",
+        "product": "Little Gems Salad Kit, Champagne",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared Allergen \u2013eggs",
+        "company": "Church Brothers Farms",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+      },
+      "searchText": "church brothers farms church brothers farms little gems salad kit, champagne undeclared allergen \u2013eggs",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-028039efae3792ad",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
         }
       ],
       "sourceSurfaces": [
@@ -949,8 +949,8 @@
       "searchText": "fsis issues public health alert for ready-to-eat meatloaf products due to misbranding and undeclared allergens ['16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of\\xa011/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027.'] washington, dec. 18, 2026 \u2013 &nbsp;the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for ready-to-eat (rte)&nbsp;meatloaf products due to misbranding and an undeclared allergen. the product was manufactured with an ingredient that contains soy, a known allergen, which is not declared on the product label.&nbsp;a recall was not requested because the products are no longer available for purchase. the rte meatloaf products&nbsp;were produced on various dates between oct. 6, 2026, and dec. 14, 2026. the following products are subject to the public health alert [ view labels ]:&nbsp; 16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of&nbsp;11/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027. the products bear establishment number \u201cest. 46046\u201d inside the usda mark of inspection. these items were shipped to retail locations in arkansas, arizona, colorado, kansas, louisiana, new mexico, oklahoma, and texas.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; the problem was discovered during in-plant verification activities.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products.&nbsp;anyone concerned about a reaction should contact a healthcare provider.&nbsp;&nbsp; fsis is concerned that some product may be in consumers\u2019 refrigerators or freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. consumers and members of the media with questions about the public health alert can contact santosh kumar chenna, director of quality at: 719-286-7062 ext:105&nbsp;or&nbsp; schenna@rothfoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['roth premium foods, llc']"
     },
     {
-      "id": "FDA-PUBLIC-3e23b0148e11f363",
-      "sourceRecordId": "PUBLIC-3e23b0148e11f363",
+      "id": "FDA-PUBLIC-0f8358ddd91377a8",
+      "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -966,14 +966,14 @@
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Cherries + Berries MacroBar & Breakfast Variety Pack",
-      "recallingFirm": "GoMacro",
-      "productDescription": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+      "title": "Fruit Cocktail in peach and pear juice from concentrate",
+      "recallingFirm": "Raley's",
+      "productDescription": "Fruit Cocktail in peach and pear juice from concentrate",
       "brandNames": [
-        "GoMacro"
+        "Raley's"
       ],
       "productNames": [
-        "Cherries + Berries MacroBar & Breakfast Variety Pack"
+        "Fruit Cocktail in peach and pear juice from concentrate"
       ],
       "upcs": [],
       "gtins": [],
@@ -981,10 +981,10 @@
       "lotCodes": [],
       "dateCodes": [],
       "establishmentNumbers": [],
-      "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+      "reason": "Elevated levels of lead detected in the product.",
       "distribution": "See official notice",
       "recallDate": "2026-12-18",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -999,21 +999,21 @@
       "sourceRecord": {
         "source": "FDA public recalls table",
         "date": "2026-12-18",
-        "brand": "GoMacro",
-        "product": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+        "brand": "Raley's",
+        "product": "Fruit Cocktail in peach and pear juice from concentrate",
         "productType": "Food & Beverages",
-        "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
-        "company": "GoMacro",
+        "reason": "Elevated levels of lead detected in the product.",
+        "company": "Raley's",
         "terminated": "",
         "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
       },
-      "searchText": "gomacro gomacro cherries + berries macrobar & breakfast variety pack may contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+      "searchText": "raley's raley's fruit cocktail in peach and pear juice from concentrate elevated levels of lead detected in the product.",
       "sourceReferences": [
         {
           "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-3e23b0148e11f363",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
+          "sourceRecordId": "PUBLIC-0f8358ddd91377a8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
         }
       ],
       "sourceSurfaces": [
