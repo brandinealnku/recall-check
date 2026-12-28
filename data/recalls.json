@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:14:19Z",
+  "generatedAt": "2026-12-28T16:24:21Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,46 +14,35 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-28T06:14:19Z",
-    "lastSuccessfulUpdate": "2026-12-28T06:14:19Z",
+    "checkedAt": "2026-12-28T16:24:21Z",
+    "lastSuccessfulUpdate": "2026-12-28T16:24:21Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-28T06:14:19Z",
-        "lastSuccessfulUpdate": "2026-12-28T06:14:19Z",
-        "recordCount": 2135,
-        "newestRecallDate": "2026-12-16",
-        "current": false,
-        "qualityStatus": "degraded",
-        "coverageComplete": false,
+        "checkedAt": "2026-12-28T16:24:21Z",
+        "lastSuccessfulUpdate": "2026-12-28T16:24:21Z",
+        "recordCount": 2144,
+        "newestRecallDate": "2026-12-26",
+        "current": true,
+        "qualityStatus": "current",
+        "coverageComplete": true,
         "coverageMethod": "official-fda-multi-surface-union-v1",
         "surfaces": {
           "annualAnnouncements": {
-            "success": false,
-            "checkedAt": "2026-12-28T06:14:19Z",
-            "recordCount": 293,
-            "newestRecallDate": "2026-12-16",
-            "error": {
-              "httpStatus": 401,
-              "httpReason": "Unauthorized",
-              "message": "Skip to main content Skip to FDA Search Skip to in this section menu --> An official website of the United States government U.S. Food and Drug Administration Search --> Search FDA Submit search <!-- end header .End container-fluid. T",
-              "paginationOffset": 0,
-              "apiKeySupplied": false
-            }
+            "success": true,
+            "checkedAt": "2026-12-28T16:24:21Z",
+            "recordCount": 311,
+            "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
-            "success": false,
-            "checkedAt": "2026-12-28T06:14:19Z",
-            "recordCount": 0,
-            "newestRecallDate": "",
-            "error": {
-              "type": "HTTPError",
-              "message": "HTTP Error 401: Unauthorized"
-            }
+            "success": true,
+            "checkedAt": "2026-12-28T16:24:21Z",
+            "recordCount": 9,
+            "newestRecallDate": "2026-12-26"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-28T06:14:19Z",
+            "checkedAt": "2026-12-28T16:24:21Z",
             "recordCount": 2704,
             "newestRecallDate": "2026-11-27"
           }
@@ -62,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-28T06:14:19Z",
-        "retrievedAt": "2026-12-28T06:14:19Z",
-        "lastSuccessfulUpdate": "2026-12-28T06:14:19Z",
+        "checkedAt": "2026-12-28T16:24:21Z",
+        "retrievedAt": "2026-12-28T16:24:21Z",
+        "lastSuccessfulUpdate": "2026-12-28T16:24:21Z",
         "newestRecallDate": "2026-12-24",
         "recordCount": 2040,
         "error": null,
@@ -75,16 +64,85 @@
       }
     },
     "recordCountByAgency": {
-      "FDA": 2135,
+      "FDA": 2144,
       "USDA": 1251
     },
-    "recordsWithIdentifierCandidates": 940,
-    "warnings": [
-      "FDA refresh failed; retained 2137 last-known records",
-      "FDA coverage is degraded: unavailable source surface(s): annualAnnouncements, publicAlerts"
-    ]
+    "recordsWithIdentifierCandidates": 37,
+    "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-571de354e895ef16",
+      "sourceRecordId": "PUBLIC-571de354e895ef16",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-26",
+        "ageDaysAtRefresh": 2,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Select therapeutic nutrition products in 8-fluid-ounce cartons",
+      "recallingFirm": "Abbott",
+      "productDescription": "Select therapeutic nutrition products in 8-fluid-ounce cartons",
+      "brandNames": [
+        "Abbott"
+      ],
+      "productNames": [
+        "Select therapeutic nutrition products in 8-fluid-ounce cartons"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Due to the potential of spoilage",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-26",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-26",
+        "brand": "Abbott",
+        "product": "Select therapeutic nutrition products in 8-fluid-ounce cartons",
+        "productType": "Food & Beverages",
+        "reason": "Due to the potential of spoilage",
+        "company": "Abbott",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional"
+      },
+      "searchText": "abbott abbott select therapeutic nutrition products in 8-fluid-ounce cartons due to the potential of spoilage",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-571de354e895ef16",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "id": "USDA-030-2026",
       "sourceRecordId": "030-2026",
@@ -190,6 +248,222 @@
       "searchText": "woodridge 31 copacking company llc, home run inn pizza recalls frozen sausage and pepperoni pizza product due to possible foreign matter contamination ['\u2022 31-oz. cardboard box packages containing \u201cchicago\u2019s home run inn premium pizzeria sausage &amp; uncured pepperoni classic pizza\u201d with upc \u201c0-31205-05100-9,\u201d lot code \u201c1abb,\u201d best by date \u201cmay 05 2027,\u201d and all time stamps printed on the side of the packagi'] washington, dec. 24, 2026 \u2013 woodridge 31 copacking company llc, doing business as home run inn pizza, a woodridge, ill., establishment, is recalling approximately 55,103 pounds of a&nbsp;frozen, not ready-to-eat (nrte) sausage and pepperoni pizza product that may be contaminated with foreign material, specifically orange plastic, the u.s. department of agriculture\u2019s food safety and inspection service (fsis) announced today.&nbsp; the frozen nrte sausage and pepperoni pizza&nbsp;item was produced on october 7, 2026.&nbsp;the following product is subject to recall [ view labels ]: 31-oz. cardboard box packages containing \u201cchicago\u2019s home run inn premium pizzeria sausage &amp; uncured pepperoni classic pizza\u201d with upc \u201c0-31205-05100-9,\u201d lot code \u201c1abb,\u201d best by date \u201cmay 05 2027,\u201d and all time stamps printed on the side of the packaging. the product subject to recall bears establishment number \u201cest. 18498-a\u201d inside the usda mark of inspection on the front of the box. this item was shipped to retail locations in colorado, illinois, minnesota, north carolina, and south carolina. the problem was discovered when the establishment notified fsis that they received three consumer complaints reporting orange plastic embedded in the pizza product. there have been no confirmed reports of injury due to consumption of these products.&nbsp;anyone concerned about an injury should contact a healthcare provider.&nbsp;&nbsp; fsis is concerned that some product may be in consumers\u2019 freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. fsis routinely conducts recall effectiveness checks to verify recalling firms notify their &nbsp; customers of the recall and that steps are taken to make certain that the product is no longer available to consumers. when available, the retail distribution list(s) will be posted on the fsis website at&nbsp; www.fsis.usda.gov/recalls . consumers with questions about the recall can contact the home run inn pizza quality team at&nbsp; compliance@homeruninn.com . members of the media with questions about the recall can contact the home run inn pizza sales and marketing team at&nbsp; info@homeruninn.com .&nbsp; consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ .&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ['woodridge 31 copacking company llc']"
     },
     {
+      "id": "FDA-PUBLIC-8fe10012fbc6aa66",
+      "sourceRecordId": "PUBLIC-8fe10012fbc6aa66",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-24",
+        "ageDaysAtRefresh": 4,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chunky Pear and Apple Sauce & Tomato relish",
+      "recallingFirm": "Ballerina Farm",
+      "productDescription": "Chunky Pear and Apple Sauce & Tomato relish",
+      "brandNames": [
+        "Ballerina Farm"
+      ],
+      "productNames": [
+        "Chunky Pear and Apple Sauce & Tomato relish"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Potential for Clostridium botulinum contamination",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-24",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-24",
+        "brand": "Ballerina Farm",
+        "product": "Chunky Pear and Apple Sauce & Tomato relish",
+        "productType": "Food & Beverages, Foodborne Illness",
+        "reason": "Potential for Clostridium botulinum contamination",
+        "company": "Ballerina Farm",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible"
+      },
+      "searchText": "ballerina farm ballerina farm chunky pear and apple sauce & tomato relish potential for clostridium botulinum contamination",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-8fe10012fbc6aa66",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-22db4d20258acd10",
+      "sourceRecordId": "PUBLIC-22db4d20258acd10",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-23",
+        "ageDaysAtRefresh": 5,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chocolate Hazelnut Filled Croissants",
+      "recallingFirm": "Cub Foods",
+      "productDescription": "Chocolate Hazelnut Filled Croissants",
+      "brandNames": [
+        "Cub"
+      ],
+      "productNames": [
+        "Chocolate Hazelnut Filled Croissants"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared hazelnut",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-23",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-23",
+        "brand": "Cub",
+        "product": "Chocolate Hazelnut Filled Croissants",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared hazelnut",
+        "company": "Cub Foods",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
+      },
+      "searchText": "cub foods cub chocolate hazelnut filled croissants undeclared hazelnut",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-22db4d20258acd10",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-2058241342bb9bf3",
+      "sourceRecordId": "PUBLIC-2058241342bb9bf3",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-23",
+        "ageDaysAtRefresh": 5,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chicken Eats frozen raw cat food",
+      "recallingFirm": "Like A Lion LLC dba RAWR",
+      "productDescription": "Chicken Eats frozen raw cat food",
+      "brandNames": [
+        "RAWR"
+      ],
+      "productNames": [
+        "Chicken Eats frozen raw cat food"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Salmonella contamination",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-23",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-23",
+        "brand": "RAWR",
+        "product": "Chicken Eats frozen raw cat food",
+        "productType": "Food & Beverages, Foodborne Illness",
+        "reason": "Salmonella contamination",
+        "company": "Like A Lion LLC dba RAWR",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk"
+      },
+      "searchText": "like a lion llc dba rawr rawr chicken eats frozen raw cat food salmonella contamination",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-2058241342bb9bf3",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
       "id": "USDA-PHA-12222026-01",
       "sourceRecordId": "PHA-12222026-01",
       "agency": "USDA",
@@ -282,6 +556,294 @@
         "field_has_spanish": "False"
       },
       "searchText": "fsis issues public health alert for bean, rice &amp; cheese burrito product that may contain turkey breakfast burrito filling and an undeclared allergen ['\u2022 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a.'] washington, dec. 22, 2026 \u2013 the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for a bean, rice &amp; cheese burrito product due to misbranding and an undeclared allergen. the product labeled as \u201cbean, rice &amp; cheese burritos\u201d may actually contain a turkey and spinach breakfast burrito that contains egg, a known allergen, which is not declared on the product label. &nbsp;fsis is issuing this public health alert to ensure that consumers with allergies to egg products are aware that this product should not be consumed.&nbsp;a recall was not requested because the products are no longer available for purchase. the impacted products were produced on aug. 24, 2026. the following product is subject to the public health alert [ view labels ]: 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a. these items were shipped to retail locations nationwide. the problem was discovered after a consumer identified a turkey &amp; spinach breakfast burrito in a package labeled as \"trader joe\u2019s&nbsp;bean, rice &amp; cheese burritos\". the consumer reported the issue to the company, and the company notified fsis.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products. anyone concerned about a reaction should contact a health care provider.&nbsp; fsis is concerned that some products may be in consumers\u2019 freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. media and consumers with questions regarding the public health alert can contact ron borchard, vice president &amp; chief sales officer, cedarlane foods, at 925-872-2286 or rborchard@cedarlanefoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['\\n company contact\\n \\n cedarlane foods\\n ron borchard\\n 925-872-2286\\n rborchard@cedarlanefoods.com\\n \\n\\n']"
+    },
+    {
+      "id": "FDA-PUBLIC-028039efae3792ad",
+      "sourceRecordId": "PUBLIC-028039efae3792ad",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-22",
+        "ageDaysAtRefresh": 6,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Little Gems Salad Kit, Champagne",
+      "recallingFirm": "Church Brothers Farms",
+      "productDescription": "Little Gems Salad Kit, Champagne",
+      "brandNames": [
+        "Church Brothers Farms"
+      ],
+      "productNames": [
+        "Little Gems Salad Kit, Champagne"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared Allergen \u2013eggs",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-22",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-22",
+        "brand": "Church Brothers Farms",
+        "product": "Little Gems Salad Kit, Champagne",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared Allergen \u2013eggs",
+        "company": "Church Brothers Farms",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+      },
+      "searchText": "church brothers farms church brothers farms little gems salad kit, champagne undeclared allergen \u2013eggs",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-028039efae3792ad",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-520cf649834486a8",
+      "sourceRecordId": "PUBLIC-520cf649834486a8",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-22",
+        "ageDaysAtRefresh": 6,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "recallingFirm": "California Snax",
+      "productDescription": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+      "brandNames": [
+        "California Snax"
+      ],
+      "productNames": [
+        "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared sesame allergen",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-22",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-22",
+        "brand": "California Snax",
+        "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared sesame allergen",
+        "company": "California Snax",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
+      },
+      "searchText": "california snax california snax organic hummus, organic kalamata olive hummus, organic cilantro jalapeno hummus undeclared sesame allergen",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-520cf649834486a8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-feec40bb3c07a887",
+      "sourceRecordId": "PUBLIC-feec40bb3c07a887",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-21",
+        "ageDaysAtRefresh": 7,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chocolate Lentils",
+      "recallingFirm": "Klein\u2019s Naturals",
+      "productDescription": "Chocolate Lentils",
+      "brandNames": [
+        "Klein\u2019s"
+      ],
+      "productNames": [
+        "Chocolate Lentils"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Contains undeclared milk",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-21",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-21",
+        "brand": "Klein\u2019s",
+        "product": "Chocolate Lentils",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Contains undeclared milk",
+        "company": "Klein\u2019s Naturals",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
+      },
+      "searchText": "klein\u2019s naturals klein\u2019s chocolate lentils contains undeclared milk",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-feec40bb3c07a887",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-2e4e89f791ea29e3",
+      "sourceRecordId": "PUBLIC-2e4e89f791ea29e3",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-19",
+        "ageDaysAtRefresh": 9,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Baby Spring Mix",
+      "recallingFirm": "Organicgirl",
+      "productDescription": "Baby Spring Mix",
+      "brandNames": [
+        "organicgirl"
+      ],
+      "productNames": [
+        "Baby Spring Mix"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Potential contamination with Listeria monocytogenes.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-19",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-19",
+        "brand": "organicgirl",
+        "product": "Baby Spring Mix",
+        "productType": "Food & Beverages",
+        "reason": "Potential contamination with Listeria monocytogenes.",
+        "company": "Organicgirl",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+      },
+      "searchText": "organicgirl organicgirl baby spring mix potential contamination with listeria monocytogenes.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-2e4e89f791ea29e3",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
     },
     {
       "id": "USDA-PHA-12182026-001",
@@ -387,6 +949,78 @@
       "searchText": "fsis issues public health alert for ready-to-eat meatloaf products due to misbranding and undeclared allergens ['16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of\\xa011/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027.'] washington, dec. 18, 2026 \u2013 &nbsp;the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for ready-to-eat (rte)&nbsp;meatloaf products due to misbranding and an undeclared allergen. the product was manufactured with an ingredient that contains soy, a known allergen, which is not declared on the product label.&nbsp;a recall was not requested because the products are no longer available for purchase. the rte meatloaf products&nbsp;were produced on various dates between oct. 6, 2026, and dec. 14, 2026. the following products are subject to the public health alert [ view labels ]:&nbsp; 16-oz. sealed trays of refrigerated \u201ctrader joe\u2019s traditional meatloaf in a classic tomato sauce\u201d with \u201cuse by\u201d dates of&nbsp;11/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027. the products bear establishment number \u201cest. 46046\u201d inside the usda mark of inspection. these items were shipped to retail locations in arkansas, arizona, colorado, kansas, louisiana, new mexico, oklahoma, and texas.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; the problem was discovered during in-plant verification activities.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products.&nbsp;anyone concerned about a reaction should contact a healthcare provider.&nbsp;&nbsp; fsis is concerned that some product may be in consumers\u2019 refrigerators or freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. consumers and members of the media with questions about the public health alert can contact santosh kumar chenna, director of quality at: 719-286-7062 ext:105&nbsp;or&nbsp; schenna@rothfoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['roth premium foods, llc']"
     },
     {
+      "id": "FDA-PUBLIC-3e23b0148e11f363",
+      "sourceRecordId": "PUBLIC-3e23b0148e11f363",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-18",
+        "ageDaysAtRefresh": 10,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+      "recallingFirm": "GoMacro",
+      "productDescription": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+      "brandNames": [
+        "GoMacro"
+      ],
+      "productNames": [
+        "Cherries + Berries MacroBar & Breakfast Variety Pack"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-18",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-18",
+        "brand": "GoMacro",
+        "product": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+        "productType": "Food & Beverages",
+        "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+        "company": "GoMacro",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
+      },
+      "searchText": "gomacro gomacro cherries + berries macrobar & breakfast variety pack may contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-3e23b0148e11f363",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
       "id": "FDA-ANN-f50dc882c4bb90cf",
       "sourceRecordId": "ANN-f50dc882c4bb90cf",
       "agency": "FDA",
@@ -400,7 +1034,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 11,
+        "ageDaysAtRefresh": 12,
         "isRecent": true
       },
       "classification": "unknown",
@@ -469,7 +1103,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 11,
+        "ageDaysAtRefresh": 12,
         "isRecent": true
       },
       "classification": "unknown",
@@ -538,7 +1172,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 11,
+        "ageDaysAtRefresh": 12,
         "isRecent": true
       },
       "classification": "unknown",
@@ -607,7 +1241,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-16",
-        "ageDaysAtRefresh": 11,
+        "ageDaysAtRefresh": 12,
         "isRecent": true
       },
       "classification": "unknown",
@@ -657,6 +1291,11 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-f16298c4b9e94799",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-188d0f2451896ce7",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk"
         }
       ],
       "sourceSurfaces": [
@@ -677,7 +1316,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-14",
-        "ageDaysAtRefresh": 13,
+        "ageDaysAtRefresh": 14,
         "isRecent": true
       },
       "classification": "unknown",
@@ -746,7 +1385,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-11",
-        "ageDaysAtRefresh": 16,
+        "ageDaysAtRefresh": 17,
         "isRecent": true
       },
       "classification": "unknown",
@@ -815,7 +1454,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-11",
-        "ageDaysAtRefresh": 16,
+        "ageDaysAtRefresh": 17,
         "isRecent": true
       },
       "classification": "unknown",
@@ -886,7 +1525,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-11",
-        "ageDaysAtRefresh": 16,
+        "ageDaysAtRefresh": 17,
         "isRecent": true
       },
       "classification": "unknown",
@@ -957,7 +1596,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-10",
-        "ageDaysAtRefresh": 17,
+        "ageDaysAtRefresh": 18,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1031,7 +1670,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-10",
-        "ageDaysAtRefresh": 17,
+        "ageDaysAtRefresh": 18,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1099,7 +1738,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-08",
-        "ageDaysAtRefresh": 19,
+        "ageDaysAtRefresh": 20,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1168,7 +1807,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-07",
-        "ageDaysAtRefresh": 20,
+        "ageDaysAtRefresh": 21,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1237,7 +1876,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-07",
-        "ageDaysAtRefresh": 20,
+        "ageDaysAtRefresh": 21,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1306,7 +1945,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-05",
-        "ageDaysAtRefresh": 22,
+        "ageDaysAtRefresh": 23,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1478,7 +2117,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-04",
-        "ageDaysAtRefresh": 23,
+        "ageDaysAtRefresh": 24,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1547,7 +2186,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-03",
-        "ageDaysAtRefresh": 24,
+        "ageDaysAtRefresh": 25,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1719,7 +2358,7 @@
       },
       "timeline": {
         "recallDate": "2026-12-01",
-        "ageDaysAtRefresh": 26,
+        "ageDaysAtRefresh": 27,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1790,7 +2429,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-30",
-        "ageDaysAtRefresh": 27,
+        "ageDaysAtRefresh": 28,
         "isRecent": true
       },
       "classification": "unknown",
@@ -1952,7 +2591,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-27",
-        "ageDaysAtRefresh": 30,
+        "ageDaysAtRefresh": 31,
         "isRecent": true
       },
       "classification": "unknown",
@@ -2021,7 +2660,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-27",
-        "ageDaysAtRefresh": 30,
+        "ageDaysAtRefresh": 31,
         "isRecent": true
       },
       "classification": "unknown",
@@ -2090,7 +2729,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-27",
-        "ageDaysAtRefresh": 30,
+        "ageDaysAtRefresh": 31,
         "isRecent": true
       },
       "classification": "unknown",
@@ -2139,6 +2778,11 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-552257a9930bd107",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/laubs-feeding-cubing-inc-expands-recall-grade-mini-hay-cubes-and-mini-3-way-mix-hay-cubes-because"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-48691da33c59bfb1",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/laubs-feeding-cubing-inc-voluntary-recalls-grade-mini-hay-cubes-because-potential-clostridium"
         }
       ],
       "sourceSurfaces": [
@@ -2159,7 +2803,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-27",
-        "ageDaysAtRefresh": 30,
+        "ageDaysAtRefresh": 31,
         "isRecent": true
       },
       "classification": "unknown",
@@ -2655,7 +3299,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-24",
-        "ageDaysAtRefresh": 33,
+        "ageDaysAtRefresh": 34,
         "isRecent": true
       },
       "classification": "unknown",
@@ -2724,7 +3368,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-24",
-        "ageDaysAtRefresh": 33,
+        "ageDaysAtRefresh": 34,
         "isRecent": true
       },
       "classification": "unknown",
@@ -2793,7 +3437,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-24",
-        "ageDaysAtRefresh": 33,
+        "ageDaysAtRefresh": 34,
         "isRecent": true
       },
       "classification": "unknown",
@@ -2862,7 +3506,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-23",
-        "ageDaysAtRefresh": 34,
+        "ageDaysAtRefresh": 35,
         "isRecent": true
       },
       "classification": "unknown",
@@ -2931,7 +3575,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-23",
-        "ageDaysAtRefresh": 34,
+        "ageDaysAtRefresh": 35,
         "isRecent": true
       },
       "classification": "unknown",
@@ -3109,7 +3753,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-20",
-        "ageDaysAtRefresh": 37,
+        "ageDaysAtRefresh": 38,
         "isRecent": true
       },
       "classification": "unknown",
@@ -3178,7 +3822,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-20",
-        "ageDaysAtRefresh": 37,
+        "ageDaysAtRefresh": 38,
         "isRecent": true
       },
       "classification": "unknown",
@@ -3247,7 +3891,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-20",
-        "ageDaysAtRefresh": 37,
+        "ageDaysAtRefresh": 38,
         "isRecent": true
       },
       "classification": "unknown",
@@ -3316,7 +3960,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-20",
-        "ageDaysAtRefresh": 37,
+        "ageDaysAtRefresh": 38,
         "isRecent": true
       },
       "classification": "unknown",
@@ -3572,7 +4216,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-19",
-        "ageDaysAtRefresh": 38,
+        "ageDaysAtRefresh": 39,
         "isRecent": true
       },
       "classification": "unknown",
@@ -3641,7 +4285,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-19",
-        "ageDaysAtRefresh": 38,
+        "ageDaysAtRefresh": 39,
         "isRecent": true
       },
       "classification": "unknown",
@@ -3803,7 +4447,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-18",
-        "ageDaysAtRefresh": 39,
+        "ageDaysAtRefresh": 40,
         "isRecent": true
       },
       "classification": "unknown",
@@ -3852,6 +4496,11 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-c87ab1899d143610",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-a58372f212b1f3f2",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible"
         }
       ],
       "sourceSurfaces": [
@@ -3872,7 +4521,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-18",
-        "ageDaysAtRefresh": 39,
+        "ageDaysAtRefresh": 40,
         "isRecent": true
       },
       "classification": "unknown",
@@ -4030,7 +4679,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-17",
-        "ageDaysAtRefresh": 40,
+        "ageDaysAtRefresh": 41,
         "isRecent": true
       },
       "classification": "unknown",
@@ -4099,7 +4748,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-17",
-        "ageDaysAtRefresh": 40,
+        "ageDaysAtRefresh": 41,
         "isRecent": true
       },
       "classification": "unknown",
@@ -4810,7 +5459,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-13",
-        "ageDaysAtRefresh": 44,
+        "ageDaysAtRefresh": 45,
         "isRecent": true
       },
       "classification": "unknown",
@@ -4879,7 +5528,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-13",
-        "ageDaysAtRefresh": 44,
+        "ageDaysAtRefresh": 45,
         "isRecent": true
       },
       "classification": "unknown",
@@ -5034,7 +5683,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-12",
-        "ageDaysAtRefresh": 45,
+        "ageDaysAtRefresh": 46,
         "isRecent": true
       },
       "classification": "unknown",
@@ -5103,7 +5752,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-12",
-        "ageDaysAtRefresh": 45,
+        "ageDaysAtRefresh": 46,
         "isRecent": true
       },
       "classification": "unknown",
@@ -5527,11 +6176,11 @@
       "sourceRecordId": "H-0306-2027",
       "agency": "FDA",
       "type": "recall",
-      "status": "ongoing",
+      "status": "current",
       "lifecycle": {
         "state": "active",
         "isActionable": true,
-        "sourceStatus": "Ongoing",
+        "sourceStatus": "active",
         "terminationDate": ""
       },
       "timeline": {
@@ -5543,9 +6192,12 @@
       "title": "LARBI INC HERB TO BODY \u2014 Herb to Body Yellow Dock Root C/S, 4 oz.",
       "recallingFirm": "LARBI INC HERB TO BODY",
       "productDescription": "Herb to Body Yellow Dock Root C/S, 4 oz.",
-      "brandNames": [],
+      "brandNames": [
+        "Herb to Body"
+      ],
       "productNames": [
-        "Herb to Body Yellow Dock Root C/S, 4 oz."
+        "Herb to Body Yellow Dock Root C/S, 4 oz.",
+        "Yellow Dock Root C/S"
       ],
       "upcs": [],
       "gtins": [],
@@ -5560,7 +6212,7 @@
       "reason": "contaminated with Salmonella",
       "distribution": "Nationwide",
       "recallDate": "2026-11-10",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "medium",
@@ -5603,10 +6255,16 @@
           "surface": "enforcement",
           "sourceRecordId": "H-0306-2027",
           "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-376ff5ab031025ad",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk"
         }
       ],
       "sourceSurfaces": [
-        "enforcement"
+        "enforcement",
+        "annualAnnouncements"
       ]
     },
     {
@@ -5623,7 +6281,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-10",
-        "ageDaysAtRefresh": 47,
+        "ageDaysAtRefresh": 48,
         "isRecent": true
       },
       "classification": "unknown",
@@ -5674,6 +6332,11 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-a4744b4c82b3cc70",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-all-cheddar-cheese-products-because-possible-health-risk"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-d864d87c246f0ac1",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o26h11-and"
         }
       ],
       "sourceSurfaces": [
@@ -5787,7 +6450,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-09",
-        "ageDaysAtRefresh": 48,
+        "ageDaysAtRefresh": 49,
         "isRecent": true
       },
       "classification": "unknown",
@@ -6513,7 +7176,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-03",
-        "ageDaysAtRefresh": 54,
+        "ageDaysAtRefresh": 55,
         "isRecent": true
       },
       "classification": "unknown",
@@ -6763,7 +7426,7 @@
       },
       "timeline": {
         "recallDate": "2026-11-02",
-        "ageDaysAtRefresh": 55,
+        "ageDaysAtRefresh": 56,
         "isRecent": true
       },
       "classification": "unknown",
@@ -7921,7 +8584,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-30",
-        "ageDaysAtRefresh": 58,
+        "ageDaysAtRefresh": 59,
         "isRecent": true
       },
       "classification": "unknown",
@@ -7990,7 +8653,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-29",
-        "ageDaysAtRefresh": 59,
+        "ageDaysAtRefresh": 60,
         "isRecent": true
       },
       "classification": "unknown",
@@ -8851,7 +9514,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-27",
-        "ageDaysAtRefresh": 61,
+        "ageDaysAtRefresh": 62,
         "isRecent": true
       },
       "classification": "unknown",
@@ -8920,7 +9583,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-27",
-        "ageDaysAtRefresh": 61,
+        "ageDaysAtRefresh": 62,
         "isRecent": true
       },
       "classification": "unknown",
@@ -9275,7 +9938,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-24",
-        "ageDaysAtRefresh": 64,
+        "ageDaysAtRefresh": 65,
         "isRecent": true
       },
       "classification": "unknown",
@@ -9797,7 +10460,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-22",
-        "ageDaysAtRefresh": 66,
+        "ageDaysAtRefresh": 67,
         "isRecent": true
       },
       "classification": "unknown",
@@ -9868,7 +10531,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-22",
-        "ageDaysAtRefresh": 66,
+        "ageDaysAtRefresh": 67,
         "isRecent": true
       },
       "classification": "unknown",
@@ -10125,7 +10788,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-21",
-        "ageDaysAtRefresh": 67,
+        "ageDaysAtRefresh": 68,
         "isRecent": true
       },
       "classification": "unknown",
@@ -10386,7 +11049,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-17",
-        "ageDaysAtRefresh": 71,
+        "ageDaysAtRefresh": 72,
         "isRecent": true
       },
       "classification": "unknown",
@@ -10548,7 +11211,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-16",
-        "ageDaysAtRefresh": 72,
+        "ageDaysAtRefresh": 73,
         "isRecent": true
       },
       "classification": "unknown",
@@ -10887,7 +11550,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-14",
-        "ageDaysAtRefresh": 74,
+        "ageDaysAtRefresh": 75,
         "isRecent": true
       },
       "classification": "unknown",
@@ -10958,7 +11621,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-14",
-        "ageDaysAtRefresh": 74,
+        "ageDaysAtRefresh": 75,
         "isRecent": true
       },
       "classification": "unknown",
@@ -11010,6 +11673,11 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-ea9963a33edf6fdb",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/pan-pepin-inc-emite-alerta-por-alergenos-en-el-producto-parabien-al-grano-debido-la-presencia-de"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-6c695541c93c2f22",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/pan-pepin-inc-issues-allergy-alert-para-bien-al-grano-due-undeclared-sesame"
         }
       ],
       "sourceSurfaces": [
@@ -11766,7 +12434,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-09",
-        "ageDaysAtRefresh": 79,
+        "ageDaysAtRefresh": 80,
         "isRecent": true
       },
       "classification": "unknown",
@@ -11835,7 +12503,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-09",
-        "ageDaysAtRefresh": 79,
+        "ageDaysAtRefresh": 80,
         "isRecent": true
       },
       "classification": "unknown",
@@ -11904,7 +12572,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-08",
-        "ageDaysAtRefresh": 80,
+        "ageDaysAtRefresh": 81,
         "isRecent": true
       },
       "classification": "unknown",
@@ -12439,7 +13107,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-07",
-        "ageDaysAtRefresh": 81,
+        "ageDaysAtRefresh": 82,
         "isRecent": true
       },
       "classification": "unknown",
@@ -12508,7 +13176,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-07",
-        "ageDaysAtRefresh": 81,
+        "ageDaysAtRefresh": 82,
         "isRecent": true
       },
       "classification": "unknown",
@@ -12580,7 +13248,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-07",
-        "ageDaysAtRefresh": 81,
+        "ageDaysAtRefresh": 82,
         "isRecent": true
       },
       "classification": "unknown",
@@ -12825,11 +13493,11 @@
       "sourceRecordId": "H-0191-2027",
       "agency": "FDA",
       "type": "recall",
-      "status": "ongoing",
+      "status": "current",
       "lifecycle": {
         "state": "active",
         "isActionable": true,
-        "sourceStatus": "Ongoing",
+        "sourceStatus": "active",
         "terminationDate": ""
       },
       "timeline": {
@@ -12841,9 +13509,12 @@
       "title": "Krasnyi Oktyabr Inc \u2014 Starfish Seafood Cold Smoked Trio Salmon Halibut Trout",
       "recallingFirm": "Krasnyi Oktyabr Inc",
       "productDescription": "Starfish Seafood Cold Smoked Trio Salmon Halibut Trout",
-      "brandNames": [],
+      "brandNames": [
+        "Starfish Seafood"
+      ],
       "productNames": [
-        "Starfish Seafood Cold Smoked Trio Salmon Halibut Trout"
+        "Starfish Seafood Cold Smoked Trio Salmon Halibut Trout",
+        "Cold Smoked Salmon, Halibut, and Trout"
       ],
       "upcs": [
         "4751048940341"
@@ -12858,7 +13529,7 @@
       "reason": "Contaminated with Listeria monocytogenes",
       "distribution": "NY, MA, SC, FL, GA, NV, NJ, OH, NC, SC, OH",
       "recallDate": "2026-10-06",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/krasnyi-oktyabr-inc-recalls-starfish-seafood-trio-because-possible-health-risk",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "high",
@@ -12902,10 +13573,16 @@
           "surface": "enforcement",
           "sourceRecordId": "H-0191-2027",
           "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-4d1ec5606ded176d",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/krasnyi-oktyabr-inc-recalls-starfish-seafood-trio-because-possible-health-risk"
         }
       ],
       "sourceSurfaces": [
-        "enforcement"
+        "enforcement",
+        "annualAnnouncements"
       ]
     },
     {
@@ -13016,7 +13693,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-06",
-        "ageDaysAtRefresh": 82,
+        "ageDaysAtRefresh": 83,
         "isRecent": true
       },
       "classification": "unknown",
@@ -13085,7 +13762,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-05",
-        "ageDaysAtRefresh": 83,
+        "ageDaysAtRefresh": 84,
         "isRecent": true
       },
       "classification": "unknown",
@@ -13158,7 +13835,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-03",
-        "ageDaysAtRefresh": 85,
+        "ageDaysAtRefresh": 86,
         "isRecent": true
       },
       "classification": "unknown",
@@ -13695,7 +14372,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-02",
-        "ageDaysAtRefresh": 86,
+        "ageDaysAtRefresh": 87,
         "isRecent": true
       },
       "classification": "unknown",
@@ -13746,6 +14423,11 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-d0497ad28ba3930f",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recalls-include-additional-lots-great-value-frozen-organic"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-c2209a8780bbfebd",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recall-include-one-lot-great-value-frozen-organic-triple"
         }
       ],
       "sourceSurfaces": [
@@ -13766,7 +14448,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-02",
-        "ageDaysAtRefresh": 86,
+        "ageDaysAtRefresh": 87,
         "isRecent": true
       },
       "classification": "unknown",
@@ -13835,7 +14517,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-02",
-        "ageDaysAtRefresh": 86,
+        "ageDaysAtRefresh": 87,
         "isRecent": true
       },
       "classification": "unknown",
@@ -13904,7 +14586,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-02",
-        "ageDaysAtRefresh": 86,
+        "ageDaysAtRefresh": 87,
         "isRecent": true
       },
       "classification": "unknown",
@@ -14453,7 +15135,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-01",
-        "ageDaysAtRefresh": 87,
+        "ageDaysAtRefresh": 88,
         "isRecent": true
       },
       "classification": "unknown",
@@ -14522,7 +15204,7 @@
       },
       "timeline": {
         "recallDate": "2026-10-01",
-        "ageDaysAtRefresh": 87,
+        "ageDaysAtRefresh": 88,
         "isRecent": true
       },
       "classification": "unknown",
@@ -14776,7 +15458,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-29",
-        "ageDaysAtRefresh": 89,
+        "ageDaysAtRefresh": 90,
         "isRecent": true
       },
       "classification": "unknown",
@@ -14935,7 +15617,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-26",
-        "ageDaysAtRefresh": 92,
+        "ageDaysAtRefresh": 93,
         "isRecent": true
       },
       "classification": "unknown",
@@ -16221,7 +16903,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-24",
-        "ageDaysAtRefresh": 94,
+        "ageDaysAtRefresh": 95,
         "isRecent": true
       },
       "classification": "unknown",
@@ -16290,7 +16972,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-24",
-        "ageDaysAtRefresh": 94,
+        "ageDaysAtRefresh": 95,
         "isRecent": true
       },
       "classification": "unknown",
@@ -16452,7 +17134,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-23",
-        "ageDaysAtRefresh": 95,
+        "ageDaysAtRefresh": 96,
         "isRecent": true
       },
       "classification": "unknown",
@@ -16740,7 +17422,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-22",
-        "ageDaysAtRefresh": 96,
+        "ageDaysAtRefresh": 97,
         "isRecent": true
       },
       "classification": "unknown",
@@ -16988,7 +17670,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-21",
-        "ageDaysAtRefresh": 97,
+        "ageDaysAtRefresh": 98,
         "isRecent": true
       },
       "classification": "unknown",
@@ -17059,7 +17741,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-21",
-        "ageDaysAtRefresh": 97,
+        "ageDaysAtRefresh": 98,
         "isRecent": true
       },
       "classification": "unknown",
@@ -17128,7 +17810,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-21",
-        "ageDaysAtRefresh": 97,
+        "ageDaysAtRefresh": 98,
         "isRecent": true
       },
       "classification": "unknown",
@@ -17379,7 +18061,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-18",
-        "ageDaysAtRefresh": 100,
+        "ageDaysAtRefresh": 101,
         "isRecent": true
       },
       "classification": "unknown",
@@ -17449,7 +18131,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-18",
-        "ageDaysAtRefresh": 100,
+        "ageDaysAtRefresh": 101,
         "isRecent": true
       },
       "classification": "unknown",
@@ -17969,7 +18651,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-15",
-        "ageDaysAtRefresh": 103,
+        "ageDaysAtRefresh": 104,
         "isRecent": true
       },
       "classification": "unknown",
@@ -18040,7 +18722,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-15",
-        "ageDaysAtRefresh": 103,
+        "ageDaysAtRefresh": 104,
         "isRecent": true
       },
       "classification": "unknown",
@@ -18109,7 +18791,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-15",
-        "ageDaysAtRefresh": 103,
+        "ageDaysAtRefresh": 104,
         "isRecent": true
       },
       "classification": "unknown",
@@ -18178,7 +18860,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-15",
-        "ageDaysAtRefresh": 103,
+        "ageDaysAtRefresh": 104,
         "isRecent": true
       },
       "classification": "unknown",
@@ -18516,7 +19198,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-13",
-        "ageDaysAtRefresh": 105,
+        "ageDaysAtRefresh": 106,
         "isRecent": true
       },
       "classification": "unknown",
@@ -19157,7 +19839,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-11",
-        "ageDaysAtRefresh": 107,
+        "ageDaysAtRefresh": 108,
         "isRecent": true
       },
       "classification": "unknown",
@@ -19317,7 +19999,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-10",
-        "ageDaysAtRefresh": 108,
+        "ageDaysAtRefresh": 109,
         "isRecent": true
       },
       "classification": "unknown",
@@ -19928,7 +20610,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-08",
-        "ageDaysAtRefresh": 110,
+        "ageDaysAtRefresh": 111,
         "isRecent": true
       },
       "classification": "unknown",
@@ -19997,7 +20679,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-08",
-        "ageDaysAtRefresh": 110,
+        "ageDaysAtRefresh": 111,
         "isRecent": true
       },
       "classification": "unknown",
@@ -20066,7 +20748,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-08",
-        "ageDaysAtRefresh": 110,
+        "ageDaysAtRefresh": 111,
         "isRecent": true
       },
       "classification": "unknown",
@@ -20249,7 +20931,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-06",
-        "ageDaysAtRefresh": 112,
+        "ageDaysAtRefresh": 113,
         "isRecent": true
       },
       "classification": "unknown",
@@ -20868,7 +21550,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-04",
-        "ageDaysAtRefresh": 114,
+        "ageDaysAtRefresh": 115,
         "isRecent": true
       },
       "classification": "unknown",
@@ -20937,7 +21619,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-04",
-        "ageDaysAtRefresh": 114,
+        "ageDaysAtRefresh": 115,
         "isRecent": true
       },
       "classification": "unknown",
@@ -21185,7 +21867,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-03",
-        "ageDaysAtRefresh": 115,
+        "ageDaysAtRefresh": 116,
         "isRecent": true
       },
       "classification": "unknown",
@@ -21257,7 +21939,7 @@
       },
       "timeline": {
         "recallDate": "2026-09-03",
-        "ageDaysAtRefresh": 115,
+        "ageDaysAtRefresh": 116,
         "isRecent": true
       },
       "classification": "unknown",
@@ -21416,7 +22098,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-31",
-        "ageDaysAtRefresh": 118,
+        "ageDaysAtRefresh": 119,
         "isRecent": true
       },
       "classification": "unknown",
@@ -21489,7 +22171,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-31",
-        "ageDaysAtRefresh": 118,
+        "ageDaysAtRefresh": 119,
         "isRecent": true
       },
       "classification": "unknown",
@@ -21564,7 +22246,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-31",
-        "ageDaysAtRefresh": 118,
+        "ageDaysAtRefresh": 119,
         "isRecent": true
       },
       "classification": "unknown",
@@ -21729,7 +22411,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-29",
-        "ageDaysAtRefresh": 120,
+        "ageDaysAtRefresh": 121,
         "isRecent": true
       },
       "classification": "unknown",
@@ -21801,7 +22483,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-29",
-        "ageDaysAtRefresh": 120,
+        "ageDaysAtRefresh": 121,
         "isRecent": true
       },
       "classification": "unknown",
@@ -22057,7 +22739,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-28",
-        "ageDaysAtRefresh": 121,
+        "ageDaysAtRefresh": 122,
         "isRecent": true
       },
       "classification": "unknown",
@@ -22405,7 +23087,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-26",
-        "ageDaysAtRefresh": 123,
+        "ageDaysAtRefresh": 124,
         "isRecent": true
       },
       "classification": "unknown",
@@ -22474,7 +23156,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-26",
-        "ageDaysAtRefresh": 123,
+        "ageDaysAtRefresh": 124,
         "isRecent": true
       },
       "classification": "unknown",
@@ -22545,7 +23227,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-26",
-        "ageDaysAtRefresh": 123,
+        "ageDaysAtRefresh": 124,
         "isRecent": true
       },
       "classification": "unknown",
@@ -22793,7 +23475,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-25",
-        "ageDaysAtRefresh": 124,
+        "ageDaysAtRefresh": 125,
         "isRecent": true
       },
       "classification": "unknown",
@@ -22864,7 +23546,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-25",
-        "ageDaysAtRefresh": 124,
+        "ageDaysAtRefresh": 125,
         "isRecent": true
       },
       "classification": "unknown",
@@ -25680,7 +26362,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-24",
-        "ageDaysAtRefresh": 125,
+        "ageDaysAtRefresh": 126,
         "isRecent": true
       },
       "classification": "unknown",
@@ -25750,7 +26432,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-24",
-        "ageDaysAtRefresh": 125,
+        "ageDaysAtRefresh": 126,
         "isRecent": true
       },
       "classification": "unknown",
@@ -25819,7 +26501,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-24",
-        "ageDaysAtRefresh": 125,
+        "ageDaysAtRefresh": 126,
         "isRecent": true
       },
       "classification": "unknown",
@@ -26436,7 +27118,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-22",
-        "ageDaysAtRefresh": 127,
+        "ageDaysAtRefresh": 128,
         "isRecent": true
       },
       "classification": "unknown",
@@ -26506,7 +27188,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-21",
-        "ageDaysAtRefresh": 128,
+        "ageDaysAtRefresh": 129,
         "isRecent": true
       },
       "classification": "unknown",
@@ -26667,7 +27349,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-20",
-        "ageDaysAtRefresh": 129,
+        "ageDaysAtRefresh": 130,
         "isRecent": true
       },
       "classification": "unknown",
@@ -27017,7 +27699,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-19",
-        "ageDaysAtRefresh": 130,
+        "ageDaysAtRefresh": 131,
         "isRecent": true
       },
       "classification": "unknown",
@@ -27086,7 +27768,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-19",
-        "ageDaysAtRefresh": 130,
+        "ageDaysAtRefresh": 131,
         "isRecent": true
       },
       "classification": "unknown",
@@ -27155,7 +27837,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-19",
-        "ageDaysAtRefresh": 130,
+        "ageDaysAtRefresh": 131,
         "isRecent": true
       },
       "classification": "unknown",
@@ -27356,7 +28038,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-18",
-        "ageDaysAtRefresh": 131,
+        "ageDaysAtRefresh": 132,
         "isRecent": true
       },
       "classification": "unknown",
@@ -27805,7 +28487,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-17",
-        "ageDaysAtRefresh": 132,
+        "ageDaysAtRefresh": 133,
         "isRecent": true
       },
       "classification": "unknown",
@@ -27874,7 +28556,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-17",
-        "ageDaysAtRefresh": 132,
+        "ageDaysAtRefresh": 133,
         "isRecent": true
       },
       "classification": "unknown",
@@ -27943,7 +28625,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-17",
-        "ageDaysAtRefresh": 132,
+        "ageDaysAtRefresh": 133,
         "isRecent": true
       },
       "classification": "unknown",
@@ -28293,7 +28975,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-14",
-        "ageDaysAtRefresh": 135,
+        "ageDaysAtRefresh": 136,
         "isRecent": true
       },
       "classification": "unknown",
@@ -28362,7 +29044,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-14",
-        "ageDaysAtRefresh": 135,
+        "ageDaysAtRefresh": 136,
         "isRecent": true
       },
       "classification": "unknown",
@@ -28431,7 +29113,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-14",
-        "ageDaysAtRefresh": 135,
+        "ageDaysAtRefresh": 136,
         "isRecent": true
       },
       "classification": "unknown",
@@ -28634,7 +29316,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-13",
-        "ageDaysAtRefresh": 136,
+        "ageDaysAtRefresh": 137,
         "isRecent": true
       },
       "classification": "unknown",
@@ -28798,7 +29480,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-12",
-        "ageDaysAtRefresh": 137,
+        "ageDaysAtRefresh": 138,
         "isRecent": true
       },
       "classification": "unknown",
@@ -28869,7 +29551,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-12",
-        "ageDaysAtRefresh": 137,
+        "ageDaysAtRefresh": 138,
         "isRecent": true
       },
       "classification": "unknown",
@@ -28938,7 +29620,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-12",
-        "ageDaysAtRefresh": 137,
+        "ageDaysAtRefresh": 138,
         "isRecent": true
       },
       "classification": "unknown",
@@ -29294,7 +29976,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-11",
-        "ageDaysAtRefresh": 138,
+        "ageDaysAtRefresh": 139,
         "isRecent": true
       },
       "classification": "unknown",
@@ -29363,7 +30045,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-11",
-        "ageDaysAtRefresh": 138,
+        "ageDaysAtRefresh": 139,
         "isRecent": true
       },
       "classification": "unknown",
@@ -29708,7 +30390,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-09",
-        "ageDaysAtRefresh": 140,
+        "ageDaysAtRefresh": 141,
         "isRecent": true
       },
       "classification": "unknown",
@@ -32689,7 +33371,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-07",
-        "ageDaysAtRefresh": 142,
+        "ageDaysAtRefresh": 143,
         "isRecent": true
       },
       "classification": "unknown",
@@ -33120,7 +33802,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-06",
-        "ageDaysAtRefresh": 143,
+        "ageDaysAtRefresh": 144,
         "isRecent": true
       },
       "classification": "unknown",
@@ -33189,7 +33871,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-06",
-        "ageDaysAtRefresh": 143,
+        "ageDaysAtRefresh": 144,
         "isRecent": true
       },
       "classification": "unknown",
@@ -34420,7 +35102,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-05",
-        "ageDaysAtRefresh": 144,
+        "ageDaysAtRefresh": 145,
         "isRecent": true
       },
       "classification": "unknown",
@@ -34491,7 +35173,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-05",
-        "ageDaysAtRefresh": 144,
+        "ageDaysAtRefresh": 145,
         "isRecent": true
       },
       "classification": "unknown",
@@ -34651,7 +35333,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-04",
-        "ageDaysAtRefresh": 145,
+        "ageDaysAtRefresh": 146,
         "isRecent": true
       },
       "classification": "unknown",
@@ -34722,7 +35404,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-04",
-        "ageDaysAtRefresh": 145,
+        "ageDaysAtRefresh": 146,
         "isRecent": true
       },
       "classification": "unknown",
@@ -34882,7 +35564,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-03",
-        "ageDaysAtRefresh": 146,
+        "ageDaysAtRefresh": 147,
         "isRecent": true
       },
       "classification": "unknown",
@@ -34951,7 +35633,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-03",
-        "ageDaysAtRefresh": 146,
+        "ageDaysAtRefresh": 147,
         "isRecent": true
       },
       "classification": "unknown",
@@ -35020,7 +35702,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-03",
-        "ageDaysAtRefresh": 146,
+        "ageDaysAtRefresh": 147,
         "isRecent": true
       },
       "classification": "unknown",
@@ -35264,7 +35946,7 @@
       },
       "timeline": {
         "recallDate": "2026-08-01",
-        "ageDaysAtRefresh": 148,
+        "ageDaysAtRefresh": 149,
         "isRecent": true
       },
       "classification": "unknown",
@@ -35446,7 +36128,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-31",
-        "ageDaysAtRefresh": 149,
+        "ageDaysAtRefresh": 150,
         "isRecent": true
       },
       "classification": "unknown",
@@ -35501,6 +36183,11 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-9259fb0b4d1debf7",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-us-expands-recall-eridanous-shortbread-cookies-due-undeclared-wheat-soy-milk-egg-and-tree-nut"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-989e7b6b1eb31b56",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-us-recalls-eridanous-shortbread-cookies-chocolate-truffle-coating-apricot-filling-due"
         }
       ],
       "sourceSurfaces": [
@@ -35722,7 +36409,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-30",
-        "ageDaysAtRefresh": 150,
+        "ageDaysAtRefresh": 151,
         "isRecent": true
       },
       "classification": "unknown",
@@ -35795,7 +36482,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-30",
-        "ageDaysAtRefresh": 150,
+        "ageDaysAtRefresh": 151,
         "isRecent": true
       },
       "classification": "unknown",
@@ -36528,7 +37215,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-27",
-        "ageDaysAtRefresh": 153,
+        "ageDaysAtRefresh": 154,
         "isRecent": true
       },
       "classification": "unknown",
@@ -37151,7 +37838,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-24",
-        "ageDaysAtRefresh": 156,
+        "ageDaysAtRefresh": 157,
         "isRecent": true
       },
       "classification": "unknown",
@@ -37220,7 +37907,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-24",
-        "ageDaysAtRefresh": 156,
+        "ageDaysAtRefresh": 157,
         "isRecent": true
       },
       "classification": "unknown",
@@ -37918,7 +38605,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-22",
-        "ageDaysAtRefresh": 158,
+        "ageDaysAtRefresh": 159,
         "isRecent": true
       },
       "classification": "unknown",
@@ -37987,7 +38674,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-22",
-        "ageDaysAtRefresh": 158,
+        "ageDaysAtRefresh": 159,
         "isRecent": true
       },
       "classification": "unknown",
@@ -38057,7 +38744,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-21",
-        "ageDaysAtRefresh": 159,
+        "ageDaysAtRefresh": 160,
         "isRecent": true
       },
       "classification": "unknown",
@@ -38220,7 +38907,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-20",
-        "ageDaysAtRefresh": 160,
+        "ageDaysAtRefresh": 161,
         "isRecent": true
       },
       "classification": "unknown",
@@ -38379,7 +39066,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-19",
-        "ageDaysAtRefresh": 161,
+        "ageDaysAtRefresh": 162,
         "isRecent": true
       },
       "classification": "unknown",
@@ -38541,7 +39228,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-18",
-        "ageDaysAtRefresh": 162,
+        "ageDaysAtRefresh": 163,
         "isRecent": true
       },
       "classification": "unknown",
@@ -39733,7 +40420,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-17",
-        "ageDaysAtRefresh": 163,
+        "ageDaysAtRefresh": 164,
         "isRecent": true
       },
       "classification": "unknown",
@@ -39897,7 +40584,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-16",
-        "ageDaysAtRefresh": 164,
+        "ageDaysAtRefresh": 165,
         "isRecent": true
       },
       "classification": "unknown",
@@ -39947,6 +40634,11 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-3315032717048f71",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/khong-guan-corporation-issues-recall-glutinous-rice-balls-black-sesame-filling-due-undeclared"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-381d25018d1ebde4",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/khong-guan-corporation-issues-expanded-recall-glutinous-rice-balls-black-sesame-filling-include"
         }
       ],
       "sourceSurfaces": [
@@ -40972,7 +41664,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-07",
-        "ageDaysAtRefresh": 173,
+        "ageDaysAtRefresh": 174,
         "isRecent": true
       },
       "classification": "unknown",
@@ -41134,7 +41826,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-06",
-        "ageDaysAtRefresh": 174,
+        "ageDaysAtRefresh": 175,
         "isRecent": true
       },
       "classification": "unknown",
@@ -41569,7 +42261,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-02",
-        "ageDaysAtRefresh": 178,
+        "ageDaysAtRefresh": 179,
         "isRecent": true
       },
       "classification": "unknown",
@@ -41638,7 +42330,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-02",
-        "ageDaysAtRefresh": 178,
+        "ageDaysAtRefresh": 179,
         "isRecent": true
       },
       "classification": "unknown",
@@ -42076,7 +42768,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-01",
-        "ageDaysAtRefresh": 179,
+        "ageDaysAtRefresh": 180,
         "isRecent": true
       },
       "classification": "unknown",
@@ -42145,7 +42837,7 @@
       },
       "timeline": {
         "recallDate": "2026-07-01",
-        "ageDaysAtRefresh": 179,
+        "ageDaysAtRefresh": 180,
         "isRecent": true
       },
       "classification": "unknown",
@@ -42208,11 +42900,11 @@
       "sourceRecordId": "H-1185-2026",
       "agency": "FDA",
       "type": "recall",
-      "status": "ongoing",
+      "status": "current",
       "lifecycle": {
         "state": "active",
         "isActionable": true,
-        "sourceStatus": "Ongoing",
+        "sourceStatus": "active",
         "terminationDate": ""
       },
       "timeline": {
@@ -42224,9 +42916,12 @@
       "title": "Total Nutrition Inc \u2014 1. TNVitamins 100% Organic Moringa Capsules 1,200 mg 2. TNVitamins 100% Organic Moringa Powder 96 grams",
       "recallingFirm": "Total Nutrition Inc",
       "productDescription": "1. TNVitamins 100% Organic Moringa Capsules 1,200 mg 2. TNVitamins 100% Organic Moringa Powder 96 grams",
-      "brandNames": [],
+      "brandNames": [
+        "TNVitamins"
+      ],
       "productNames": [
-        "1. TNVitamins 100% Organic Moringa Capsules 1,200 mg 2. TNVitamins 100% Organic Moringa Powder 96 grams"
+        "1. TNVitamins 100% Organic Moringa Capsules 1,200 mg 2. TNVitamins 100% Organic Moringa Powder 96 grams",
+        "TNVitamins 100% Organic Moringa Capsules and Powder"
       ],
       "upcs": [],
       "gtins": [],
@@ -42239,7 +42934,7 @@
       "reason": "Contaminated with Salmonella",
       "distribution": "nationwide",
       "recallDate": "2026-06-26",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/total-nutrition-inc-recalls-organic-moringa-products-following-supplier-initiated-recall-due",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -42282,10 +42977,16 @@
           "surface": "enforcement",
           "sourceRecordId": "H-1185-2026",
           "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-29d8ec8b49d05008",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/total-nutrition-inc-recalls-organic-moringa-products-following-supplier-initiated-recall-due"
         }
       ],
       "sourceSurfaces": [
-        "enforcement"
+        "enforcement",
+        "annualAnnouncements"
       ]
     },
     {
@@ -42302,7 +43003,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-26",
-        "ageDaysAtRefresh": 184,
+        "ageDaysAtRefresh": 185,
         "isRecent": false
       },
       "classification": "unknown",
@@ -42371,7 +43072,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-26",
-        "ageDaysAtRefresh": 184,
+        "ageDaysAtRefresh": 185,
         "isRecent": false
       },
       "classification": "unknown",
@@ -43238,7 +43939,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-25",
-        "ageDaysAtRefresh": 185,
+        "ageDaysAtRefresh": 186,
         "isRecent": false
       },
       "classification": "unknown",
@@ -43307,7 +44008,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-25",
-        "ageDaysAtRefresh": 185,
+        "ageDaysAtRefresh": 186,
         "isRecent": false
       },
       "classification": "unknown",
@@ -43731,7 +44432,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-22",
-        "ageDaysAtRefresh": 188,
+        "ageDaysAtRefresh": 189,
         "isRecent": false
       },
       "classification": "unknown",
@@ -44539,7 +45240,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-18",
-        "ageDaysAtRefresh": 192,
+        "ageDaysAtRefresh": 193,
         "isRecent": false
       },
       "classification": "unknown",
@@ -44608,7 +45309,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-18",
-        "ageDaysAtRefresh": 192,
+        "ageDaysAtRefresh": 193,
         "isRecent": false
       },
       "classification": "unknown",
@@ -44680,7 +45381,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-16",
-        "ageDaysAtRefresh": 194,
+        "ageDaysAtRefresh": 195,
         "isRecent": false
       },
       "classification": "unknown",
@@ -45032,7 +45733,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-13",
-        "ageDaysAtRefresh": 197,
+        "ageDaysAtRefresh": 198,
         "isRecent": false
       },
       "classification": "unknown",
@@ -45537,7 +46238,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-12",
-        "ageDaysAtRefresh": 198,
+        "ageDaysAtRefresh": 199,
         "isRecent": false
       },
       "classification": "unknown",
@@ -45606,7 +46307,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-12",
-        "ageDaysAtRefresh": 198,
+        "ageDaysAtRefresh": 199,
         "isRecent": false
       },
       "classification": "unknown",
@@ -46032,7 +46733,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-09",
-        "ageDaysAtRefresh": 201,
+        "ageDaysAtRefresh": 202,
         "isRecent": false
       },
       "classification": "unknown",
@@ -46101,7 +46802,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-08",
-        "ageDaysAtRefresh": 202,
+        "ageDaysAtRefresh": 203,
         "isRecent": false
       },
       "classification": "unknown",
@@ -46173,7 +46874,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-08",
-        "ageDaysAtRefresh": 202,
+        "ageDaysAtRefresh": 203,
         "isRecent": false
       },
       "classification": "unknown",
@@ -46602,7 +47303,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-05",
-        "ageDaysAtRefresh": 205,
+        "ageDaysAtRefresh": 206,
         "isRecent": false
       },
       "classification": "unknown",
@@ -46673,7 +47374,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-05",
-        "ageDaysAtRefresh": 205,
+        "ageDaysAtRefresh": 206,
         "isRecent": false
       },
       "classification": "unknown",
@@ -46742,7 +47443,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-05",
-        "ageDaysAtRefresh": 205,
+        "ageDaysAtRefresh": 206,
         "isRecent": false
       },
       "classification": "unknown",
@@ -46811,7 +47512,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-05",
-        "ageDaysAtRefresh": 205,
+        "ageDaysAtRefresh": 206,
         "isRecent": false
       },
       "classification": "unknown",
@@ -47243,7 +47944,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-04",
-        "ageDaysAtRefresh": 206,
+        "ageDaysAtRefresh": 207,
         "isRecent": false
       },
       "classification": "unknown",
@@ -47312,7 +48013,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-04",
-        "ageDaysAtRefresh": 206,
+        "ageDaysAtRefresh": 207,
         "isRecent": false
       },
       "classification": "unknown",
@@ -48346,7 +49047,7 @@
       },
       "timeline": {
         "recallDate": "2026-06-01",
-        "ageDaysAtRefresh": 209,
+        "ageDaysAtRefresh": 210,
         "isRecent": false
       },
       "classification": "unknown",
@@ -48624,7 +49325,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-29",
-        "ageDaysAtRefresh": 212,
+        "ageDaysAtRefresh": 213,
         "isRecent": false
       },
       "classification": "unknown",
@@ -48963,7 +49664,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-28",
-        "ageDaysAtRefresh": 213,
+        "ageDaysAtRefresh": 214,
         "isRecent": false
       },
       "classification": "unknown",
@@ -49124,7 +49825,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-27",
-        "ageDaysAtRefresh": 214,
+        "ageDaysAtRefresh": 215,
         "isRecent": false
       },
       "classification": "unknown",
@@ -49193,7 +49894,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-27",
-        "ageDaysAtRefresh": 214,
+        "ageDaysAtRefresh": 215,
         "isRecent": false
       },
       "classification": "unknown",
@@ -49449,7 +50150,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-26",
-        "ageDaysAtRefresh": 215,
+        "ageDaysAtRefresh": 216,
         "isRecent": false
       },
       "classification": "unknown",
@@ -49518,7 +50219,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-26",
-        "ageDaysAtRefresh": 215,
+        "ageDaysAtRefresh": 216,
         "isRecent": false
       },
       "classification": "unknown",
@@ -49854,7 +50555,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-23",
-        "ageDaysAtRefresh": 218,
+        "ageDaysAtRefresh": 219,
         "isRecent": false
       },
       "classification": "unknown",
@@ -49923,7 +50624,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-23",
-        "ageDaysAtRefresh": 218,
+        "ageDaysAtRefresh": 219,
         "isRecent": false
       },
       "classification": "unknown",
@@ -50079,8 +50780,8 @@
       "lifecycle": {
         "state": "terminated",
         "isActionable": false,
-        "sourceStatus": "Terminated",
-        "terminationDate": "2026-11-20"
+        "sourceStatus": "terminated",
+        "terminationDate": ""
       },
       "timeline": {
         "recallDate": "2026-05-22",
@@ -50091,9 +50792,12 @@
       "title": "Total Nutrition Inc \u2014 1. TNVitamins Ultrapotent Complete Green Superfood Moringa Capsules (120 count) 2. Doctor s Pride Complete Green Superfo",
       "recallingFirm": "Total Nutrition Inc",
       "productDescription": "1. TNVitamins Ultrapotent Complete Green Superfood Moringa Capsules (120 count) 2. Doctor s Pride Complete Green Superfood Ultra Potent Moringa 10,000 mg (120 capsules)",
-      "brandNames": [],
+      "brandNames": [
+        "TNVitamins and Doctor\u2019s Pride"
+      ],
       "productNames": [
-        "1. TNVitamins Ultrapotent Complete Green Superfood Moringa Capsules (120 count) 2. Doctor s Pride Complete Green Superfood Ultra Potent Moringa 10,000 mg (120 c"
+        "1. TNVitamins Ultrapotent Complete Green Superfood Moringa Capsules (120 count) 2. Doctor s Pride Complete Green Superfood Ultra Potent Moringa 10,000 mg (120 c",
+        "TNVitamins Ultra Potent Complete Green Superfood Capsules and Doctor\u2019s Pride Complete Green Superfood capsules"
       ],
       "upcs": [
         "095234280472",
@@ -50112,7 +50816,7 @@
       "reason": "Product may be contaminated with Salmonella.",
       "distribution": "Nationwide",
       "recallDate": "2026-05-22",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/total-nutrition-inc-expands-recall-tnvitamins-and-doctors-pride-ultra-potent-complete-green-0",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "high",
@@ -50156,10 +50860,26 @@
           "surface": "enforcement",
           "sourceRecordId": "H-0942-2026",
           "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-a3da9efd0da23e07",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/total-nutrition-inc-expands-recall-tnvitamins-and-doctors-pride-ultra-potent-complete-green-0"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-dd86381da44ef0f6",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/total-nutrition-inc-expands-recall-tnvitamins-and-doctors-pride-ultra-potent-complete-green"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-9d855c5251bbc7ee",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/total-nutrition-inc-recalls-tnvitamins-and-doctors-pride-ultra-potent-complete-green-superfood"
         }
       ],
       "sourceSurfaces": [
-        "enforcement"
+        "enforcement",
+        "annualAnnouncements"
       ]
     },
     {
@@ -50359,7 +51079,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-22",
-        "ageDaysAtRefresh": 219,
+        "ageDaysAtRefresh": 220,
         "isRecent": false
       },
       "classification": "unknown",
@@ -50781,7 +51501,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-21",
-        "ageDaysAtRefresh": 220,
+        "ageDaysAtRefresh": 221,
         "isRecent": false
       },
       "classification": "unknown",
@@ -50850,7 +51570,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-21",
-        "ageDaysAtRefresh": 220,
+        "ageDaysAtRefresh": 221,
         "isRecent": false
       },
       "classification": "unknown",
@@ -51640,7 +52360,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-18",
-        "ageDaysAtRefresh": 223,
+        "ageDaysAtRefresh": 224,
         "isRecent": false
       },
       "classification": "unknown",
@@ -51709,7 +52429,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-18",
-        "ageDaysAtRefresh": 223,
+        "ageDaysAtRefresh": 224,
         "isRecent": false
       },
       "classification": "unknown",
@@ -51778,7 +52498,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-18",
-        "ageDaysAtRefresh": 223,
+        "ageDaysAtRefresh": 224,
         "isRecent": false
       },
       "classification": "unknown",
@@ -52120,7 +52840,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-15",
-        "ageDaysAtRefresh": 226,
+        "ageDaysAtRefresh": 227,
         "isRecent": false
       },
       "classification": "unknown",
@@ -52189,7 +52909,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-15",
-        "ageDaysAtRefresh": 226,
+        "ageDaysAtRefresh": 227,
         "isRecent": false
       },
       "classification": "unknown",
@@ -52437,7 +53157,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-14",
-        "ageDaysAtRefresh": 227,
+        "ageDaysAtRefresh": 228,
         "isRecent": false
       },
       "classification": "unknown",
@@ -52508,7 +53228,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-14",
-        "ageDaysAtRefresh": 227,
+        "ageDaysAtRefresh": 228,
         "isRecent": false
       },
       "classification": "unknown",
@@ -52570,11 +53290,11 @@
       "sourceRecordId": "H-0899-2026",
       "agency": "FDA",
       "type": "recall",
-      "status": "ongoing",
+      "status": "current",
       "lifecycle": {
         "state": "active",
         "isActionable": true,
-        "sourceStatus": "Ongoing",
+        "sourceStatus": "active",
         "terminationDate": ""
       },
       "timeline": {
@@ -52586,7 +53306,9 @@
       "title": "Terra Medi LLC \u2014 Hellas Meze Golden Smoked Whole Herring",
       "recallingFirm": "Terra Medi LLC",
       "productDescription": "Hellas Meze Golden Smoked Whole Herring",
-      "brandNames": [],
+      "brandNames": [
+        "Hellas Meze"
+      ],
       "productNames": [
         "Hellas Meze Golden Smoked Whole Herring"
       ],
@@ -52601,7 +53323,7 @@
       "reason": "Un-eviscerated fish may be contaminated with clostridium botulinum",
       "distribution": "MA, NJ, IL, and NY",
       "recallDate": "2026-05-13",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/terra-medi-llc-recalls-karagounis-bros-hellas-meze-golden-smoked-whole-herring-due-improper",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -52645,10 +53367,16 @@
           "surface": "enforcement",
           "sourceRecordId": "H-0899-2026",
           "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-3b618166d07fff96",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/terra-medi-llc-recalls-karagounis-bros-hellas-meze-golden-smoked-whole-herring-due-improper"
         }
       ],
       "sourceSurfaces": [
-        "enforcement"
+        "enforcement",
+        "annualAnnouncements"
       ]
     },
     {
@@ -52843,7 +53571,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-13",
-        "ageDaysAtRefresh": 228,
+        "ageDaysAtRefresh": 229,
         "isRecent": false
       },
       "classification": "unknown",
@@ -52914,7 +53642,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-13",
-        "ageDaysAtRefresh": 228,
+        "ageDaysAtRefresh": 229,
         "isRecent": false
       },
       "classification": "unknown",
@@ -53286,7 +54014,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-12",
-        "ageDaysAtRefresh": 229,
+        "ageDaysAtRefresh": 230,
         "isRecent": false
       },
       "classification": "unknown",
@@ -53449,7 +54177,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-11",
-        "ageDaysAtRefresh": 230,
+        "ageDaysAtRefresh": 231,
         "isRecent": false
       },
       "classification": "unknown",
@@ -53795,7 +54523,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-08",
-        "ageDaysAtRefresh": 233,
+        "ageDaysAtRefresh": 234,
         "isRecent": false
       },
       "classification": "unknown",
@@ -53864,7 +54592,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-08",
-        "ageDaysAtRefresh": 233,
+        "ageDaysAtRefresh": 234,
         "isRecent": false
       },
       "classification": "unknown",
@@ -53933,7 +54661,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-08",
-        "ageDaysAtRefresh": 233,
+        "ageDaysAtRefresh": 234,
         "isRecent": false
       },
       "classification": "unknown",
@@ -54002,7 +54730,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-08",
-        "ageDaysAtRefresh": 233,
+        "ageDaysAtRefresh": 234,
         "isRecent": false
       },
       "classification": "unknown",
@@ -54071,7 +54799,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-08",
-        "ageDaysAtRefresh": 233,
+        "ageDaysAtRefresh": 234,
         "isRecent": false
       },
       "classification": "unknown",
@@ -54141,7 +54869,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-08",
-        "ageDaysAtRefresh": 233,
+        "ageDaysAtRefresh": 234,
         "isRecent": false
       },
       "classification": "unknown",
@@ -54301,7 +55029,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-07",
-        "ageDaysAtRefresh": 234,
+        "ageDaysAtRefresh": 235,
         "isRecent": false
       },
       "classification": "unknown",
@@ -54370,7 +55098,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-07",
-        "ageDaysAtRefresh": 234,
+        "ageDaysAtRefresh": 235,
         "isRecent": false
       },
       "classification": "unknown",
@@ -54439,7 +55167,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-07",
-        "ageDaysAtRefresh": 234,
+        "ageDaysAtRefresh": 235,
         "isRecent": false
       },
       "classification": "unknown",
@@ -54508,7 +55236,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-07",
-        "ageDaysAtRefresh": 234,
+        "ageDaysAtRefresh": 235,
         "isRecent": false
       },
       "classification": "unknown",
@@ -58759,7 +59487,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-06",
-        "ageDaysAtRefresh": 235,
+        "ageDaysAtRefresh": 236,
         "isRecent": false
       },
       "classification": "unknown",
@@ -59847,7 +60575,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-05",
-        "ageDaysAtRefresh": 236,
+        "ageDaysAtRefresh": 237,
         "isRecent": false
       },
       "classification": "unknown",
@@ -59916,7 +60644,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-05",
-        "ageDaysAtRefresh": 236,
+        "ageDaysAtRefresh": 237,
         "isRecent": false
       },
       "classification": "unknown",
@@ -59985,7 +60713,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-05",
-        "ageDaysAtRefresh": 236,
+        "ageDaysAtRefresh": 237,
         "isRecent": false
       },
       "classification": "unknown",
@@ -60055,7 +60783,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-05",
-        "ageDaysAtRefresh": 236,
+        "ageDaysAtRefresh": 237,
         "isRecent": false
       },
       "classification": "unknown",
@@ -61858,7 +62586,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-04",
-        "ageDaysAtRefresh": 237,
+        "ageDaysAtRefresh": 238,
         "isRecent": false
       },
       "classification": "unknown",
@@ -61928,7 +62656,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-02",
-        "ageDaysAtRefresh": 239,
+        "ageDaysAtRefresh": 240,
         "isRecent": false
       },
       "classification": "unknown",
@@ -61997,7 +62725,7 @@
       },
       "timeline": {
         "recallDate": "2026-05-02",
-        "ageDaysAtRefresh": 239,
+        "ageDaysAtRefresh": 240,
         "isRecent": false
       },
       "classification": "unknown",
@@ -63263,11 +63991,14 @@
       "title": "George J Howe Company, Inc. \u2014 25# Sunflower Seeds C/S",
       "recallingFirm": "George J Howe Company, Inc.",
       "productDescription": "25# Sunflower Seeds C/S",
-      "brandNames": [],
+      "brandNames": [
+        "George J. Howe Co."
+      ],
       "productNames": [
         "25# Sunflower Seeds C/S",
         "5# Sunflower Seeds C/S",
-        "5# Sunflower Seeds C/NS"
+        "5# Sunflower Seeds C/NS",
+        "Sunflower Seeds"
       ],
       "upcs": [],
       "gtins": [],
@@ -63282,7 +64013,7 @@
       "reason": "The firm is recalling sunflower seed products due to the presence of an undeclared tree nut allergen, cashew.",
       "distribution": "The recalled product was distributed to the following States: AL, AR, FL, GA, IA, IL, IN, KS, KY, MD, MI, MN, MO, MS, NC, NJ, NY, OH, OK, PA, SC, TN, VA,WI,WV,",
       "recallDate": "2026-04-29",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/george-j-howe-co-voluntarily-recalls-sunflower-seeds-due-undeclare-tree-nuts-cashews",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -63336,10 +64067,16 @@
           "surface": "enforcement",
           "sourceRecordId": "H-1122-2026",
           "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-56b12980e3d308e8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/george-j-howe-co-voluntarily-recalls-sunflower-seeds-due-undeclare-tree-nuts-cashews"
         }
       ],
       "sourceSurfaces": [
-        "enforcement"
+        "enforcement",
+        "annualAnnouncements"
       ]
     },
     {
@@ -64076,7 +64813,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-28",
-        "ageDaysAtRefresh": 243,
+        "ageDaysAtRefresh": 244,
         "isRecent": false
       },
       "classification": "unknown",
@@ -64145,7 +64882,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-28",
-        "ageDaysAtRefresh": 243,
+        "ageDaysAtRefresh": 244,
         "isRecent": false
       },
       "classification": "unknown",
@@ -64491,7 +65228,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-27",
-        "ageDaysAtRefresh": 244,
+        "ageDaysAtRefresh": 245,
         "isRecent": false
       },
       "classification": "unknown",
@@ -66060,7 +66797,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-24",
-        "ageDaysAtRefresh": 247,
+        "ageDaysAtRefresh": 248,
         "isRecent": false
       },
       "classification": "unknown",
@@ -67671,7 +68408,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-23",
-        "ageDaysAtRefresh": 248,
+        "ageDaysAtRefresh": 249,
         "isRecent": false
       },
       "classification": "unknown",
@@ -69194,7 +69931,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-20",
-        "ageDaysAtRefresh": 251,
+        "ageDaysAtRefresh": 252,
         "isRecent": false
       },
       "classification": "unknown",
@@ -69263,7 +70000,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-17",
-        "ageDaysAtRefresh": 254,
+        "ageDaysAtRefresh": 255,
         "isRecent": false
       },
       "classification": "unknown",
@@ -69517,7 +70254,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-16",
-        "ageDaysAtRefresh": 255,
+        "ageDaysAtRefresh": 256,
         "isRecent": false
       },
       "classification": "unknown",
@@ -72329,7 +73066,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-13",
-        "ageDaysAtRefresh": 258,
+        "ageDaysAtRefresh": 259,
         "isRecent": false
       },
       "classification": "unknown",
@@ -72400,7 +73137,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-10",
-        "ageDaysAtRefresh": 261,
+        "ageDaysAtRefresh": 262,
         "isRecent": false
       },
       "classification": "unknown",
@@ -72450,6 +73187,11 @@
           "surface": "annualAnnouncements",
           "sourceRecordId": "ANN-8bb2f6bf9d0a0714",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blueroot-health-expands-voluntary-allergy-alert-undeclared-egg-hazelnut-and-soy-vital-nutrients"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-0e8e6ecd6b738fcf",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blueroot-health-issues-voluntary-allergy-alert-undeclared-egg-hazelnut-and-soy-vital-nutrients-aller"
         }
       ],
       "sourceSurfaces": [
@@ -72661,7 +73403,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-08",
-        "ageDaysAtRefresh": 263,
+        "ageDaysAtRefresh": 264,
         "isRecent": false
       },
       "classification": "unknown",
@@ -72919,7 +73661,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-07",
-        "ageDaysAtRefresh": 264,
+        "ageDaysAtRefresh": 265,
         "isRecent": false
       },
       "classification": "unknown",
@@ -73719,11 +74461,11 @@
       "sourceRecordId": "H-0794-2026",
       "agency": "FDA",
       "type": "recall",
-      "status": "ongoing",
+      "status": "current",
       "lifecycle": {
         "state": "active",
         "isActionable": true,
-        "sourceStatus": "Ongoing",
+        "sourceStatus": "active",
         "terminationDate": ""
       },
       "timeline": {
@@ -73735,9 +74477,12 @@
       "title": "LIQUID BLENZ CORP \u2014 Liquid Blenz Good Brain Tonic 16 oz and 32 oz",
       "recallingFirm": "LIQUID BLENZ CORP",
       "productDescription": "Liquid Blenz Good Brain Tonic 16 oz and 32 oz",
-      "brandNames": [],
+      "brandNames": [
+        "Good Brain Tonic"
+      ],
       "productNames": [
-        "Liquid Blenz Good Brain Tonic 16 oz and 32 oz"
+        "Liquid Blenz Good Brain Tonic 16 oz and 32 oz",
+        "Good Brain Tonic 16 oz & 32 oz"
       ],
       "upcs": [
         "860010984468",
@@ -73756,7 +74501,7 @@
       "reason": "May be under-processed resulting in growth of Clostridium botulinum and lists health claims.",
       "distribution": "NY and online sales",
       "recallDate": "2026-04-06",
-      "officialUrl": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/liquid-blenz-corp-recalls-product-due-possible-health-risk",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "high",
@@ -73800,10 +74545,16 @@
           "surface": "enforcement",
           "sourceRecordId": "H-0794-2026",
           "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm#/search/"
+        },
+        {
+          "surface": "annualAnnouncements",
+          "sourceRecordId": "ANN-d54340fdc7a842e8",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/liquid-blenz-corp-recalls-product-due-possible-health-risk"
         }
       ],
       "sourceSurfaces": [
-        "enforcement"
+        "enforcement",
+        "annualAnnouncements"
       ]
     },
     {
@@ -75666,7 +76417,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-03",
-        "ageDaysAtRefresh": 268,
+        "ageDaysAtRefresh": 269,
         "isRecent": false
       },
       "classification": "unknown",
@@ -75735,7 +76486,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-03",
-        "ageDaysAtRefresh": 268,
+        "ageDaysAtRefresh": 269,
         "isRecent": false
       },
       "classification": "unknown",
@@ -76398,7 +77149,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-02",
-        "ageDaysAtRefresh": 269,
+        "ageDaysAtRefresh": 270,
         "isRecent": false
       },
       "classification": "unknown",
@@ -76557,7 +77308,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-01",
-        "ageDaysAtRefresh": 270,
+        "ageDaysAtRefresh": 271,
         "isRecent": false
       },
       "classification": "unknown",
@@ -76626,7 +77377,7 @@
       },
       "timeline": {
         "recallDate": "2026-04-01",
-        "ageDaysAtRefresh": 270,
+        "ageDaysAtRefresh": 271,
         "isRecent": false
       },
       "classification": "unknown",
@@ -76792,7 +77543,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-28",
-        "ageDaysAtRefresh": 274,
+        "ageDaysAtRefresh": 275,
         "isRecent": false
       },
       "classification": "unknown",
@@ -77324,7 +78075,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-26",
-        "ageDaysAtRefresh": 276,
+        "ageDaysAtRefresh": 277,
         "isRecent": false
       },
       "classification": "unknown",
@@ -77393,7 +78144,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-26",
-        "ageDaysAtRefresh": 276,
+        "ageDaysAtRefresh": 277,
         "isRecent": false
       },
       "classification": "unknown",
@@ -78485,7 +79236,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-24",
-        "ageDaysAtRefresh": 278,
+        "ageDaysAtRefresh": 279,
         "isRecent": false
       },
       "classification": "unknown",
@@ -78941,7 +79692,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-20",
-        "ageDaysAtRefresh": 282,
+        "ageDaysAtRefresh": 283,
         "isRecent": false
       },
       "classification": "unknown",
@@ -79191,7 +79942,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-18",
-        "ageDaysAtRefresh": 284,
+        "ageDaysAtRefresh": 285,
         "isRecent": false
       },
       "classification": "unknown",
@@ -79625,7 +80376,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-14",
-        "ageDaysAtRefresh": 288,
+        "ageDaysAtRefresh": 289,
         "isRecent": false
       },
       "classification": "unknown",
@@ -79980,7 +80731,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-13",
-        "ageDaysAtRefresh": 289,
+        "ageDaysAtRefresh": 290,
         "isRecent": false
       },
       "classification": "unknown",
@@ -80326,7 +81077,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-12",
-        "ageDaysAtRefresh": 290,
+        "ageDaysAtRefresh": 291,
         "isRecent": false
       },
       "classification": "unknown",
@@ -80937,7 +81688,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-11",
-        "ageDaysAtRefresh": 291,
+        "ageDaysAtRefresh": 292,
         "isRecent": false
       },
       "classification": "unknown",
@@ -81729,7 +82480,7 @@
       },
       "timeline": {
         "recallDate": "2026-03-04",
-        "ageDaysAtRefresh": 298,
+        "ageDaysAtRefresh": 299,
         "isRecent": false
       },
       "classification": "unknown",
@@ -83233,7 +83984,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-27",
-        "ageDaysAtRefresh": 303,
+        "ageDaysAtRefresh": 304,
         "isRecent": false
       },
       "classification": "unknown",
@@ -83302,7 +84053,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-27",
-        "ageDaysAtRefresh": 303,
+        "ageDaysAtRefresh": 304,
         "isRecent": false
       },
       "classification": "unknown",
@@ -83658,7 +84409,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-26",
-        "ageDaysAtRefresh": 304,
+        "ageDaysAtRefresh": 305,
         "isRecent": false
       },
       "classification": "unknown",
@@ -84173,7 +84924,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-25",
-        "ageDaysAtRefresh": 305,
+        "ageDaysAtRefresh": 306,
         "isRecent": false
       },
       "classification": "unknown",
@@ -84242,7 +84993,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-25",
-        "ageDaysAtRefresh": 305,
+        "ageDaysAtRefresh": 306,
         "isRecent": false
       },
       "classification": "unknown",
@@ -84641,7 +85392,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-24",
-        "ageDaysAtRefresh": 306,
+        "ageDaysAtRefresh": 307,
         "isRecent": false
       },
       "classification": "unknown",
@@ -85111,7 +85862,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-20",
-        "ageDaysAtRefresh": 310,
+        "ageDaysAtRefresh": 311,
         "isRecent": false
       },
       "classification": "unknown",
@@ -86235,7 +86986,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-17",
-        "ageDaysAtRefresh": 313,
+        "ageDaysAtRefresh": 314,
         "isRecent": false
       },
       "classification": "unknown",
@@ -86304,7 +87055,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-17",
-        "ageDaysAtRefresh": 313,
+        "ageDaysAtRefresh": 314,
         "isRecent": false
       },
       "classification": "unknown",
@@ -86742,7 +87493,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-13",
-        "ageDaysAtRefresh": 317,
+        "ageDaysAtRefresh": 318,
         "isRecent": false
       },
       "classification": "unknown",
@@ -86811,7 +87562,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-13",
-        "ageDaysAtRefresh": 317,
+        "ageDaysAtRefresh": 318,
         "isRecent": false
       },
       "classification": "unknown",
@@ -86880,7 +87631,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-13",
-        "ageDaysAtRefresh": 317,
+        "ageDaysAtRefresh": 318,
         "isRecent": false
       },
       "classification": "unknown",
@@ -87126,7 +87877,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-12",
-        "ageDaysAtRefresh": 318,
+        "ageDaysAtRefresh": 319,
         "isRecent": false
       },
       "classification": "unknown",
@@ -87195,7 +87946,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-12",
-        "ageDaysAtRefresh": 318,
+        "ageDaysAtRefresh": 319,
         "isRecent": false
       },
       "classification": "unknown",
@@ -88114,7 +88865,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-06",
-        "ageDaysAtRefresh": 324,
+        "ageDaysAtRefresh": 325,
         "isRecent": false
       },
       "classification": "unknown",
@@ -88275,7 +89026,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-05",
-        "ageDaysAtRefresh": 325,
+        "ageDaysAtRefresh": 326,
         "isRecent": false
       },
       "classification": "unknown",
@@ -88344,7 +89095,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-04",
-        "ageDaysAtRefresh": 326,
+        "ageDaysAtRefresh": 327,
         "isRecent": false
       },
       "classification": "unknown",
@@ -88879,7 +89630,7 @@
       },
       "timeline": {
         "recallDate": "2026-02-03",
-        "ageDaysAtRefresh": 327,
+        "ageDaysAtRefresh": 328,
         "isRecent": false
       },
       "classification": "unknown",
@@ -89492,7 +90243,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-29",
-        "ageDaysAtRefresh": 332,
+        "ageDaysAtRefresh": 333,
         "isRecent": false
       },
       "classification": "unknown",
@@ -89847,7 +90598,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-28",
-        "ageDaysAtRefresh": 333,
+        "ageDaysAtRefresh": 334,
         "isRecent": false
       },
       "classification": "unknown",
@@ -89916,7 +90667,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-28",
-        "ageDaysAtRefresh": 333,
+        "ageDaysAtRefresh": 334,
         "isRecent": false
       },
       "classification": "unknown",
@@ -89985,7 +90736,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-28",
-        "ageDaysAtRefresh": 333,
+        "ageDaysAtRefresh": 334,
         "isRecent": false
       },
       "classification": "unknown",
@@ -90811,7 +91562,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-23",
-        "ageDaysAtRefresh": 338,
+        "ageDaysAtRefresh": 339,
         "isRecent": false
       },
       "classification": "unknown",
@@ -90880,7 +91631,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-23",
-        "ageDaysAtRefresh": 338,
+        "ageDaysAtRefresh": 339,
         "isRecent": false
       },
       "classification": "unknown",
@@ -91129,7 +91880,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-20",
-        "ageDaysAtRefresh": 341,
+        "ageDaysAtRefresh": 342,
         "isRecent": false
       },
       "classification": "unknown",
@@ -91388,7 +92139,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-19",
-        "ageDaysAtRefresh": 342,
+        "ageDaysAtRefresh": 343,
         "isRecent": false
       },
       "classification": "unknown",
@@ -92101,7 +92852,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-16",
-        "ageDaysAtRefresh": 345,
+        "ageDaysAtRefresh": 346,
         "isRecent": false
       },
       "classification": "unknown",
@@ -92565,7 +93316,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-15",
-        "ageDaysAtRefresh": 346,
+        "ageDaysAtRefresh": 347,
         "isRecent": false
       },
       "classification": "unknown",
@@ -92634,7 +93385,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-15",
-        "ageDaysAtRefresh": 346,
+        "ageDaysAtRefresh": 347,
         "isRecent": false
       },
       "classification": "unknown",
@@ -92703,7 +93454,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-15",
-        "ageDaysAtRefresh": 346,
+        "ageDaysAtRefresh": 347,
         "isRecent": false
       },
       "classification": "unknown",
@@ -93438,7 +94189,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-12",
-        "ageDaysAtRefresh": 349,
+        "ageDaysAtRefresh": 350,
         "isRecent": false
       },
       "classification": "unknown",
@@ -93507,7 +94258,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-12",
-        "ageDaysAtRefresh": 349,
+        "ageDaysAtRefresh": 350,
         "isRecent": false
       },
       "classification": "unknown",
@@ -93576,7 +94327,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-12",
-        "ageDaysAtRefresh": 349,
+        "ageDaysAtRefresh": 350,
         "isRecent": false
       },
       "classification": "unknown",
@@ -93645,7 +94396,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-12",
-        "ageDaysAtRefresh": 349,
+        "ageDaysAtRefresh": 350,
         "isRecent": false
       },
       "classification": "unknown",
@@ -94311,7 +95062,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-09",
-        "ageDaysAtRefresh": 352,
+        "ageDaysAtRefresh": 353,
         "isRecent": false
       },
       "classification": "unknown",
@@ -94380,7 +95131,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-09",
-        "ageDaysAtRefresh": 352,
+        "ageDaysAtRefresh": 353,
         "isRecent": false
       },
       "classification": "unknown",
@@ -94449,7 +95200,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-09",
-        "ageDaysAtRefresh": 352,
+        "ageDaysAtRefresh": 353,
         "isRecent": false
       },
       "classification": "unknown",
@@ -94699,7 +95450,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-08",
-        "ageDaysAtRefresh": 353,
+        "ageDaysAtRefresh": 354,
         "isRecent": false
       },
       "classification": "unknown",
@@ -94958,7 +95709,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-07",
-        "ageDaysAtRefresh": 354,
+        "ageDaysAtRefresh": 355,
         "isRecent": false
       },
       "classification": "unknown",
@@ -95028,7 +95779,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-07",
-        "ageDaysAtRefresh": 354,
+        "ageDaysAtRefresh": 355,
         "isRecent": false
       },
       "classification": "unknown",
@@ -95784,7 +96535,7 @@
       },
       "timeline": {
         "recallDate": "2026-01-05",
-        "ageDaysAtRefresh": 356,
+        "ageDaysAtRefresh": 357,
         "isRecent": false
       },
       "classification": "unknown",
