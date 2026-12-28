@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T22:10:20Z",
+  "checkedAt": "2026-12-28T06:14:19Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -261,22 +261,22 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-27T22:10:20Z",
+  "generatedAt": "2026-12-28T06:14:19Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-27T22:10:20Z",
+      "checkedAt": "2026-12-28T06:14:19Z",
       "coverageComplete": false,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": false,
       "freshnessValidated": false,
-      "lastSuccessfulUpdate": "2026-12-27T22:10:20Z",
+      "lastSuccessfulUpdate": "2026-12-28T06:14:19Z",
       "newestRecallDate": "2026-12-16",
       "qualityStatus": "degraded",
-      "recordCount": 2137,
+      "recordCount": 2135,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-27T22:10:20Z",
+          "checkedAt": "2026-12-28T06:14:19Z",
           "error": {
             "apiKeySupplied": false,
             "httpReason": "Unauthorized",
@@ -289,13 +289,13 @@
           "success": false
         },
         "enforcement": {
-          "checkedAt": "2026-12-27T22:10:20Z",
+          "checkedAt": "2026-12-28T06:14:19Z",
           "newestRecallDate": "2026-11-27",
-          "recordCount": 2706,
+          "recordCount": 2704,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-27T22:10:20Z",
+          "checkedAt": "2026-12-28T06:14:19Z",
           "error": {
             "message": "HTTP Error 401: Unauthorized",
             "type": "HTTPError"
@@ -307,12 +307,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-27T22:10:20Z",
+      "checkedAt": "2026-12-28T06:14:19Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-27T22:10:20Z",
+      "lastSuccessfulUpdate": "2026-12-28T06:14:19Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,
@@ -320,7 +320,7 @@
     }
   },
   "warnings": [
-    "FDA refresh failed; retained 2146 last-known records",
+    "FDA refresh failed; retained 2137 last-known records",
     "FDA coverage is degraded: unavailable source surface(s): annualAnnouncements, publicAlerts"
   ],
   "workflowVersion": "0.7.0"
