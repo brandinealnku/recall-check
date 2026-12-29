@@ -1,6 +1,32 @@
 {
-  "checkedAt": "2026-12-28T16:35:44Z",
+  "checkedAt": "2026-12-29T00:59:47Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Hy-Vee"
+      ],
+      "date": "2026-12-28",
+      "id": "FDA-PUBLIC-ec8e88d0a5a7ab9c",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
+      "product": "Ranch Dip in plastic 11 oz containers.",
+      "reason": "Undeclared egg",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "South Asian Food"
+      ],
+      "date": "2026-12-28",
+      "id": "FDA-PUBLIC-cc6402d340696cf7",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+      "product": "Dry Silver Pomfret",
+      "reason": "Found to be uneviscerated",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "Abbott"
@@ -88,32 +114,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
       "product": "Chocolate Lentils",
       "reason": "Contains undeclared milk",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "organicgirl"
-      ],
-      "date": "2026-12-19",
-      "id": "FDA-PUBLIC-2e4e89f791ea29e3",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-      "product": "Baby Spring Mix",
-      "reason": "Potential contamination with Listeria monocytogenes.",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Raley's"
-      ],
-      "date": "2026-12-18",
-      "id": "FDA-PUBLIC-0f8358ddd91377a8",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
-      "product": "Fruit Cocktail in peach and pear juice from concentrate",
-      "reason": "Elevated levels of lead detected in the product.",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -263,47 +263,47 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-28T16:35:44Z",
+  "generatedAt": "2026-12-29T00:59:47Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-28T16:35:44Z",
+      "checkedAt": "2026-12-29T00:59:47Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-28T16:35:44Z",
-      "newestRecallDate": "2026-12-26",
+      "lastSuccessfulUpdate": "2026-12-29T00:59:47Z",
+      "newestRecallDate": "2026-12-28",
       "qualityStatus": "current",
       "recordCount": 2144,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-28T16:35:44Z",
+          "checkedAt": "2026-12-29T00:59:47Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-28T16:35:44Z",
+          "checkedAt": "2026-12-29T00:59:47Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2704,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-28T16:35:44Z",
-          "newestRecallDate": "2026-12-26",
+          "checkedAt": "2026-12-29T00:59:47Z",
+          "newestRecallDate": "2026-12-28",
           "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-28T16:35:44Z",
+      "checkedAt": "2026-12-29T00:59:47Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-28T16:35:44Z",
+      "lastSuccessfulUpdate": "2026-12-29T00:59:47Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,
