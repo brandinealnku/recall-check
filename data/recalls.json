@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:27:51Z",
+  "generatedAt": "2026-12-29T23:30:08Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,14 +14,14 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-29T23:27:51Z",
-    "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
+    "checkedAt": "2026-12-29T23:30:08Z",
+    "lastSuccessfulUpdate": "2026-12-29T23:30:08Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-29T23:27:51Z",
-        "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
-        "recordCount": 2144,
+        "checkedAt": "2026-12-29T23:30:08Z",
+        "lastSuccessfulUpdate": "2026-12-29T23:30:08Z",
+        "recordCount": 2145,
         "newestRecallDate": "2026-12-29",
         "current": true,
         "qualityStatus": "current",
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-29T23:27:51Z",
+            "checkedAt": "2026-12-29T23:30:08Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-29T23:27:51Z",
-            "recordCount": 9,
+            "checkedAt": "2026-12-29T23:30:08Z",
+            "recordCount": 10,
             "newestRecallDate": "2026-12-29"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-29T23:27:51Z",
+            "checkedAt": "2026-12-29T23:30:08Z",
             "recordCount": 2704,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-29T23:27:51Z",
-        "retrievedAt": "2026-12-29T23:27:51Z",
-        "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
+        "checkedAt": "2026-12-29T23:30:08Z",
+        "retrievedAt": "2026-12-29T23:30:08Z",
+        "lastSuccessfulUpdate": "2026-12-29T23:30:08Z",
         "newestRecallDate": "2026-12-24",
         "recordCount": 2040,
         "error": null,
@@ -64,7 +64,7 @@
       }
     },
     "recordCountByAgency": {
-      "FDA": 2144,
+      "FDA": 2145,
       "USDA": 1251
     },
     "recordsWithIdentifierCandidates": 37,
@@ -144,6 +144,78 @@
       ]
     },
     {
+      "id": "FDA-PUBLIC-cc6402d340696cf7",
+      "sourceRecordId": "PUBLIC-cc6402d340696cf7",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-28",
+        "ageDaysAtRefresh": 1,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Dry Silver Pomfret",
+      "recallingFirm": "South Asian Food, Inc.",
+      "productDescription": "Dry Silver Pomfret",
+      "brandNames": [
+        "South Asian Food"
+      ],
+      "productNames": [
+        "Dry Silver Pomfret"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Found to be uneviscerated",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-28",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-28",
+        "brand": "South Asian Food",
+        "product": "Dry Silver Pomfret",
+        "productType": "Food & Beverages, Foodborne Illness",
+        "reason": "Found to be uneviscerated",
+        "company": "South Asian Food, Inc.",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
+      },
+      "searchText": "south asian food, inc. south asian food dry silver pomfret found to be uneviscerated",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-cc6402d340696cf7",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
       "id": "FDA-PUBLIC-ec8e88d0a5a7ab9c",
       "sourceRecordId": "PUBLIC-ec8e88d0a5a7ab9c",
       "agency": "FDA",
@@ -211,78 +283,6 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-ec8e88d0a5a7ab9c",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-cc6402d340696cf7",
-      "sourceRecordId": "PUBLIC-cc6402d340696cf7",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-28",
-        "ageDaysAtRefresh": 1,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Dry Silver Pomfret",
-      "recallingFirm": "South Asian Food, Inc.",
-      "productDescription": "Dry Silver Pomfret",
-      "brandNames": [
-        "South Asian Food"
-      ],
-      "productNames": [
-        "Dry Silver Pomfret"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Found to be uneviscerated",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-28",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-28",
-        "brand": "South Asian Food",
-        "product": "Dry Silver Pomfret",
-        "productType": "Food & Beverages, Foodborne Illness",
-        "reason": "Found to be uneviscerated",
-        "company": "South Asian Food, Inc.",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
-      },
-      "searchText": "south asian food, inc. south asian food dry silver pomfret found to be uneviscerated",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-cc6402d340696cf7",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
         }
       ],
       "sourceSurfaces": [
@@ -776,6 +776,78 @@
       "searchText": "fsis issues public health alert for bean, rice &amp; cheese burrito product that may contain turkey breakfast burrito filling and an undeclared allergen ['\u2022 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a.'] washington, dec. 22, 2026 \u2013 the u.s. department of agriculture\u2019s food safety and inspection service (fsis) is issuing a public health alert for a bean, rice &amp; cheese burrito product due to misbranding and an undeclared allergen. the product labeled as \u201cbean, rice &amp; cheese burritos\u201d may actually contain a turkey and spinach breakfast burrito that contains egg, a known allergen, which is not declared on the product label. &nbsp;fsis is issuing this public health alert to ensure that consumers with allergies to egg products are aware that this product should not be consumed.&nbsp;a recall was not requested because the products are no longer available for purchase. the impacted products were produced on aug. 24, 2026. the following product is subject to the public health alert [ view labels ]: 12 oz. plastic wrapped trays of two frozen \u201ctrader joe\u2019s bean, rice &amp; cheese burritos\u201d with a \u201cbest if used by\u201d date of 08/24/27 a. these items were shipped to retail locations nationwide. the problem was discovered after a consumer identified a turkey &amp; spinach breakfast burrito in a package labeled as \"trader joe\u2019s&nbsp;bean, rice &amp; cheese burritos\". the consumer reported the issue to the company, and the company notified fsis.&nbsp; there have been no confirmed reports of adverse reactions due to consumption of these products. anyone concerned about a reaction should contact a health care provider.&nbsp; fsis is concerned that some products may be in consumers\u2019 freezers.&nbsp;consumers who have purchased these products are urged not to consume them. these products should be thrown away or returned to the place of purchase. media and consumers with questions regarding the public health alert can contact ron borchard, vice president &amp; chief sales officer, cedarlane foods, at 925-872-2286 or rborchard@cedarlanefoods.com . consumers with food safety questions can call the toll-free usda meat and poultry hotline at 888-mphotline (888-674-6854) or send a question via email to&nbsp; mphotline@usda.gov .&nbsp;for consumers that need to report a problem with a meat, poultry, or egg product, the online electronic consumer complaint monitoring system can be accessed 24 hours a day at&nbsp; https://foodcomplaint.fsis.usda.gov/eccf/ . ['\\n company contact\\n \\n cedarlane foods\\n ron borchard\\n 925-872-2286\\n rborchard@cedarlanefoods.com\\n \\n\\n']"
     },
     {
+      "id": "FDA-PUBLIC-028039efae3792ad",
+      "sourceRecordId": "PUBLIC-028039efae3792ad",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-22",
+        "ageDaysAtRefresh": 7,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Little Gems Salad Kit, Champagne",
+      "recallingFirm": "Church Brothers Farms",
+      "productDescription": "Little Gems Salad Kit, Champagne",
+      "brandNames": [
+        "Church Brothers Farms"
+      ],
+      "productNames": [
+        "Little Gems Salad Kit, Champagne"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared Allergen \u2013eggs",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-22",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-22",
+        "brand": "Church Brothers Farms",
+        "product": "Little Gems Salad Kit, Champagne",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared Allergen \u2013eggs",
+        "company": "Church Brothers Farms",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+      },
+      "searchText": "church brothers farms church brothers farms little gems salad kit, champagne undeclared allergen \u2013eggs",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-028039efae3792ad",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
       "id": "FDA-PUBLIC-520cf649834486a8",
       "sourceRecordId": "PUBLIC-520cf649834486a8",
       "agency": "FDA",
@@ -848,8 +920,8 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-028039efae3792ad",
-      "sourceRecordId": "PUBLIC-028039efae3792ad",
+      "id": "FDA-PUBLIC-feec40bb3c07a887",
+      "sourceRecordId": "PUBLIC-feec40bb3c07a887",
       "agency": "FDA",
       "type": "recall",
       "status": "current",
@@ -860,19 +932,19 @@
         "terminationDate": ""
       },
       "timeline": {
-        "recallDate": "2026-12-22",
-        "ageDaysAtRefresh": 7,
+        "recallDate": "2026-12-21",
+        "ageDaysAtRefresh": 8,
         "isRecent": true
       },
       "classification": "unknown",
-      "title": "Little Gems Salad Kit, Champagne",
-      "recallingFirm": "Church Brothers Farms",
-      "productDescription": "Little Gems Salad Kit, Champagne",
+      "title": "Chocolate Lentils",
+      "recallingFirm": "Klein\u2019s Naturals",
+      "productDescription": "Chocolate Lentils",
       "brandNames": [
-        "Church Brothers Farms"
+        "Klein\u2019s"
       ],
       "productNames": [
-        "Little Gems Salad Kit, Champagne"
+        "Chocolate Lentils"
       ],
       "upcs": [],
       "gtins": [],
@@ -880,10 +952,10 @@
       "lotCodes": [],
       "dateCodes": [],
       "establishmentNumbers": [],
-      "reason": "Undeclared Allergen \u2013eggs",
+      "reason": "Contains undeclared milk",
       "distribution": "See official notice",
-      "recallDate": "2026-12-22",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "recallDate": "2026-12-21",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
       "extraction": {
         "method": "labeled-narrative-regex-v1",
         "confidence": "none",
@@ -897,22 +969,22 @@
       },
       "sourceRecord": {
         "source": "FDA public recalls table",
-        "date": "2026-12-22",
-        "brand": "Church Brothers Farms",
-        "product": "Little Gems Salad Kit, Champagne",
+        "date": "2026-12-21",
+        "brand": "Klein\u2019s",
+        "product": "Chocolate Lentils",
         "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared Allergen \u2013eggs",
-        "company": "Church Brothers Farms",
+        "reason": "Contains undeclared milk",
+        "company": "Klein\u2019s Naturals",
         "terminated": "",
         "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
       },
-      "searchText": "church brothers farms church brothers farms little gems salad kit, champagne undeclared allergen \u2013eggs",
+      "searchText": "klein\u2019s naturals klein\u2019s chocolate lentils contains undeclared milk",
       "sourceReferences": [
         {
           "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-028039efae3792ad",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+          "sourceRecordId": "PUBLIC-feec40bb3c07a887",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
         }
       ],
       "sourceSurfaces": [

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T23:27:51Z",
+  "checkedAt": "2026-12-29T23:30:08Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -16,19 +16,6 @@
     },
     {
       "brandNames": [
-        "Hy-Vee"
-      ],
-      "date": "2026-12-28",
-      "id": "FDA-PUBLIC-ec8e88d0a5a7ab9c",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
-      "product": "Ranch Dip in plastic 11 oz containers.",
-      "reason": "Undeclared egg",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "South Asian Food"
       ],
       "date": "2026-12-28",
@@ -36,6 +23,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
       "product": "Dry Silver Pomfret",
       "reason": "Found to be uneviscerated",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Hy-Vee"
+      ],
+      "date": "2026-12-28",
+      "id": "FDA-PUBLIC-ec8e88d0a5a7ab9c",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
+      "product": "Ranch Dip in plastic 11 oz containers.",
+      "reason": "Undeclared egg",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -94,6 +94,19 @@
     },
     {
       "brandNames": [
+        "Church Brothers Farms"
+      ],
+      "date": "2026-12-22",
+      "id": "FDA-PUBLIC-028039efae3792ad",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+      "product": "Little Gems Salad Kit, Champagne",
+      "reason": "Undeclared Allergen \u2013eggs",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
         "California Snax"
       ],
       "date": "2026-12-22",
@@ -107,13 +120,13 @@
     },
     {
       "brandNames": [
-        "Church Brothers Farms"
+        "Klein\u2019s"
       ],
-      "date": "2026-12-22",
-      "id": "FDA-PUBLIC-028039efae3792ad",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-      "product": "Little Gems Salad Kit, Champagne",
-      "reason": "Undeclared Allergen \u2013eggs",
+      "date": "2026-12-21",
+      "id": "FDA-PUBLIC-feec40bb3c07a887",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
+      "product": "Chocolate Lentils",
+      "reason": "Contains undeclared milk",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -248,62 +261,49 @@
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
-    },
-    {
-      "brandNames": [
-        "Glenmark"
-      ],
-      "date": "2026-12-08",
-      "id": "FDA-ANN-ef164fd0ff8f98bc",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
-      "product": "Phytonadione Injectable Emulsion, USP 10mg/mL",
-      "reason": "Difficulty breaking open the Phytonadione Injectable Emulsion resulting in reported instances of glass shattering and user injury.",
-      "sourceSurfaces": [
-        "annualAnnouncements"
-      ]
     }
   ],
-  "generatedAt": "2026-12-29T23:27:51Z",
+  "generatedAt": "2026-12-29T23:30:08Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-29T23:27:51Z",
+      "checkedAt": "2026-12-29T23:30:08Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
+      "lastSuccessfulUpdate": "2026-12-29T23:30:08Z",
       "newestRecallDate": "2026-12-29",
       "qualityStatus": "current",
-      "recordCount": 2144,
+      "recordCount": 2145,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-29T23:27:51Z",
+          "checkedAt": "2026-12-29T23:30:08Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-29T23:27:51Z",
+          "checkedAt": "2026-12-29T23:30:08Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2704,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-29T23:27:51Z",
+          "checkedAt": "2026-12-29T23:30:08Z",
           "newestRecallDate": "2026-12-29",
-          "recordCount": 9,
+          "recordCount": 10,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-29T23:27:51Z",
+      "checkedAt": "2026-12-29T23:30:08Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
+      "lastSuccessfulUpdate": "2026-12-29T23:30:08Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,
