@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-29T14:55:48Z",
+  "checkedAt": "2026-12-29T23:27:51Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Suspiros Cakes"
+      ],
+      "date": "2026-12-29",
+      "id": "FDA-PUBLIC-21bc8d9df8bdb58e",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
+      "product": "Variety of cake products",
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "Hy-Vee"
@@ -101,19 +114,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
       "product": "Little Gems Salad Kit, Champagne",
       "reason": "Undeclared Allergen \u2013eggs",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Klein\u2019s"
-      ],
-      "date": "2026-12-21",
-      "id": "FDA-PUBLIC-feec40bb3c07a887",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-      "product": "Chocolate Lentils",
-      "reason": "Contains undeclared milk",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -263,47 +263,47 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-29T14:55:48Z",
+  "generatedAt": "2026-12-29T23:27:51Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-29T14:55:48Z",
+      "checkedAt": "2026-12-29T23:27:51Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-29T14:55:48Z",
-      "newestRecallDate": "2026-12-28",
+      "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
+      "newestRecallDate": "2026-12-29",
       "qualityStatus": "current",
       "recordCount": 2144,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-29T14:55:48Z",
+          "checkedAt": "2026-12-29T23:27:51Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-29T14:55:48Z",
+          "checkedAt": "2026-12-29T23:27:51Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2704,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-29T14:55:48Z",
-          "newestRecallDate": "2026-12-28",
+          "checkedAt": "2026-12-29T23:27:51Z",
+          "newestRecallDate": "2026-12-29",
           "recordCount": 9,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-29T14:55:48Z",
+      "checkedAt": "2026-12-29T23:27:51Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-29T14:55:48Z",
+      "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,

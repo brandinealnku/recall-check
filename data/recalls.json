@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:55:48Z",
+  "generatedAt": "2026-12-29T23:27:51Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,15 +14,15 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-29T14:55:48Z",
-    "lastSuccessfulUpdate": "2026-12-29T14:55:48Z",
+    "checkedAt": "2026-12-29T23:27:51Z",
+    "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-29T14:55:48Z",
-        "lastSuccessfulUpdate": "2026-12-29T14:55:48Z",
+        "checkedAt": "2026-12-29T23:27:51Z",
+        "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
         "recordCount": 2144,
-        "newestRecallDate": "2026-12-28",
+        "newestRecallDate": "2026-12-29",
         "current": true,
         "qualityStatus": "current",
         "coverageComplete": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-29T14:55:48Z",
+            "checkedAt": "2026-12-29T23:27:51Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-29T14:55:48Z",
+            "checkedAt": "2026-12-29T23:27:51Z",
             "recordCount": 9,
-            "newestRecallDate": "2026-12-28"
+            "newestRecallDate": "2026-12-29"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-29T14:55:48Z",
+            "checkedAt": "2026-12-29T23:27:51Z",
             "recordCount": 2704,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-29T14:55:48Z",
-        "retrievedAt": "2026-12-29T14:55:48Z",
-        "lastSuccessfulUpdate": "2026-12-29T14:55:48Z",
+        "checkedAt": "2026-12-29T23:27:51Z",
+        "retrievedAt": "2026-12-29T23:27:51Z",
+        "lastSuccessfulUpdate": "2026-12-29T23:27:51Z",
         "newestRecallDate": "2026-12-24",
         "recordCount": 2040,
         "error": null,
@@ -71,6 +71,78 @@
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-21bc8d9df8bdb58e",
+      "sourceRecordId": "PUBLIC-21bc8d9df8bdb58e",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-29",
+        "ageDaysAtRefresh": 0,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Variety of cake products",
+      "recallingFirm": "Novacab S.A.P.I. de C.V.",
+      "productDescription": "Variety of cake products",
+      "brandNames": [
+        "Suspiros Cakes"
+      ],
+      "productNames": [
+        "Variety of cake products"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-29",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-29",
+        "brand": "Suspiros Cakes",
+        "product": "Variety of cake products",
+        "productType": "Food & Beverages, Foodborne Illness",
+        "reason": "Potential to be contaminated with Listeria monocytogenes",
+        "company": "Novacab S.A.P.I. de C.V.",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk"
+      },
+      "searchText": "novacab s.a.p.i. de c.v. suspiros cakes variety of cake products potential to be contaminated with listeria monocytogenes",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-21bc8d9df8bdb58e",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "id": "FDA-PUBLIC-ec8e88d0a5a7ab9c",
       "sourceRecordId": "PUBLIC-ec8e88d0a5a7ab9c",
@@ -841,78 +913,6 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-028039efae3792ad",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-feec40bb3c07a887",
-      "sourceRecordId": "PUBLIC-feec40bb3c07a887",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-21",
-        "ageDaysAtRefresh": 8,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Chocolate Lentils",
-      "recallingFirm": "Klein\u2019s Naturals",
-      "productDescription": "Chocolate Lentils",
-      "brandNames": [
-        "Klein\u2019s"
-      ],
-      "productNames": [
-        "Chocolate Lentils"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Contains undeclared milk",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-21",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-21",
-        "brand": "Klein\u2019s",
-        "product": "Chocolate Lentils",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Contains undeclared milk",
-        "company": "Klein\u2019s Naturals",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
-      },
-      "searchText": "klein\u2019s naturals klein\u2019s chocolate lentils contains undeclared milk",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-feec40bb3c07a887",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
         }
       ],
       "sourceSurfaces": [
@@ -3670,7 +3670,7 @@
         "EST 40001"
       ],
       "reason": "Unreported Allergens",
-      "distribution": "RC-028-2026-Retail-List.pdf",
+      "distribution": "Alabama, Colorado, Connecticut, Georgia, Iowa, Maine, Massachusetts, Michigan",
       "recallDate": "2026-11-22",
       "officialUrl": "https://www.fsis.usda.gov/recalls",
       "extraction": {
@@ -3688,7 +3688,7 @@
         "field_title": "Brett Anthony Foods Recalls Frozen Fully Cooked Cheeseburger Products Due to Misbranding And Undeclared Allergens",
         "field_recall_number_export": "028-2026",
         "field_recall_url": "http://www.fsis.usda.gov/recalls-alerts/brett-anthony-foods-recalls-frozen-fully-cooked-cheeseburger-products-due",
-        "field_active_notice": "True",
+        "field_active_notice": "False",
         "field_states": [
           "Alabama",
           "Colorado",
@@ -3699,15 +3699,13 @@
           "Massachusetts",
           "Michigan"
         ],
-        "field_archive_recall": "False",
-        "field_closed_year": "",
+        "field_archive_recall": "True",
+        "field_closed_year": "2026",
         "field_company_media_contact": [
           "\n  Company Contact\n  \n    Brett Anthony Foods\n    Harry Litberg, Brett Anthony Foods General Manager \n        847-361-8090\n              h.litberg@brettanthonyfoods.com\n      \n\n",
           "\n  Company Contact\n  \n    Wow Bao \n    Jacob Howard-Robinson, Wow Bao Quality Manager \n        828-260-6204 \n              quality@wowbao.com\n      \n\n"
         ],
-        "field_distro_list": [
-          "RC-028-2026-Retail-List.pdf"
-        ],
+        "field_distro_list": [],
         "field_en_press_release": [],
         "field_establishment": [
           "Brett Anthony Foods"
@@ -3717,7 +3715,7 @@
         ],
         "field_media_contact": "April Haynes",
         "field_risk_level": "High - Class I",
-        "field_last_modified_date": "2026-11-25",
+        "field_last_modified_date": "2026-12-29",
         "field_press_release": [],
         "field_processing": [
           "Fully Cooked - Not Shelf Stable"
@@ -3725,7 +3723,7 @@
         "field_product_items": [
           "10-oz. cardboard boxes containing four \u201cWOW BAO CHEESEBURGER BAO BUNS PACKED WITH ALL-NATURAL BEEF\u201d with \u201cUSE BY 10. 01. 27 LOT #26243 EST 40001\u201d printed on the side of the box. "
         ],
-        "field_qty_recovered": "",
+        "field_qty_recovered": "1,935 pounds",
         "field_recall_classification": "Class I",
         "field_recall_date": "2026-11-22",
         "field_recall_number": "028-2026",
@@ -17234,7 +17232,7 @@
         "EST. 1363"
       ],
       "reason": "Produced Without Benefit of Inspection",
-      "distribution": "RC-022-2026-Retail-List.pdf ",
+      "distribution": "Nationwide",
       "recallDate": "2026-09-22",
       "officialUrl": "https://www.fsis.usda.gov/recalls",
       "extraction": {
@@ -17256,14 +17254,12 @@
         "field_states": [
           "Nationwide"
         ],
-        "field_archive_recall": "False",
-        "field_closed_year": "",
+        "field_archive_recall": "True",
+        "field_closed_year": "2026",
         "field_company_media_contact": [
           "\n  Company Contact\n  \n    Star Meat Delivery Inc.\n    Jennifer Joyner, Media Office Manager\n        252-239-0610\n              starmeatdelivery@gmail.com\n      \n\n"
         ],
-        "field_distro_list": [
-          "RC-022-2026-Retail-List.pdf "
-        ],
+        "field_distro_list": [],
         "field_en_press_release": [],
         "field_establishment": [],
         "field_labels": [
@@ -17271,7 +17267,7 @@
         ],
         "field_media_contact": "Ethan Pickrell",
         "field_risk_level": "High - Class I",
-        "field_last_modified_date": "2026-09-28",
+        "field_last_modified_date": "2026-12-29",
         "field_press_release": [],
         "field_processing": [
           "Raw - Intact"
@@ -17301,7 +17297,7 @@
           "\u2022\tVarious weight cardboard boxes containing individually vacuum-packed A&amp;D Foods Beef Short Ribs SLD 3/8&quot; Premium C. Cut",
           "\u2022\tVarious weight cardboard boxes containing individually vacuum-packed A&amp;D Foods Beef Feet Cut"
         ],
-        "field_qty_recovered": "",
+        "field_qty_recovered": "14,880 pounds",
         "field_recall_classification": "Class I",
         "field_recall_date": "2026-09-22",
         "field_recall_number": "022-2026",
@@ -20845,7 +20841,7 @@
         "Est. 1937L"
       ],
       "reason": "Product Contamination",
-      "distribution": "RC-019-2026-Retail-List.pdf, RC-020-2026-Retail-List.pdf",
+      "distribution": "Texas, Idaho, New York, New Jersey, Florida, Texas, Illinois, Mississippi, California, Florida",
       "recallDate": "2026-09-06",
       "officialUrl": "https://www.fsis.usda.gov/recalls",
       "extraction": {
@@ -20876,15 +20872,12 @@
           "California",
           "Florida"
         ],
-        "field_archive_recall": "False",
-        "field_closed_year": "",
+        "field_archive_recall": "True",
+        "field_closed_year": "2026",
         "field_company_media_contact": [
           "\n  Company Contact\n  \n     Prime Line Distributors, Inc\n    Liliana Rojas, QA/QC Manager\n        954-925-4500\n              liliana.rojas@primelinedist.com\n      \n\n"
         ],
-        "field_distro_list": [
-          "RC-019-2026-Retail-List.pdf",
-          "RC-020-2026-Retail-List.pdf"
-        ],
+        "field_distro_list": [],
         "field_en_press_release": [],
         "field_establishment": [],
         "field_labels": [
@@ -20892,7 +20885,7 @@
         ],
         "field_media_contact": "Meredith Carothers",
         "field_risk_level": "High - Class I",
-        "field_last_modified_date": "2026-09-29",
+        "field_last_modified_date": "2026-12-29",
         "field_press_release": [],
         "field_processing": [
           "Products with Secondary Inhibitors - Not Shelf Stable"
@@ -20903,7 +20896,7 @@
           "\u2022\tVarious weight cardboard cases containing two pieces of individually vacuumed packed \u201cGUANCIALE PORK JOWL PRODUCT OF ITALY\u201d with \u201cLOT: 263311US\u201d and \u201cBEST IF USE BY DATE: 05.16.27\u201d printed on the label.",
           "\u2022\tVarious weight individually vacuumed packaged \u201cFERRARINI GUANCIALE DRY-CURED PORK JOWL\u201d with \u201cLOT: 263311US\u201d and \u201cBEST IF USE BY DATE: 05.16.27\u201d printed on the label."
         ],
-        "field_qty_recovered": "",
+        "field_qty_recovered": "RC-019-2026: 69 pounds; RC-020-2026: 2,025 pounds",
         "field_recall_classification": "Class I",
         "field_recall_date": "2026-09-06",
         "field_recall_number": "019-020-2026",
@@ -28129,7 +28122,7 @@
       "dateCodes": [],
       "establishmentNumbers": [],
       "reason": "Produced Without Benefit of Inspection",
-      "distribution": "RC-017-2026-Retail-List.pdf",
+      "distribution": "Nationwide",
       "recallDate": "2026-08-17",
       "officialUrl": "https://www.fsis.usda.gov/recalls",
       "extraction": {
@@ -28151,14 +28144,12 @@
         "field_states": [
           "Nationwide"
         ],
-        "field_archive_recall": "False",
-        "field_closed_year": "",
+        "field_archive_recall": "True",
+        "field_closed_year": "2026",
         "field_company_media_contact": [
           "\n  Company Contact\n  \n    Company Contact\n    Jyothi Yerramreddy\n        512-284-7790\n              Gangothripickles@gmail.com\n      \n\n"
         ],
-        "field_distro_list": [
-          "RC-017-2026-Retail-List.pdf"
-        ],
+        "field_distro_list": [],
         "field_en_press_release": [],
         "field_establishment": [],
         "field_labels": [
@@ -28177,7 +28168,7 @@
           "8-oz. glass jars containing \u201cGangothri Chicken Pickle\u201d ",
           "8-oz. glass jars containing \u201cGangothri Gongura Chicken Pickle\u201d "
         ],
-        "field_qty_recovered": "",
+        "field_qty_recovered": "346 pounds",
         "field_recall_classification": "Class I",
         "field_recall_date": "2026-08-17",
         "field_recall_number": "017-2026",
