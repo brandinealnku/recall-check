@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:11:44Z",
+  "generatedAt": "2026-12-30T23:19:31Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,15 +14,15 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-30T14:11:44Z",
-    "lastSuccessfulUpdate": "2026-12-30T14:11:44Z",
+    "checkedAt": "2026-12-30T23:19:31Z",
+    "lastSuccessfulUpdate": "2026-12-30T23:19:31Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-30T14:11:44Z",
-        "lastSuccessfulUpdate": "2026-12-30T14:11:44Z",
+        "checkedAt": "2026-12-30T23:19:31Z",
+        "lastSuccessfulUpdate": "2026-12-30T23:19:31Z",
         "recordCount": 2145,
-        "newestRecallDate": "2026-12-29",
+        "newestRecallDate": "2026-12-30",
         "current": true,
         "qualityStatus": "current",
         "coverageComplete": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-30T14:11:44Z",
+            "checkedAt": "2026-12-30T23:19:31Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-30T14:11:44Z",
+            "checkedAt": "2026-12-30T23:19:31Z",
             "recordCount": 10,
-            "newestRecallDate": "2026-12-29"
+            "newestRecallDate": "2026-12-30"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-30T14:11:44Z",
+            "checkedAt": "2026-12-30T23:19:31Z",
             "recordCount": 2704,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-30T14:11:44Z",
-        "retrievedAt": "2026-12-30T14:11:44Z",
-        "lastSuccessfulUpdate": "2026-12-30T14:11:44Z",
+        "checkedAt": "2026-12-30T23:19:31Z",
+        "retrievedAt": "2026-12-30T23:19:31Z",
+        "lastSuccessfulUpdate": "2026-12-30T23:19:31Z",
         "newestRecallDate": "2026-12-24",
         "recordCount": 2040,
         "error": null,
@@ -71,6 +71,78 @@
     "warnings": []
   },
   "recalls": [
+    {
+      "id": "FDA-PUBLIC-248bb135fef37ac3",
+      "sourceRecordId": "PUBLIC-248bb135fef37ac3",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-30",
+        "ageDaysAtRefresh": 0,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Sandwiches",
+      "recallingFirm": "The Jorgy Group LLC",
+      "productDescription": "Sandwiches",
+      "brandNames": [
+        "The Original Sandwich King"
+      ],
+      "productNames": [
+        "Sandwiches"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Due to undeclared sesame and egg allergens",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-30",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-30",
+        "brand": "The Original Sandwich King",
+        "product": "Sandwiches",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Due to undeclared sesame and egg allergens",
+        "company": "The Jorgy Group LLC",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens"
+      },
+      "searchText": "the jorgy group llc the original sandwich king sandwiches due to undeclared sesame and egg allergens",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-248bb135fef37ac3",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "id": "FDA-PUBLIC-21bc8d9df8bdb58e",
       "sourceRecordId": "PUBLIC-21bc8d9df8bdb58e",
@@ -538,78 +610,6 @@
       ]
     },
     {
-      "id": "FDA-PUBLIC-22db4d20258acd10",
-      "sourceRecordId": "PUBLIC-22db4d20258acd10",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-23",
-        "ageDaysAtRefresh": 7,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Chocolate Hazelnut Filled Croissants",
-      "recallingFirm": "Cub Foods",
-      "productDescription": "Chocolate Hazelnut Filled Croissants",
-      "brandNames": [
-        "Cub"
-      ],
-      "productNames": [
-        "Chocolate Hazelnut Filled Croissants"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Undeclared hazelnut",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-23",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-23",
-        "brand": "Cub",
-        "product": "Chocolate Hazelnut Filled Croissants",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Undeclared hazelnut",
-        "company": "Cub Foods",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
-      },
-      "searchText": "cub foods cub chocolate hazelnut filled croissants undeclared hazelnut",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-22db4d20258acd10",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
       "id": "FDA-PUBLIC-2058241342bb9bf3",
       "sourceRecordId": "PUBLIC-2058241342bb9bf3",
       "agency": "FDA",
@@ -675,6 +675,78 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-2058241342bb9bf3",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-22db4d20258acd10",
+      "sourceRecordId": "PUBLIC-22db4d20258acd10",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-23",
+        "ageDaysAtRefresh": 7,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Chocolate Hazelnut Filled Croissants",
+      "recallingFirm": "Cub Foods",
+      "productDescription": "Chocolate Hazelnut Filled Croissants",
+      "brandNames": [
+        "Cub"
+      ],
+      "productNames": [
+        "Chocolate Hazelnut Filled Croissants"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Undeclared hazelnut",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-23",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-23",
+        "brand": "Cub",
+        "product": "Chocolate Hazelnut Filled Croissants",
+        "productType": "Food & Beverages, Allergens",
+        "reason": "Undeclared hazelnut",
+        "company": "Cub Foods",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
+      },
+      "searchText": "cub foods cub chocolate hazelnut filled croissants undeclared hazelnut",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-22db4d20258acd10",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
         }
       ],
       "sourceSurfaces": [
@@ -913,78 +985,6 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-520cf649834486a8",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-feec40bb3c07a887",
-      "sourceRecordId": "PUBLIC-feec40bb3c07a887",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-21",
-        "ageDaysAtRefresh": 9,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Chocolate Lentils",
-      "recallingFirm": "Klein\u2019s Naturals",
-      "productDescription": "Chocolate Lentils",
-      "brandNames": [
-        "Klein\u2019s"
-      ],
-      "productNames": [
-        "Chocolate Lentils"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Contains undeclared milk",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-21",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-21",
-        "brand": "Klein\u2019s",
-        "product": "Chocolate Lentils",
-        "productType": "Food & Beverages, Allergens",
-        "reason": "Contains undeclared milk",
-        "company": "Klein\u2019s Naturals",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
-      },
-      "searchText": "klein\u2019s naturals klein\u2019s chocolate lentils contains undeclared milk",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-feec40bb3c07a887",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
         }
       ],
       "sourceSurfaces": [

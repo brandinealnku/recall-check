@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-30T14:11:44Z",
+  "checkedAt": "2026-12-30T23:19:31Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "The Original Sandwich King"
+      ],
+      "date": "2026-12-30",
+      "id": "FDA-PUBLIC-248bb135fef37ac3",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+      "product": "Sandwiches",
+      "reason": "Due to undeclared sesame and egg allergens",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "Suspiros Cakes"
@@ -68,19 +81,6 @@
     },
     {
       "brandNames": [
-        "Cub"
-      ],
-      "date": "2026-12-23",
-      "id": "FDA-PUBLIC-22db4d20258acd10",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
-      "product": "Chocolate Hazelnut Filled Croissants",
-      "reason": "Undeclared hazelnut",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "RAWR"
       ],
       "date": "2026-12-23",
@@ -88,6 +88,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
       "product": "Chicken Eats frozen raw cat food",
       "reason": "Salmonella contamination",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "Cub"
+      ],
+      "date": "2026-12-23",
+      "id": "FDA-PUBLIC-22db4d20258acd10",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+      "product": "Chocolate Hazelnut Filled Croissants",
+      "reason": "Undeclared hazelnut",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -114,19 +127,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
       "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
       "reason": "Undeclared sesame allergen",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Klein\u2019s"
-      ],
-      "date": "2026-12-21",
-      "id": "FDA-PUBLIC-feec40bb3c07a887",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-      "product": "Chocolate Lentils",
-      "reason": "Contains undeclared milk",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -263,47 +263,47 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-30T14:11:44Z",
+  "generatedAt": "2026-12-30T23:19:31Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-30T14:11:44Z",
+      "checkedAt": "2026-12-30T23:19:31Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-30T14:11:44Z",
-      "newestRecallDate": "2026-12-29",
+      "lastSuccessfulUpdate": "2026-12-30T23:19:31Z",
+      "newestRecallDate": "2026-12-30",
       "qualityStatus": "current",
       "recordCount": 2145,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-30T14:11:44Z",
+          "checkedAt": "2026-12-30T23:19:31Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-30T14:11:44Z",
+          "checkedAt": "2026-12-30T23:19:31Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2704,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-30T14:11:44Z",
-          "newestRecallDate": "2026-12-29",
+          "checkedAt": "2026-12-30T23:19:31Z",
+          "newestRecallDate": "2026-12-30",
           "recordCount": 10,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-30T14:11:44Z",
+      "checkedAt": "2026-12-30T23:19:31Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-30T14:11:44Z",
+      "lastSuccessfulUpdate": "2026-12-30T23:19:31Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,
