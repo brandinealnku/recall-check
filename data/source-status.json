@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T23:30:08Z",
+  "checkedAt": "2026-12-30T06:10:29Z",
   "fdaSample": [
     {
       "brandNames": [
@@ -68,19 +68,6 @@
     },
     {
       "brandNames": [
-        "RAWR"
-      ],
-      "date": "2026-12-23",
-      "id": "FDA-PUBLIC-2058241342bb9bf3",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
-      "product": "Chicken Eats frozen raw cat food",
-      "reason": "Salmonella contamination",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "Cub"
       ],
       "date": "2026-12-23",
@@ -88,6 +75,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
       "product": "Chocolate Hazelnut Filled Croissants",
       "reason": "Undeclared hazelnut",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "RAWR"
+      ],
+      "date": "2026-12-23",
+      "id": "FDA-PUBLIC-2058241342bb9bf3",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+      "product": "Chicken Eats frozen raw cat food",
+      "reason": "Salmonella contamination",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -263,34 +263,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-29T23:30:08Z",
+  "generatedAt": "2026-12-30T06:10:29Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-29T23:30:08Z",
+      "checkedAt": "2026-12-30T06:10:29Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-29T23:30:08Z",
+      "lastSuccessfulUpdate": "2026-12-30T06:10:29Z",
       "newestRecallDate": "2026-12-29",
       "qualityStatus": "current",
       "recordCount": 2145,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-29T23:30:08Z",
+          "checkedAt": "2026-12-30T06:10:29Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-29T23:30:08Z",
+          "checkedAt": "2026-12-30T06:10:29Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2704,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-29T23:30:08Z",
+          "checkedAt": "2026-12-30T06:10:29Z",
           "newestRecallDate": "2026-12-29",
           "recordCount": 10,
           "success": true
@@ -298,12 +298,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-29T23:30:08Z",
+      "checkedAt": "2026-12-30T06:10:29Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-29T23:30:08Z",
+      "lastSuccessfulUpdate": "2026-12-30T06:10:29Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,
