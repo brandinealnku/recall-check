@@ -1,19 +1,6 @@
 {
-  "checkedAt": "2026-12-31T23:27:27Z",
+  "checkedAt": "2026-12-31T23:29:57Z",
   "fdaSample": [
-    {
-      "brandNames": [
-        "The Original Sandwich King"
-      ],
-      "date": "2026-12-30",
-      "id": "FDA-PUBLIC-248bb135fef37ac3",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
-      "product": "Sandwiches",
-      "reason": "Due to undeclared sesame and egg allergens",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
     {
       "brandNames": [
         "Point Reyes Farmstead Cheese Co."
@@ -23,6 +10,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
       "product": "Soft-Ripened Cheese",
       "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "The Original Sandwich King"
+      ],
+      "date": "2026-12-30",
+      "id": "FDA-PUBLIC-248bb135fef37ac3",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+      "product": "Sandwiches",
+      "reason": "Due to undeclared sesame and egg allergens",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -42,19 +42,6 @@
     },
     {
       "brandNames": [
-        "South Asian Food"
-      ],
-      "date": "2026-12-28",
-      "id": "FDA-PUBLIC-cc6402d340696cf7",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
-      "product": "Dry Silver Pomfret",
-      "reason": "Found to be uneviscerated",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "Hy-Vee"
       ],
       "date": "2026-12-28",
@@ -62,6 +49,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
       "product": "Ranch Dip in plastic 11 oz containers.",
       "reason": "Undeclared egg",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "South Asian Food"
+      ],
+      "date": "2026-12-28",
+      "id": "FDA-PUBLIC-cc6402d340696cf7",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+      "product": "Dry Silver Pomfret",
+      "reason": "Found to be uneviscerated",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -263,34 +263,34 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-31T23:27:27Z",
+  "generatedAt": "2026-12-31T23:29:57Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-31T23:27:27Z",
+      "checkedAt": "2026-12-31T23:29:57Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-31T23:27:27Z",
+      "lastSuccessfulUpdate": "2026-12-31T23:29:57Z",
       "newestRecallDate": "2026-12-30",
       "qualityStatus": "current",
       "recordCount": 2142,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-31T23:27:27Z",
+          "checkedAt": "2026-12-31T23:29:57Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-31T23:27:27Z",
+          "checkedAt": "2026-12-31T23:29:57Z",
           "newestRecallDate": "2026-11-27",
           "recordCount": 2703,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-31T23:27:27Z",
+          "checkedAt": "2026-12-31T23:29:57Z",
           "newestRecallDate": "2026-12-30",
           "recordCount": 8,
           "success": true
@@ -298,12 +298,12 @@
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-31T23:27:27Z",
+      "checkedAt": "2026-12-31T23:29:57Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-31T23:27:27Z",
+      "lastSuccessfulUpdate": "2026-12-31T23:29:57Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,
