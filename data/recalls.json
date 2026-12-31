@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:09:30Z",
+  "generatedAt": "2026-12-31T14:24:29Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-31T06:09:30Z",
-    "lastSuccessfulUpdate": "2026-12-31T06:09:30Z",
+    "checkedAt": "2026-12-31T14:24:29Z",
+    "lastSuccessfulUpdate": "2026-12-31T14:24:29Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-31T06:09:30Z",
-        "lastSuccessfulUpdate": "2026-12-31T06:09:30Z",
+        "checkedAt": "2026-12-31T14:24:29Z",
+        "lastSuccessfulUpdate": "2026-12-31T14:24:29Z",
         "recordCount": 2142,
         "newestRecallDate": "2026-12-30",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-31T06:09:30Z",
+            "checkedAt": "2026-12-31T14:24:29Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-31T06:09:30Z",
+            "checkedAt": "2026-12-31T14:24:29Z",
             "recordCount": 8,
             "newestRecallDate": "2026-12-30"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-31T06:09:30Z",
+            "checkedAt": "2026-12-31T14:24:29Z",
             "recordCount": 2703,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-31T06:09:30Z",
-        "retrievedAt": "2026-12-31T06:09:30Z",
-        "lastSuccessfulUpdate": "2026-12-31T06:09:30Z",
+        "checkedAt": "2026-12-31T14:24:29Z",
+        "retrievedAt": "2026-12-31T14:24:29Z",
+        "lastSuccessfulUpdate": "2026-12-31T14:24:29Z",
         "newestRecallDate": "2026-12-24",
         "recordCount": 2040,
         "error": null,
