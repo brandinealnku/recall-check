@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:24:29Z",
+  "generatedAt": "2026-12-31T23:27:27Z",
   "sources": [
     {
       "agency": "FDA",
@@ -14,13 +14,13 @@
   ],
   "dataHealth": {
     "workflowVersion": "0.7.0",
-    "checkedAt": "2026-12-31T14:24:29Z",
-    "lastSuccessfulUpdate": "2026-12-31T14:24:29Z",
+    "checkedAt": "2026-12-31T23:27:27Z",
+    "lastSuccessfulUpdate": "2026-12-31T23:27:27Z",
     "sources": {
       "FDA": {
         "success": true,
-        "checkedAt": "2026-12-31T14:24:29Z",
-        "lastSuccessfulUpdate": "2026-12-31T14:24:29Z",
+        "checkedAt": "2026-12-31T23:27:27Z",
+        "lastSuccessfulUpdate": "2026-12-31T23:27:27Z",
         "recordCount": 2142,
         "newestRecallDate": "2026-12-30",
         "current": true,
@@ -30,19 +30,19 @@
         "surfaces": {
           "annualAnnouncements": {
             "success": true,
-            "checkedAt": "2026-12-31T14:24:29Z",
+            "checkedAt": "2026-12-31T23:27:27Z",
             "recordCount": 311,
             "newestRecallDate": "2026-12-16"
           },
           "publicAlerts": {
             "success": true,
-            "checkedAt": "2026-12-31T14:24:29Z",
+            "checkedAt": "2026-12-31T23:27:27Z",
             "recordCount": 8,
             "newestRecallDate": "2026-12-30"
           },
           "enforcement": {
             "success": true,
-            "checkedAt": "2026-12-31T14:24:29Z",
+            "checkedAt": "2026-12-31T23:27:27Z",
             "recordCount": 2703,
             "newestRecallDate": "2026-11-27"
           }
@@ -51,9 +51,9 @@
       },
       "USDA": {
         "success": true,
-        "checkedAt": "2026-12-31T14:24:29Z",
-        "retrievedAt": "2026-12-31T14:24:29Z",
-        "lastSuccessfulUpdate": "2026-12-31T14:24:29Z",
+        "checkedAt": "2026-12-31T23:27:27Z",
+        "retrievedAt": "2026-12-31T23:27:27Z",
+        "lastSuccessfulUpdate": "2026-12-31T23:27:27Z",
         "newestRecallDate": "2026-12-24",
         "recordCount": 2040,
         "error": null,
@@ -71,78 +71,6 @@
     "warnings": []
   },
   "recalls": [
-    {
-      "id": "FDA-PUBLIC-eede5e9993c99056",
-      "sourceRecordId": "PUBLIC-eede5e9993c99056",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-30",
-        "ageDaysAtRefresh": 1,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Soft-Ripened Cheese",
-      "recallingFirm": "Robert Giacomini Dairy, Inc.",
-      "productDescription": "Soft-Ripened Cheese",
-      "brandNames": [
-        "Point Reyes Farmstead Cheese Co."
-      ],
-      "productNames": [
-        "Soft-Ripened Cheese"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Potential to be contaminated with Listeria monocytogenes",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-30",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-30",
-        "brand": "Point Reyes Farmstead Cheese Co.",
-        "product": "Soft-Ripened Cheese",
-        "productType": "Food & Beverages, Foodborne Illness, Cheese/Cheese Product",
-        "reason": "Potential to be contaminated with Listeria monocytogenes",
-        "company": "Robert Giacomini Dairy, Inc.",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened"
-      },
-      "searchText": "robert giacomini dairy, inc. point reyes farmstead cheese co. soft-ripened cheese potential to be contaminated with listeria monocytogenes",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-eede5e9993c99056",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
     {
       "id": "FDA-PUBLIC-248bb135fef37ac3",
       "sourceRecordId": "PUBLIC-248bb135fef37ac3",
@@ -209,6 +137,78 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-248bb135fef37ac3",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "id": "FDA-PUBLIC-eede5e9993c99056",
+      "sourceRecordId": "PUBLIC-eede5e9993c99056",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-30",
+        "ageDaysAtRefresh": 1,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Soft-Ripened Cheese",
+      "recallingFirm": "Robert Giacomini Dairy, Inc.",
+      "productDescription": "Soft-Ripened Cheese",
+      "brandNames": [
+        "Point Reyes Farmstead Cheese Co."
+      ],
+      "productNames": [
+        "Soft-Ripened Cheese"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-30",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-30",
+        "brand": "Point Reyes Farmstead Cheese Co.",
+        "product": "Soft-Ripened Cheese",
+        "productType": "Food & Beverages, Foodborne Illness, Cheese/Cheese Product",
+        "reason": "Potential to be contaminated with Listeria monocytogenes",
+        "company": "Robert Giacomini Dairy, Inc.",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened"
+      },
+      "searchText": "robert giacomini dairy, inc. point reyes farmstead cheese co. soft-ripened cheese potential to be contaminated with listeria monocytogenes",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-eede5e9993c99056",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened"
         }
       ],
       "sourceSurfaces": [
@@ -288,6 +288,78 @@
       ]
     },
     {
+      "id": "FDA-PUBLIC-cc6402d340696cf7",
+      "sourceRecordId": "PUBLIC-cc6402d340696cf7",
+      "agency": "FDA",
+      "type": "recall",
+      "status": "current",
+      "lifecycle": {
+        "state": "active",
+        "isActionable": true,
+        "sourceStatus": "active",
+        "terminationDate": ""
+      },
+      "timeline": {
+        "recallDate": "2026-12-28",
+        "ageDaysAtRefresh": 3,
+        "isRecent": true
+      },
+      "classification": "unknown",
+      "title": "Dry Silver Pomfret",
+      "recallingFirm": "South Asian Food, Inc.",
+      "productDescription": "Dry Silver Pomfret",
+      "brandNames": [
+        "South Asian Food"
+      ],
+      "productNames": [
+        "Dry Silver Pomfret"
+      ],
+      "upcs": [],
+      "gtins": [],
+      "packageSizes": [],
+      "lotCodes": [],
+      "dateCodes": [],
+      "establishmentNumbers": [],
+      "reason": "Found to be uneviscerated",
+      "distribution": "See official notice",
+      "recallDate": "2026-12-28",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+      "extraction": {
+        "method": "labeled-narrative-regex-v1",
+        "confidence": "none",
+        "fields": {
+          "identifiers": 0,
+          "lotCodes": 0,
+          "dateCodes": 0,
+          "packageSizes": 0,
+          "brandNames": 0
+        }
+      },
+      "sourceRecord": {
+        "source": "FDA public recalls table",
+        "date": "2026-12-28",
+        "brand": "South Asian Food",
+        "product": "Dry Silver Pomfret",
+        "productType": "Food & Beverages, Foodborne Illness",
+        "reason": "Found to be uneviscerated",
+        "company": "South Asian Food, Inc.",
+        "terminated": "",
+        "excerpt": "",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
+      },
+      "searchText": "south asian food, inc. south asian food dry silver pomfret found to be uneviscerated",
+      "sourceReferences": [
+        {
+          "surface": "publicAlerts",
+          "sourceRecordId": "PUBLIC-cc6402d340696cf7",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
+        }
+      ],
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
       "id": "FDA-PUBLIC-ec8e88d0a5a7ab9c",
       "sourceRecordId": "PUBLIC-ec8e88d0a5a7ab9c",
       "agency": "FDA",
@@ -355,78 +427,6 @@
           "surface": "publicAlerts",
           "sourceRecordId": "PUBLIC-ec8e88d0a5a7ab9c",
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip"
-        }
-      ],
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "id": "FDA-PUBLIC-cc6402d340696cf7",
-      "sourceRecordId": "PUBLIC-cc6402d340696cf7",
-      "agency": "FDA",
-      "type": "recall",
-      "status": "current",
-      "lifecycle": {
-        "state": "active",
-        "isActionable": true,
-        "sourceStatus": "active",
-        "terminationDate": ""
-      },
-      "timeline": {
-        "recallDate": "2026-12-28",
-        "ageDaysAtRefresh": 3,
-        "isRecent": true
-      },
-      "classification": "unknown",
-      "title": "Dry Silver Pomfret",
-      "recallingFirm": "South Asian Food, Inc.",
-      "productDescription": "Dry Silver Pomfret",
-      "brandNames": [
-        "South Asian Food"
-      ],
-      "productNames": [
-        "Dry Silver Pomfret"
-      ],
-      "upcs": [],
-      "gtins": [],
-      "packageSizes": [],
-      "lotCodes": [],
-      "dateCodes": [],
-      "establishmentNumbers": [],
-      "reason": "Found to be uneviscerated",
-      "distribution": "See official notice",
-      "recallDate": "2026-12-28",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
-      "extraction": {
-        "method": "labeled-narrative-regex-v1",
-        "confidence": "none",
-        "fields": {
-          "identifiers": 0,
-          "lotCodes": 0,
-          "dateCodes": 0,
-          "packageSizes": 0,
-          "brandNames": 0
-        }
-      },
-      "sourceRecord": {
-        "source": "FDA public recalls table",
-        "date": "2026-12-28",
-        "brand": "South Asian Food",
-        "product": "Dry Silver Pomfret",
-        "productType": "Food & Beverages, Foodborne Illness",
-        "reason": "Found to be uneviscerated",
-        "company": "South Asian Food, Inc.",
-        "terminated": "",
-        "excerpt": "",
-        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
-      },
-      "searchText": "south asian food, inc. south asian food dry silver pomfret found to be uneviscerated",
-      "sourceReferences": [
-        {
-          "surface": "publicAlerts",
-          "sourceRecordId": "PUBLIC-cc6402d340696cf7",
-          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
         }
       ],
       "sourceSurfaces": [
