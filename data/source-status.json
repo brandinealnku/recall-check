@@ -1,6 +1,19 @@
 {
-  "checkedAt": "2026-12-30T23:33:48Z",
+  "checkedAt": "2026-12-31T06:09:30Z",
   "fdaSample": [
+    {
+      "brandNames": [
+        "Point Reyes Farmstead Cheese Co."
+      ],
+      "date": "2026-12-30",
+      "id": "FDA-PUBLIC-eede5e9993c99056",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+      "product": "Soft-Ripened Cheese",
+      "reason": "Potential to be contaminated with Listeria monocytogenes",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
     {
       "brandNames": [
         "The Original Sandwich King"
@@ -29,19 +42,6 @@
     },
     {
       "brandNames": [
-        "South Asian Food"
-      ],
-      "date": "2026-12-28",
-      "id": "FDA-PUBLIC-cc6402d340696cf7",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
-      "product": "Dry Silver Pomfret",
-      "reason": "Found to be uneviscerated",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
         "Hy-Vee"
       ],
       "date": "2026-12-28",
@@ -49,6 +49,19 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
       "product": "Ranch Dip in plastic 11 oz containers.",
       "reason": "Undeclared egg",
+      "sourceSurfaces": [
+        "publicAlerts"
+      ]
+    },
+    {
+      "brandNames": [
+        "South Asian Food"
+      ],
+      "date": "2026-12-28",
+      "id": "FDA-PUBLIC-cc6402d340696cf7",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+      "product": "Dry Silver Pomfret",
+      "reason": "Found to be uneviscerated",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -88,45 +101,6 @@
       "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
       "product": "Chicken Eats frozen raw cat food",
       "reason": "Salmonella contamination",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Cub"
-      ],
-      "date": "2026-12-23",
-      "id": "FDA-PUBLIC-22db4d20258acd10",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
-      "product": "Chocolate Hazelnut Filled Croissants",
-      "reason": "Undeclared hazelnut",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "Church Brothers Farms"
-      ],
-      "date": "2026-12-22",
-      "id": "FDA-PUBLIC-028039efae3792ad",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-      "product": "Little Gems Salad Kit, Champagne",
-      "reason": "Undeclared Allergen \u2013eggs",
-      "sourceSurfaces": [
-        "publicAlerts"
-      ]
-    },
-    {
-      "brandNames": [
-        "California Snax"
-      ],
-      "date": "2026-12-22",
-      "id": "FDA-PUBLIC-520cf649834486a8",
-      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-      "product": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
-      "reason": "Undeclared sesame allergen",
       "sourceSurfaces": [
         "publicAlerts"
       ]
@@ -261,49 +235,75 @@
       "sourceSurfaces": [
         "annualAnnouncements"
       ]
+    },
+    {
+      "brandNames": [
+        "Glenmark"
+      ],
+      "date": "2026-12-08",
+      "id": "FDA-ANN-ef164fd0ff8f98bc",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+      "product": "Phytonadione Injectable Emulsion, USP 10mg/mL",
+      "reason": "Difficulty breaking open the Phytonadione Injectable Emulsion resulting in reported instances of glass shattering and user injury.",
+      "sourceSurfaces": [
+        "annualAnnouncements"
+      ]
+    },
+    {
+      "brandNames": [
+        "Millville, Malt-O-Meal, Great Value, Mom\u2019s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter,"
+      ],
+      "date": "2026-12-07",
+      "id": "FDA-ANN-955bfc841922d780",
+      "officialUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+      "product": "Cereal",
+      "reason": "Due to a Potential Choking Hazard",
+      "sourceSurfaces": [
+        "annualAnnouncements"
+      ]
     }
   ],
-  "generatedAt": "2026-12-30T23:33:48Z",
+  "generatedAt": "2026-12-31T06:09:30Z",
   "sources": {
     "FDA": {
-      "checkedAt": "2026-12-30T23:33:48Z",
+      "checkedAt": "2026-12-31T06:09:30Z",
       "coverageComplete": true,
       "coverageMethod": "official-fda-multi-surface-union-v1",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-30T23:33:48Z",
+      "lastSuccessfulUpdate": "2026-12-31T06:09:30Z",
       "newestRecallDate": "2026-12-30",
       "qualityStatus": "current",
-      "recordCount": 2145,
+      "recordCount": 2142,
       "success": true,
       "surfaces": {
         "annualAnnouncements": {
-          "checkedAt": "2026-12-30T23:33:48Z",
+          "checkedAt": "2026-12-31T06:09:30Z",
           "newestRecallDate": "2026-12-16",
           "recordCount": 311,
           "success": true
         },
         "enforcement": {
-          "checkedAt": "2026-12-30T23:33:48Z",
+          "checkedAt": "2026-12-31T06:09:30Z",
           "newestRecallDate": "2026-11-27",
-          "recordCount": 2704,
+          "recordCount": 2703,
           "success": true
         },
         "publicAlerts": {
-          "checkedAt": "2026-12-30T23:33:48Z",
+          "checkedAt": "2026-12-31T06:09:30Z",
           "newestRecallDate": "2026-12-30",
-          "recordCount": 10,
+          "recordCount": 8,
           "success": true
         }
       }
     },
     "USDA": {
-      "checkedAt": "2026-12-30T23:33:48Z",
+      "checkedAt": "2026-12-31T06:09:30Z",
       "coverageComplete": true,
       "coverageMethod": "primary-api",
       "current": true,
       "freshnessValidated": true,
-      "lastSuccessfulUpdate": "2026-12-30T23:33:48Z",
+      "lastSuccessfulUpdate": "2026-12-31T06:09:30Z",
       "newestRecallDate": "2026-12-24",
       "qualityStatus": "current",
       "recordCount": 2040,
